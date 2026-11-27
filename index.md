@@ -180,7 +180,7 @@ personalized: true
     <h1 style="margin-bottom:1rem">Ready to Get Started?</h1>
     <p style="font-size:1.1rem;margin-bottom:1.5rem">Join the beta — free forever, no credit card, cancel anytime.</p>
     <a href="/beta/" style="display:inline-block;padding:12px 32px;background:#2A9D8F;color:#fff;border-radius:8px;font-weight:600;font-size:1.1rem;text-decoration:none">Join Beta Waitlist →</a>
-    <p style="margin-top:1rem;font-size:0.9rem"><a href="/app-tour/" style="color:#2A9D8F">Take the App Tour</a> · <a href="/faq/" style="color:#2A9D8F">FAQ</a> · <a href="/contact/" style="color:#2A9D8F">Contact Us</a></p>
+    <p style="margin-top:1rem;font-size:0.9rem"><a href="/app-tour/" style="color:#2A9D8F">Take the App Tour</a> · <a href="/faq/" style="color:#2A9D8F">FAQ</a></p>
   </div>
 </section>
 
