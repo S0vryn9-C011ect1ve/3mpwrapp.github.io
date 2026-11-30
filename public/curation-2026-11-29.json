@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "timestamp": "2026-11-29T20:04:25.867Z",
+  "count": 3,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-11-29T20:04:25.864Z"
+    },
+    {
+      "title": "Rural Canada is not an innovation desert. It’s a blind spot",
+      "link": "https://policyoptions.irpp.org/2026/11/rural-canada-ai-funding/",
+      "description": "In October, the federal government added $500 million over five years to its regional artificial intelligence initiative, bringing the program’s total to $700 million. A month earlier, it launched a $13-million national AI literacy initiative with Amii, the Alberta Machine Intelligence Institute. The national strategy names rural communities as a priority and both programs deliver […]",
+      "score": 25,
+      "pubDate": "Fri, 13 Nov 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Establishing First-Ever Commercial Fishers Advisory Table",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76197",
+      "description": "",
+      "score": 7.5,
+      "pubDate": "Fri, 20 Nov 2026 16:34:00 EST"
+    }
+  ]
+}
