@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-01",
+  "timestamp": "2026-12-01T01:22:40.828Z",
+  "count": 9,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-01T01:22:40.825Z"
+    },
+    {
+      "title": "Manitoba Government Introduces Legislation to Protect Renters from Above-Guideline Rent Increases While Applications Are Reviewed",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76257",
+      "description": "",
+      "score": 13.1,
+      "pubDate": "Mon, 30 Nov 2026 13:37:00 EST"
+    },
+    {
+      "title": "Manitoba Government Releases Final Report on 2025 Wildfire Response",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76218",
+      "description": "",
+      "score": 11.1,
+      "pubDate": "Mon, 23 Nov 2026 13:57:00 EST"
+    },
+    {
+      "title": "Manitoba Government Adds 12 Police Officers to Combat Retail Crime and Serve Rural Communities",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76217",
+      "description": "",
+      "score": 7.5,
+      "pubDate": "Mon, 23 Nov 2026 13:50:00 EST"
+    },
+    {
+      "title": "Removal of SOGI Materials Is Censorship, Say Advocates",
+      "link": "https://thetyee.ca/News/2026/11/30/Removal-SOGI-Materials-Censorship-Advocates/",
+      "description": "The BC government’s aim spurred one parent to start his own archive: ‘It would be a shame if they just disappeared.’",
+      "score": 5.6,
+      "pubDate": "Mon, 30 Nov 2026 08:10:00 +0000"
+    },
+    {
+      "title": "Canadian civil servants vote to strike",
+      "link": "https://rabble.ca/labour/canadian-civil-servants-vote-to-strike/",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Mon, 30 Nov 2026 18:24:44 +0000"
+    },
+    {
+      "title": "Exonerated, Madu Blames ‘Wicked Conspiracy Against Me’",
+      "link": "https://thetyee.ca/News/2026/11/30/Exonerated-Madu-Blames-Wicked-Conspiracy-Against-Me/",
+      "description": "Alberta’s former justice minister was fired. Last week a law society misconduct conviction was nixed.",
+      "score": 3.9000000000000004,
+      "pubDate": "Mon, 30 Nov 2026 20:30:00 +0000"
+    },
+    {
+      "title": "Carney’s Pacific Link Pipeline Hits a Speed Bump",
+      "link": "https://thetyee.ca/News/2026/11/30/Pacific-Link-Pipeline-Hits-Speed-Bump/",
+      "description": "The government pushed off Indigenous consultations. Eighteen First Nations have filed judicial reviews.",
+      "score": 4,
+      "pubDate": "Mon, 30 Nov 2026 08:20:00 +0000"
+    },
+    {
+      "title": "Manitobans Invited to the Legislative Building's Holiday Open House",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76258",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Mon, 30 Nov 2026 16:25:00 EST"
+    }
+  ]
+}

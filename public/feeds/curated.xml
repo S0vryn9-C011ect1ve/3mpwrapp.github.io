@@ -6,8 +6,8 @@
     <atom:link href="https://3mpwrapp.pages.dev/feeds/curated.xml" rel="self" type="application/rss+xml" />
     <description>Daily curated news on disability rights, accessibility, and benefits across Canada</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:04:25 GMT</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 20:04:25 GMT</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:22:40 GMT</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 01:22:40 GMT</pubDate>
     <generator>3mpwr App Curator v2.0</generator>
     <image>
       <url>https://3mpwrapp.pages.dev/assets/images/logo.png</url>
@@ -24,26 +24,82 @@
       <link>https://linktr.ee/thedisabilitybulletin</link>
       <guid isPermaLink="true">https://linktr.ee/thedisabilitybulletin</guid>
       <description><![CDATA[Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.]]></description>
-      <pubDate>Sun, 29 Nov 2026 20:04:25 GMT</pubDate>
+      <pubDate>Tue, 01 Dec 2026 01:22:40 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Rural Canada is not an innovation desert. It’s a blind spot</title>
-      <link>https://policyoptions.irpp.org/2026/11/rural-canada-ai-funding/</link>
-      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/11/rural-canada-ai-funding/</guid>
-      <description><![CDATA[In October, the federal government added $500 million over five years to its regional artificial intelligence initiative, bringing the program’s total to $700 million. A month earlier, it launched a $13-million national AI literacy initiative with Amii, the Alberta Machine Intelligence Institute. The national strategy names rural communities as a priority and both programs deliver […]]]></description>
-      <pubDate>Fri, 13 Nov 2026 11:30:00 GMT</pubDate>
+      <title>Manitoba Government Introduces Legislation to Protect Renters from Above-Guideline Rent Increases While Applications Are Reviewed</title>
+      <link>https://news.gov.mb.ca/news/index.html?item=76257</link>
+      <guid isPermaLink="true">https://news.gov.mb.ca/news/index.html?item=76257</guid>
+      <pubDate>Mon, 30 Nov 2026 18:37:00 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Manitoba Government Establishing First-Ever Commercial Fishers Advisory Table</title>
-      <link>https://news.gov.mb.ca/news/index.html?item=76197</link>
-      <guid isPermaLink="true">https://news.gov.mb.ca/news/index.html?item=76197</guid>
-      <pubDate>Fri, 20 Nov 2026 21:34:00 GMT</pubDate>
+      <title>Manitoba Government Releases Final Report on 2025 Wildfire Response</title>
+      <link>https://news.gov.mb.ca/news/index.html?item=76218</link>
+      <guid isPermaLink="true">https://news.gov.mb.ca/news/index.html?item=76218</guid>
+      <pubDate>Mon, 23 Nov 2026 18:57:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Manitoba Government Adds 12 Police Officers to Combat Retail Crime and Serve Rural Communities</title>
+      <link>https://news.gov.mb.ca/news/index.html?item=76217</link>
+      <guid isPermaLink="true">https://news.gov.mb.ca/news/index.html?item=76217</guid>
+      <pubDate>Mon, 23 Nov 2026 18:50:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Removal of SOGI Materials Is Censorship, Say Advocates</title>
+      <link>https://thetyee.ca/News/2026/11/30/Removal-SOGI-Materials-Censorship-Advocates/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/11/30/Removal-SOGI-Materials-Censorship-Advocates/</guid>
+      <description><![CDATA[The BC government’s aim spurred one parent to start his own archive: ‘It would be a shame if they just disappeared.’]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:10:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Canadian civil servants vote to strike</title>
+      <link>https://rabble.ca/labour/canadian-civil-servants-vote-to-strike/</link>
+      <guid isPermaLink="true">https://rabble.ca/labour/canadian-civil-servants-vote-to-strike/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:24:44 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Exonerated, Madu Blames ‘Wicked Conspiracy Against Me’</title>
+      <link>https://thetyee.ca/News/2026/11/30/Exonerated-Madu-Blames-Wicked-Conspiracy-Against-Me/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/11/30/Exonerated-Madu-Blames-Wicked-Conspiracy-Against-Me/</guid>
+      <description><![CDATA[Alberta’s former justice minister was fired. Last week a law society misconduct conviction was nixed.]]></description>
+      <pubDate>Mon, 30 Nov 2026 20:30:00 GMT</pubDate>
+      <category>High Priority</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Carney’s Pacific Link Pipeline Hits a Speed Bump</title>
+      <link>https://thetyee.ca/News/2026/11/30/Pacific-Link-Pipeline-Hits-Speed-Bump/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/11/30/Pacific-Link-Pipeline-Hits-Speed-Bump/</guid>
+      <description><![CDATA[The government pushed off Indigenous consultations. Eighteen First Nations have filed judicial reviews.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:20:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Manitobans Invited to the Legislative Building&apos;s Holiday Open House</title>
+      <link>https://news.gov.mb.ca/news/index.html?item=76258</link>
+      <guid isPermaLink="true">https://news.gov.mb.ca/news/index.html?item=76258</guid>
+      <pubDate>Mon, 30 Nov 2026 21:25:00 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
