@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T10:21:13.768Z",
+  "count": 9,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.",
+      "score": 10,
+      "pubDate": "2026-12-02T10:21:13.762Z"
+    },
+    {
+      "title": "What Our Housing Crisis Numbers Do Not Measure",
+      "link": "https://thetyee.ca/Analysis/2026/12/01/What-Our-Housing-Crisis-Numbers-Do-Not-Measure/",
+      "description": "We need an ‘architecture of wholeness’ that builds community, not just units.",
+      "score": 15.6,
+      "pubDate": "Tue, 01 Dec 2026 08:20:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Investing in Paramedic Training to Strengthen Emergency Care",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76219",
+      "description": "",
+      "score": 17.1,
+      "pubDate": "Tue, 24 Nov 2026 11:15:00 EST"
+    },
+    {
+      "title": "Manitoba Government Announces Intake for Two Community Development Grant Programs",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76260",
+      "description": "",
+      "score": 13.7,
+      "pubDate": "Tue, 01 Dec 2026 11:22:00 EST"
+    },
+    {
+      "title": "Disability Activism at the Museum of Vancouver",
+      "link": "https://thetyee.ca/Presents/2026/12/01/Disability-Activism-Museum-of-Vancouver/",
+      "description": "‘Taking Care’ exhibition invites visitors to step inside a world of different ways of doing and being.",
+      "score": 11.6,
+      "pubDate": "Tue, 01 Dec 2026 08:30:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Marks World AIDS Day, Continues to Expand HIV Prevention and Care",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76261",
+      "description": "",
+      "score": 10.1,
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 EST"
+    },
+    {
+      "title": "What Happens If the Conservatives Reverse Residential Zoning Changes?",
+      "link": "https://thetyee.ca/News/2026/12/01/Will-Conservatives-Reverse-Residential-Zoning-Changes/",
+      "description": "The new BC government is backing out of rules that forced municipalities to allow denser housing.",
+      "score": 7.6,
+      "pubDate": "Tue, 01 Dec 2026 20:02:00 +0000"
+    },
+    {
+      "title": "Wrap Up Your Holiday Shopping with These Eight Books",
+      "link": "https://thetyee.ca/Presents/2026/12/02/Wrap-Up-Holiday-Shopping-Eight-Books/",
+      "description": "Find the perfect gift this holiday season from a Canadian independent literary publisher.",
+      "score": 4.5,
+      "pubDate": "Wed, 02 Dec 2026 08:30:00 +0000"
+    },
+    {
+      "title": "BC Shouldn’t Pit Harm Reduction Against Treatment, Doctor Says",
+      "link": "https://thetyee.ca/News/2026/12/02/BC-Harm-Reduction-Treatment/",
+      "description": "Premier Lorne Doerkson has instructed the new health minister to move funding to prevention and recovery.",
+      "score": 3.5,
+      "pubDate": "Wed, 02 Dec 2026 08:40:00 +0000"
+    }
+  ]
+}
