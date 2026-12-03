@@ -123,7 +123,7 @@ personalized: true
       <div style="padding:1.5rem;background:var(--card-bg,#1a2332);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08)"><h3>🎓 Tutorials</h3><p>Interactive tutorials — your first benefits application, accessibility setup.</p><a href="/tutorials/">Start →</a></div>
       <div style="padding:1.5rem;background:var(--card-bg,#1a2332);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08)"><h3>📰 Blog</h3><p>Community stories, advocacy updates, transparency reports.</p><a href="/blog/">Read →</a></div>
     </div>
-    <h2 style="text-align:center;margin:2rem 0 2rem">🌐 Connect &amp; Community</h2>
+    <h2 style="text-align:center;margin:2rem 0 2rem">🌐 Community</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem">
       <div style="padding:1.5rem;background:var(--card-bg,#1a2332);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08)"><h3>👥 Community Hub</h3><p>Join discussions, peer support, advocacy groups — your voice matters.</p><a href="/community/">Join →</a></div>
       <div style="padding:1.5rem;background:var(--card-bg,#1a2332);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08)"><h3>📅 Events &amp; Campaigns</h3><p>Meetups, support groups, advocacy gatherings — active campaigns for change.</p><a href="/events/">View →</a></div>
