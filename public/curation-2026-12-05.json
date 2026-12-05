@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T20:01:01.693Z",
+  "count": 7,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-05T20:01:01.690Z"
+    },
+    {
+      "title": "Manitoba Government Appoints Administration to Southern First Nations Network of Care",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76337",
+      "description": "",
+      "score": 13.1,
+      "pubDate": "Fri, 04 Dec 2026 16:51:00 EST"
+    },
+    {
+      "title": "Manitoba Government Appoints New Clean Environment Commission Chair",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76249",
+      "description": "",
+      "score": 10.5,
+      "pubDate": "Fri, 27 Nov 2026 14:11:00 EST"
+    },
+    {
+      "title": "Manitoba Government Introduces Comprehensive Presumptive Coverage Legislation for Firefighters",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76247",
+      "description": "",
+      "score": 9.5,
+      "pubDate": "Thu, 26 Nov 2026 16:26:00 EST"
+    },
+    {
+      "title": "Manitoba Government's Meth Sweep Results in 274 Per Cent Increase in Meth Seizures",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76248",
+      "description": "",
+      "score": 7.5,
+      "pubDate": "Fri, 27 Nov 2026 11:48:00 EST"
+    },
+    {
+      "title": "Nurses' unions call for tax credit as health care pressures rise",
+      "link": "https://rabble.ca/labour/nurses-unions-call-for-tax-credit-as-health-care-pressures-rise/",
+      "description": "",
+      "score": 5.6,
+      "pubDate": "Fri, 27 Nov 2026 18:49:14 +0000"
+    },
+    {
+      "title": "2026 Mitacs Innovation Awards celebrate Canadian ingenuity.",
+      "link": "https://rabble.ca/politics/canadian-politics/2026-mitacs-innovation-awards-celebrate-canadian-ingenuity/",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Fri, 04 Dec 2026 21:21:04 +0000"
+    }
+  ]
+}
