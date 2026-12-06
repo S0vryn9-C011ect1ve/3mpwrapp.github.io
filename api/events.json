@@ -5005,5 +5005,1031 @@
     "endDate": "2026-11-25",
     "updatedAt": "2026-11-21T23:22:10.840Z",
     "createdAt": "2026-11-21T23:22:10.840Z"
+  },
+  {
+    "id": "evw-20261122-40",
+    "title": "Accessible Santa",
+    "description": "Accessible Santa — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "52016 MUN 26E, Tachã©, MB",
+    "category": "info-session",
+    "tags": [
+      "seniors",
+      "public",
+      "persons-with-disabilities"
+    ],
+    "userBases": [
+      "seniors",
+      "public",
+      "persons_with_disabilities"
+    ],
+    "url": "https://www.eventbrite.com/e/accessible-santa-tickets-2005167926245",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-05",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261122-48",
+    "title": "Holding Space: Professional Facilitation Training",
+    "description": "Holding Space: Professional Facilitation Training — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "19700a Salish Rd, Pitt Meadows, BC",
+    "category": "workshop",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/holding-space-professional-facilitation-training-tickets-1993890383812",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261124-12",
+    "title": "Stand Up For Mental Health Summer Class Grad",
+    "description": "Stand Up For Mental Health Summer Class Grad — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "The Beaumont Studios, Vancouver, BC",
+    "category": "workshop",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/stand-up-for-mental-health-summer-class-grad-tickets-2003586235365",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261126-09",
+    "title": "Free Community Drum-Making Workshop with GICC",
+    "description": "Free Community Drum-Making Workshop with GICC — via Eventbrite (verify details at source link).",
+    "date": "2026-12-06",
+    "location": "Diyode Community Workshop, Guelph, ON",
+    "category": "workshop",
+    "tags": [
+      "indigenous",
+      "advocates",
+      "public"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/free-community-drum-making-workshop-with-gicc-tickets-2005232803294",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261126-10",
+    "title": "Coast Funds Open House Celebration",
+    "description": "Coast Funds Open House Celebration — via Eventbrite (verify details at source link).",
+    "date": "2026-12-09",
+    "location": "925 W Georgia St #800, Vancouver, BC",
+    "category": "public-event",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/coast-funds-open-house-celebration-tickets-2004960431623",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-09",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261126-12",
+    "title": "BE WITH: Grief",
+    "description": "BE WITH: Grief — via Eventbrite (verify details at source link).",
+    "date": "2026-12-11",
+    "location": "21 Pines Restorative Education Centre, Hamilton, ON",
+    "category": "educational",
+    "tags": [
+      "seniors",
+      "public"
+    ],
+    "userBases": [
+      "seniors",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/be-with-grief-tickets-2004555836468",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-11",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261127-08",
+    "title": "YOUTH PEER SUPPORT TRAINING",
+    "description": "YOUTH PEER SUPPORT TRAINING — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "68 Michaud St, West Nipissing, ON",
+    "category": "workshop",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/youth-peer-support-training-tickets-2005046824025",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261127-09",
+    "title": "Invasive Species Pencil-Making workshop",
+    "description": "Invasive Species Pencil-Making workshop — via Eventbrite (verify details at source link).",
+    "date": "2026-12-06",
+    "location": "Fraser River Discovery Centre, New Westminster, BC",
+    "category": "workshop",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/invasive-species-pencil-making-workshop-tickets-2003487932338",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261127-11",
+    "title": "Gatineau Veteran Job Fair - Gatineau Career Fair",
+    "description": "Gatineau Veteran Job Fair - Gatineau Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-07",
+    "location": "Gatineau, Gatineau, QC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/gatineau-veteran-job-fair-gatineau-career-fair-registration-2004168908155",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-07",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261127-14",
+    "title": "Beetle Pinning Workshop",
+    "description": "Beetle Pinning Workshop — via Eventbrite (verify details at source link).",
+    "date": "2026-12-06",
+    "location": "Lobe Studio, Vancouver, BC",
+    "category": "workshop",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/beetle-pinning-workshop-tickets-2004849516874",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261127-15",
+    "title": "Coping with Chronic Illness & Mental Health Challenges",
+    "description": "Coping with Chronic Illness & Mental Health Challenges — via Eventbrite (verify details at source link).",
+    "date": "2026-12-09",
+    "location": "Online",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/coping-with-chronic-illness-mental-health-challenges-tickets-2004492765822",
+    "source": "eventbrite.ca",
+    "isVirtual": true,
+    "endDate": "2026-12-09",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261128-15",
+    "title": "Delta Veteran Job Fair - Delta Career Fair",
+    "description": "Delta Veteran Job Fair - Delta Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-07",
+    "location": "Delta, Delta, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/delta-veteran-job-fair-delta-career-fair-registration-2004716785872",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-07",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261128-30",
+    "title": "Amplify Mental Health",
+    "description": "Amplify Mental Health — via Eventbrite (verify details at source link).",
+    "date": "2026-12-12",
+    "location": "Rivoli Toronto, Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/amplify-mental-health-tickets-2004567773171",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-13",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261129-05",
+    "title": "Beyond Limits Presents: Disability Self-Advocacy",
+    "description": "Beyond Limits Presents: Disability Self-Advocacy — via Eventbrite (verify details at source link).",
+    "date": "2026-12-07",
+    "location": "Canad Inns Destination Centre Fort Garry, Ambassador F, Winnipeg, MB",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies",
+      "persons-with-disabilities"
+    ],
+    "userBases": [
+      "advocates",
+      "allies",
+      "persons_with_disabilities"
+    ],
+    "url": "https://www.eventbrite.ca/e/beyond-limits-presents-disability-self-advocacy-registration-2003512305238",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-07",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261129-14",
+    "title": "December Family Constellations workshop",
+    "description": "December Family Constellations workshop — via Eventbrite (verify details at source link).",
+    "date": "2026-12-12",
+    "location": "Mahaya Health Services, Toronto, ON",
+    "category": "workshop",
+    "tags": [
+      "families"
+    ],
+    "userBases": [
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/december-family-constellations-workshop-tickets-2004483297502",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-12",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-01",
+    "title": "Lets Talk About: Mental Health",
+    "description": "Lets Talk About: Mental Health — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "The Jamii Hub, Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/lets-talk-about-mental-health-tickets-2005570243587",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-05",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-06",
+    "title": "Group Therapy for Queers 18-22",
+    "description": "Group Therapy for Queers 18-22 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-07",
+    "location": "119 W Pender St #127, Vancouver, BC",
+    "category": "support",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/group-therapy-for-queers-18-22-tickets-2003379348561",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-07",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-18",
+    "title": "Youth Climate Action & Leadership Forum 2026",
+    "description": "Youth Climate Action & Leadership Forum 2026 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-11",
+    "location": "University of Alberta, Edmonton, AB",
+    "category": "conference",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.co.uk/e/youth-climate-action-leadership-forum-2026-tickets-2004953996375",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-11",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-25",
+    "title": "Toronto Veteran Job Fair - Toronto Career Fair",
+    "description": "Toronto Veteran Job Fair - Toronto Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-07",
+    "location": "Toronto, Toronto, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/toronto-veteran-job-fair-toronto-career-fair-registration-2004168358511",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-07",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-26",
+    "title": "Maple Ridge Veteran Job Fair - Maple Ridge Career Fair",
+    "description": "Maple Ridge Veteran Job Fair - Maple Ridge Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "Maple Ridge, Maple Ridge, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/maple-ridge-veteran-job-fair-maple-ridge-career-fair-registration-2005480937470",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-27",
+    "title": "Dec 9 Hapé Ceremony - for cleansing body, mind and soul.",
+    "description": "Dec 9 Hapé Ceremony - for cleansing body, mind and soul. — via Eventbrite (verify details at source link).",
+    "date": "2026-12-09",
+    "location": "2912 Mcphadden Way SW, Edmonton, AB",
+    "category": "info-session",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/dec-9-hape-ceremony-for-cleansing-body-mind-and-soul-tickets-2003557566616",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-09",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261201-29",
+    "title": "Brick Stitch Earring Workshop",
+    "description": "Brick Stitch Earring Workshop — via Eventbrite (verify details at source link).",
+    "date": "2026-12-12",
+    "location": "The Redpoll Centre",
+    "category": "workshop",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/brick-stitch-earring-workshop-tickets-2005305131630",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-12",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261202-10",
+    "title": "Forum communautaire Espoir en commun — de l’écoute à l’action",
+    "description": "Forum communautaire Espoir en commun — de l’écoute à l’action — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "Centre communautaire Overbrook, Ottawa, ON",
+    "category": "conference",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/billets-forum-communautaire-espoir-en-commun-de-lecoute-a-laction-2005578403995",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-05",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261202-12",
+    "title": "ADJ Youth Conference",
+    "description": "ADJ Youth Conference — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "2239 Gladwin Crescent, Ottawa, ON",
+    "category": "conference",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/adj-youth-conference-tickets-2005518545958",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-05",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261202-15",
+    "title": "Stand Up For Mental Health Holiday Show",
+    "description": "Stand Up For Mental Health Holiday Show — via Eventbrite (verify details at source link).",
+    "date": "2026-12-06",
+    "location": "Enabling Arts, Vancouver, BC",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/stand-up-for-mental-health-holiday-show-tickets-2004172587159",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261202-24",
+    "title": "Combined Youth Activity - Feed the Homeless",
+    "description": "Combined Youth Activity - Feed the Homeless — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "Gateway Stake Center, Edmonton, AB",
+    "category": "info-session",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/combined-youth-activity-feed-the-homeless-tickets-2001507742537",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261202-29",
+    "title": "St. Catharines Veteran Job Fair - St. Catharines Career Fair",
+    "description": "St. Catharines Veteran Job Fair - St. Catharines Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "St. Catharines, St. Catharines, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/st-catharines-veteran-job-fair-st-catharines-career-fair-registration-2004690876376",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-06",
+    "title": "Kelowna Veteran Job Fair - Kelowna Career Fair",
+    "description": "Kelowna Veteran Job Fair - Kelowna Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "Kelowna, Kelowna, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/kelowna-veteran-job-fair-kelowna-career-fair-registration-2005478699777",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-08",
+    "title": "IN GOOD COMPANY: CONVERSATIONS ON ADVOCACY",
+    "description": "IN GOOD COMPANY: CONVERSATIONS ON ADVOCACY — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "Baked Cafe & Bakery, Whitehorse, YT",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/in-good-company-conversations-on-advocacy-tickets-2005051278348",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-10",
+    "title": "Stand Up For Mental Health Holiday Show",
+    "description": "Stand Up For Mental Health Holiday Show — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "Enabling Arts, Vancouver, BC",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/stand-up-for-mental-health-holiday-show-tickets-2004172671411",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-16",
+    "title": "YOUTH CLEANER ENERGY SYMPOSIUM 2026",
+    "description": "YOUTH CLEANER ENERGY SYMPOSIUM 2026 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-16",
+    "location": "First Nations University of Canada, Regina, SK",
+    "category": "conference",
+    "tags": [
+      "indigenous",
+      "advocates",
+      "families"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates",
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/youth-cleaner-energy-symposium-2026-tickets-1986345222030",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-16",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-27",
+    "title": "Black Youth Drop-In",
+    "description": "Black Youth Drop-In — via Eventbrite (verify details at source link).",
+    "date": "2026-12-09",
+    "location": "504 Oakwood Ave, Toronto, ON",
+    "category": "support",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/black-youth-drop-in-tickets-1993679631446",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-09",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261203-29",
+    "title": "Human Rights Day",
+    "description": "Human Rights Day — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "Fort McMurray Golf Club, Fort McMurray, AB",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.com/e/human-rights-day-tickets-2005476877326",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-08",
+    "title": "Suporting Children with Complex Health or Learning Needs",
+    "description": "Suporting Children with Complex Health or Learning Needs — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "Immigrant & Refugee Services Association (IRSA) PEI, Charlottetown, PE",
+    "category": "educational",
+    "tags": [
+      "persons-with-disabilities",
+      "advocates",
+      "families"
+    ],
+    "userBases": [
+      "persons_with_disabilities",
+      "advocates",
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/suporting-children-with-complex-health-or-learning-needs-tickets-2005482263436",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-15",
+    "title": "Conference on Migration, Human Rights, and Social Inclusion 2026",
+    "description": "Conference on Migration, Human Rights, and Social Inclusion 2026 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-17",
+    "location": "University of British Columbia, Vancouver, BC",
+    "category": "conference",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/conference-on-migration-human-rights-and-social-inclusion-2026-tickets-1993573063699",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-17",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-16",
+    "title": "Carrier Sekani Tribal Council AGA",
+    "description": "Carrier Sekani Tribal Council AGA — via Eventbrite (verify details at source link).",
+    "date": "2026-12-17",
+    "location": "House of Ancestors \"Uda Dune Baiyoh\" Conference Center and Cafè, Prince George, BC",
+    "category": "conference",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.com/e/carrier-sekani-tribal-council-aga-tickets-2004028143123",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-17",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-23",
+    "title": "Community Feast: Potluck, Cultural Exchange & Toy Drive (Hosted by GICC)",
+    "description": "Community Feast: Potluck, Cultural Exchange & Toy Drive (Hosted by GICC) — via Eventbrite (verify details at source link).",
+    "date": "2026-12-05",
+    "location": "Evergreen Seniors Community Centre, Guelph, ON",
+    "category": "public-event",
+    "tags": [
+      "indigenous",
+      "advocates",
+      "seniors",
+      "public"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates",
+      "seniors",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/community-feast-potluck-cultural-exchange-toy-drive-hosted-by-gicc-tickets-2005554024074",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-05",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-31",
+    "title": "Justice for Cassie-Fundraiser Social",
+    "description": "Justice for Cassie-Fundraiser Social — via Eventbrite (verify details at source link).",
+    "date": "2026-12-11",
+    "location": "1364 Main St, Winnipeg, MB",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.com/e/justice-for-cassie-fundraiser-social-tickets-2005975802625",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-12",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-32",
+    "title": "Lets Talk About: Mental Health",
+    "description": "Lets Talk About: Mental Health — via Eventbrite (verify details at source link).",
+    "date": "2026-12-11",
+    "location": "1033 College St, Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/lets-talk-about-mental-health-tickets-2005570243587",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-11",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261204-33",
+    "title": "Mental Health First Aid Course",
+    "description": "Mental Health First Aid Course — via Eventbrite (verify details at source link).",
+    "date": "2026-12-15",
+    "location": "Core Sciences Facility, The Ocean Frontier Institute, Room CSF 5310M, St. John's, NL",
+    "category": "educational",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/mental-health-first-aid-course-tickets-2005973526818",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-15",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-01",
+    "title": "HUMAN RIGHTS DAY LAUNCH:  Canadian Institute for People of Afrikan Ancestry",
+    "description": "HUMAN RIGHTS DAY LAUNCH:  Canadian Institute for People of Afrikan Ancestry — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "Caribbean African Canadian Social Services, Toronto, ON",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/human-rights-day-launch-canadian-institute-for-people-of-afrikan-ancestry-tickets-2004924034759",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-02",
+    "title": "Burnaby Veteran Job Fair - Burnaby Career Fair",
+    "description": "Burnaby Veteran Job Fair - Burnaby Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "Burnaby, Burnaby, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/burnaby-veteran-job-fair-burnaby-career-fair-registration-2004690414996",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-03",
+    "title": "Okanagan Veteran Job Fair - Okanagan Career Fair",
+    "description": "Okanagan Veteran Job Fair - Okanagan Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "Okanagan, Okanagan, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/okanagan-veteran-job-fair-okanagan-career-fair-registration-2004690371867",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-04",
+    "title": "Human Rights Day: Training, Celebration | IWB Podcast",
+    "description": "Human Rights Day: Training, Celebration | IWB Podcast — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "LinkedIn LIVE, TV & Radio, Toronto, ON",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/human-rights-day-training-celebration-iwb-podcast-tickets-1995144058587",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-05",
+    "title": "Toronto Health & Wellness Industry Networking Event",
+    "description": "Toronto Health & Wellness Industry Networking Event — via Eventbrite (verify details at source link).",
+    "date": "2026-12-16",
+    "location": "Gatherings Restobar, Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/toronto-health-wellness-industry-networking-event-tickets-1995204925642",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-16",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-06",
+    "title": "Mental Health First Aid Essentials",
+    "description": "Mental Health First Aid Essentials — via Eventbrite (verify details at source link).",
+    "date": "2026-12-18",
+    "location": "Days Inn by Wyndham Steinbach, Steinbach, MB",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/mental-health-first-aid-essentials-tickets-2004167524015",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-18",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261205-07",
+    "title": "December 6th Vigil",
+    "description": "December 6th Vigil — via Eventbrite (verify details at source link).",
+    "date": "2026-12-06",
+    "location": "Unifor Local 707 Union Hall, Oakville, ON",
+    "category": "vigil",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/december-6th-vigil-tickets-2005972856814",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-06",
+    "updatedAt": "2026-12-06T01:44:20.048Z",
+    "createdAt": "2026-12-06T01:41:14.199Z"
   }
 ]
