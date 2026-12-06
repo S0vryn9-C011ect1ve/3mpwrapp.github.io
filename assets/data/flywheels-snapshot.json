@@ -1,13 +1,13 @@
 {
-  "total": 2748,
+  "total": 2793,
   "verified": 29,
   "by_community": {
-    "disability": 1210,
-    "accessibility": 887,
-    "injured_workers": 684,
-    "welfare_social": 549,
-    "elderly": 166,
-    "veterans": 94,
+    "disability": 1234,
+    "accessibility": 901,
+    "injured_workers": 695,
+    "welfare_social": 557,
+    "elderly": 167,
+    "veterans": 96,
     "public_allies": 11,
     "indigenous": 8,
     "vulnerable_communities": 6,
@@ -16,10 +16,10 @@
     "advocates": 1
   },
   "by_jurisdiction": {
-    "CA-ON": 1293,
-    "INTL": 840,
-    "CA-FED": 414,
-    "CA-AB": 147,
+    "CA-ON": 1312,
+    "INTL": 848,
+    "CA-FED": 427,
+    "CA-AB": 152,
     "CA-BC": 25,
     "CA-MB": 6,
     "CA-YT": 5,
@@ -31,8 +31,8 @@
     "CA-NL": 1
   },
   "by_source": {
-    "x": 2270,
-    "news": 273,
+    "x": 2313,
+    "news": 275,
     "reddit": 171,
     "manual_curation": 22,
     "wsib-research-dossier": 9,
@@ -40,425 +40,421 @@
   },
   "by_classification": {
     "unclassified": 2505,
-    "community_reported_experience": 200,
-    "unverified_signal": 43
+    "community_reported_experience": 243,
+    "unverified_signal": 45
   },
   "withheld_by_classification": {
     "unclassified": 418,
-    "community_reported_experience": 7
+    "community_reported_experience": 9
   },
   "recent": [
     {
-      "id": "news-a5cdd7d5e35c",
-      "source": "news",
-      "title": "Disability pension changes won’t impact veterans: Finance minister",
+      "id": "3b8e4cca8dda",
+      "source": "x",
+      "title": "@LiseVaugeois Start at Canada Post. They're not accommodating injured workers. Meanwhile @CdnHumanRights is quite and dragging cases.",
       "communities": [
-        "disability",
-        "elderly",
-        "veterans"
+        "injured_workers",
+        "accessibility"
       ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-04",
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-05",
       "flywheels": [
-        "evidence",
         "knowledge"
       ],
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajc5WGpqTEZuaTR3N3RTQl8tOU1lVS1McFl5REVFV3FONHBKbWdrNnhKYUtyMmo0NWdQYXlVMHZKX1RaVzBWYWM3YU94dmxwTElUQWhCZFBDTC12SnpScGkxa1FIN1U2TGhwV1JDTlBDM2VFQTJPbTZmR2duakhEUnMtS3dfMFp3dTVOczhKT0pBUQ?oc=5",
-      "classification": "unverified_signal",
-      "confidence": "low"
-    },
-    {
-      "id": "e39190cc5577",
-      "source": "x",
-      "title": "Why won't the auditor general investigate the financial abuse of injured workers by the @WSIB  Seems the auditor general is too friendly with Jefery Lang and the @WSIB  https://t.co/oj7PDlh2xU",
-      "communities": [
-        "injured_workers"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/fightthewcb/status/2128467892966510908",
+      "url": "https://x.com/GeorgeArianitis/status/2129043726832181303",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "88ecbe751b2d",
+      "id": "732a1ff346d6",
       "source": "x",
-      "title": "Under WSIB policy, certain workers diagnosed with PTSD benefit from a presumption of work-related entitlement  This applies to specific first responders and other designated workers who meet the eligi",
+      "title": "Beginning January 1, 2027, a change to New York State’s Workers’ Compensation Law will help injured workers receive necessary medical care sooner, including workers whose injuries do not require them ",
       "communities": [
         "injured_workers"
       ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "jurisdiction": "INTL",
+      "date": "2026-12-05",
       "flywheels": [
-        "evidence"
+        "knowledge"
       ],
-      "url": "https://x.com/askoea/status/2128474348226801714",
+      "url": "https://x.com/LipsitzGreen/status/2128538356447396300",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "d70c66643bf9",
+      "id": "d261d03025ce",
       "source": "x",
-      "title": "En vertu de la politique de la Commission de la sécurité professionnelle et de l'assurance contre les accidents du travail (WSIB), certains travailleurs ayant reçu un diagnostic d’état de stress post-",
+      "title": "@Teachers__Unite @angryteacheron1 And they should be arguing for danger pay!!! WSIB has been receiving many reports on metal water bottle injuries on eductors!!!",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/AskoeaFR/status/2128474339481985091",
+      "url": "https://x.com/vinoandvine225/status/2129017295137898965",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "9021453952ac",
+      "id": "c0e420708bbc",
       "source": "x",
-      "title": "@jimkita0 @RobinLennox Is WSIB to be managed by a Boston firm? Do we need Staples supplying our schools,  Service Ontario businesses and Beer Stores gone? Ford is contributing to the 51st state! We al",
+      "title": "Frontline care work is the largest growing industry in Canada, and they are not covered by WSIB.",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/wilmab_tl/status/2128432053335007657",
+      "url": "https://x.com/RefereeTheRoom/status/2128971133290525070",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "95214121eff5",
+      "id": "ec928931f68b",
       "source": "x",
-      "title": "WSIAT Procedures Artificial Intelligence (AI) Strategy Effective date: September 16, 2025 * This document outlines the AI strategy for the Workplace Safety and Insurance Appeals Tribunal (WSIAT). PDF:",
+      "title": "Ontario scraps plan to extend WSIB coverage to 29,000 front-line care workers https://t.co/iqwYL1wbuL",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "evidence"
       ],
-      "url": "https://x.com/occupywsib/status/2128312352231813341",
+      "url": "https://x.com/TorontoStar/status/2128635683698786485",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "98d4ba10b5da",
+      "id": "7996afd368b8",
       "source": "x",
-      "title": "@yegwave He better have had those fucking gloves on!  Alberta is gonna fuck him with WCB and he’s gonna have to prove his hands haven’t grown back every year.",
+      "title": "@Corruptario4eva WSIB is one of the worst of the scams.",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/The_Brian_Life/status/2128967503720178133",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "31e586bc12cd",
+      "source": "x",
+      "title": "@NatKusendova @SEIU Give them WSIB protection! You’re treating those that care for our elderly and infirm as second class citizens for corporate profit !",
+      "communities": [
+        "injured_workers",
+        "elderly"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/BannerTap/status/2128958771045232992",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "3a32d92ba9a9",
+      "source": "x",
+      "title": "@Dirtbaglefty3 @yegwave What does WCB in Alberta have to do with what government is in charge you retard",
       "communities": [
         "injured_workers"
       ],
       "jurisdiction": "CA-AB",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/Dirtbaglefty3/status/2128299727892681190",
+      "url": "https://x.com/Gbergo98/status/2128811546633539665",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "93e262a1db40",
+      "id": "cfeb725e21bd",
       "source": "x",
-      "title": "@terrynewman Those immigrants coming will be shocked at prices.  Probably end up on the street collecting ODSP.",
+      "title": "@Lostinthewood14 @TMSCalgary @TheBreakdownAB It’s the workers compensation board, in my experience the weight of evidence ALWAYS favours the worker.",
       "communities": [
-        "disability",
-        "welfare_social"
+        "injured_workers"
       ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "jurisdiction": "INTL",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/Wallace48296440/status/2128462314684715507",
+      "url": "https://x.com/StaceyKram91194/status/2128860710881169809",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "8d6a5eff2213",
+      "id": "6e2fd3899bae",
       "source": "x",
-      "title": "@mirshahidraza Canadians are cruelly neglected disability benefits. My son is on ODSP and one day I won’t be around. I provided for him with Henson trust wording that will allow him to inherit the hou",
+      "title": "@lesliechurch \"These conversations matter, and so does what we do with them..\"  Which traditionally has been jack shit. nada. zip.  That's why the Canada Disability Benefit isn't even what YOU guys pr",
       "communities": [
-        "disability",
-        "welfare_social"
+        "disability"
       ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/GalaOfWonder/status/2128460188222914785",
+      "url": "https://x.com/The280Times/status/2128972686126919814",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "fa198db7d412",
+      "id": "98b197dd5d4a",
       "source": "x",
-      "title": "They expect ODSP recipients to survive on $1400/month",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/carriedammit/status/2128293041270337643",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "14a06e99f97a",
-      "source": "x",
-      "title": "\"Tough economic times\" is code for the conservatives having to adopt eugenic methods when it comes to housing, healthcare, ODSP/OW &amp; homelessness.  History repeats itself, governments only care ab",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/CharcoalEpitaph/status/2128286071465136627",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "ead3899d7b91",
-      "source": "x",
-      "title": "My slumlord was just fined again. How much money is this bitch raking in that she has no problem with such huge fines?? It's grotesque. #Toronto #slumlord #ODSP  https://t.co/BCyPTsTEHb",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/KAF_KellyAF/status/2128271998694359114",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "d3c5e328a30a",
-      "source": "x",
-      "title": "Even if the UCP returned all the Canada Disability Benefit, they clawed back from the Severely Disabled of this Province, quadrupled my AISH Payment, suddenly decided Accessibility was paramount and m",
-      "communities": [
-        "disability",
-        "accessibility"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/BSwirlsi/status/2128441956133159230",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "22bbb9d7329f",
-      "source": "x",
-      "title": "@DonofVaughan Every single province in this country provides legislated poverty benefits to Canadians that are unable to work. Mark Carney and the Libs did not raise the Canada Disability Benefit at a",
+      "title": "Income support and work: From surviving to thriving.  Adequate income support and inclusive employment are both essential components of financial security.  People with an intellectual disability shou",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/FBananapants/status/2128419838020538378",
+      "url": "https://x.com/InclusionCA/status/2128564869502796198",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "bde4bff8e48a",
+      "id": "ea248bea7b38",
       "source": "x",
-      "title": "@MickeyDjuric Every single province in this country provides legislated poverty benefits to Canadians that are unable to work. Mark Carney and the Libs did not raise the Canada Disability Benefit at a",
+      "title": "Making it happen: People, programs and plain language.  Creating a disability benefit or financial support program is only part of the work. We must also ensure people can understand, access and benef",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/InclusionCA/status/2128577327713882295",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "063953663342",
+      "source": "x",
+      "title": "We are now into our first panel of the day: Unlocking the federal toolbox: What works and what needs to change.  The Disability Tax Credit (DTC), Registered Disability Savings Plan (RDSP) and Canada D",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/InclusionCA/status/2128518344181530797",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "c8debe4ac64e",
+      "source": "x",
+      "title": "@RiverWardRiley Being ripped off by Rogers $323.00 this month half of our ODSP check. This is illegal.",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/toddsams15/status/2129141022621921326",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "5e49969de969",
+      "source": "x",
+      "title": "@ctvottawa being ripped off by rogers xfinity monthly to the tune of $323 this month we are on ODSP and i am not working yet no support is there to help me to find a job.",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/toddsams15/status/2129137786926100896",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "b0a9243f2d42",
+      "source": "x",
+      "title": "@RogersHelps $323 dollar bill i will now report this to ODSP and the CRTC for tripling our bill it is always more expensive every month.  You cannot double charge our package this is illegal you will ",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/toddsams15/status/2129134435467513960",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "29ea4d9d9d94",
+      "source": "x",
+      "title": "@RogersHelps you bring our bill down to an affordable ampount since we are on ODSP and i am not working or else i will make your lives a living hell on earth and will expose you people for the rip off",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/toddsams15/status/2129133467573072369",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "1277369685f0",
+      "source": "x",
+      "title": "December is a long tough month after rent paid. Very hard living on ODSP. $500 for bills, food, laundry help a lot. #mutualaid #mutualaidboost #mutualaidthread #mutualaidcanada E-transfer: Orvillelloy",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/OrvilleLloyd/status/2129018232157679728",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "fd425c029f39",
+      "source": "x",
+      "title": "Federal benefit payments arrive on different dates in December: CCB on 11 December, Canada Disability Benefit on 17 December, and CPP and OAS on 22 December. The Canada Groceries and Essentials Benefi",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-05",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/coincamps/status/2129145687623311386",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "679910e0ea0e",
+      "source": "x",
+      "title": "@PattyHajdu @CQualtro There is nothing to celebrate. The Liberal's Canada Disability Benefit is still locked behind the Disability Tax Credit, it's a SUPER low amount that doesn't help anyone on legis",
       "communities": [
         "disability",
         "welfare_social"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/FBananapants/status/2128419718151237655",
+      "url": "https://x.com/FBananapants/status/2129088686566621359",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "74c814f4c36c",
+      "id": "8188fb6ec109",
       "source": "x",
-      "title": "I'm proud to stand (well, sit 😉) with @MarieFrRenaud and @albertaNDP as they release their Accessibility and Disability Rights Blueprint 💚  The promises: ✅ An Accessible Alberta Act ✅ End the Canada D",
+      "title": "Canadians deserve a dedicated disability minister. You are currently denying disabled single parents the full Canada disability benefit due to the punitive $23,000 income threshold. You count the mone",
       "communities": [
-        "disability",
-        "accessibility"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/zacharyweeks/status/2128334106299941238",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "3eec83ee9367",
-      "source": "x",
-      "title": "@neudorf_ab @UCPCaucus Unaffordable for people on AISH /ADAP/INCOME SUPPORT/ALBERTA WORKS and Seniors  Your grifting for votes here , nothing more  Your corrupt and heartless",
-      "communities": [
-        "disability",
-        "elderly",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Novascotia84/status/2128350825554788849",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "0b5287c22f06",
-      "source": "x",
-      "title": "This is a day to celebrate the progress that has been made, reflect on the work that remains, and renew our commitment to a more accessible, inclusive, and equitable future. #Accessibility #Inclusion ",
-      "communities": [
-        "accessibility"
+        "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/PBC_CLCC_en/status/2128474907575210134",
+      "url": "https://x.com/MY_KINDA_SEX_ED/status/2129049394989203536",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "197d00bdb1a2",
+      "id": "30cd99d40e35",
       "source": "x",
-      "title": "i don't want to hear about how good you think americans have it for housing, food accessibility and healthcare when you live in fucking canada https://t.co/OzbirJvZHM",
+      "title": "@PattyHajdu @CQualtro Canadians deserve a dedicated disability minister. You are currently denying disabled single parents the full Canada disability benefit due to the punitive $23,000 income thresho",
       "communities": [
-        "accessibility"
+        "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/ricowhatdoido/status/2128390925021851867",
+      "url": "https://x.com/MY_KINDA_SEX_ED/status/2129049376626459084",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "776acd875d5b",
+      "id": "edd6194d5b54",
       "source": "x",
-      "title": "Only 13 per cent of Canadians happy with pace of accessibility progress: survey https://t.co/r1S1iChv12",
+      "title": "@EDSCanadaFnd If you are applying for CPP disability, with a diagnosis of gHSD and its comorbidities, approval presidence exists in the CanLii archive which may help as a reference. 2020SST396.",
       "communities": [
-        "accessibility"
+        "disability"
       ],
       "jurisdiction": "CA-FED",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/CTVNews/status/2128099410177310827",
+      "url": "https://x.com/DizziHeds/status/2128657290337100194",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "153b1dfcd67a",
+      "id": "733895d3719b",
       "source": "x",
-      "title": "The split:  Swift/SwiftUI owns UI, navigation, accessibility, Apple frameworks and the app lifecycle.  Rust owns business logic, crypto, data validation, networking and state machines, compiled to a s",
+      "title": "@CanRevAgency You can’t get a DTC if you don’t have a primary care provider, which millions of Canadians don’t. This should have never been the gateway to access the Canada Disability Benefit. I’m ver",
       "communities": [
-        "accessibility"
+        "disability"
       ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-03",
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/gudmundurjon/status/2128474771293675610",
+      "url": "https://x.com/AnhedoniaOakley/status/2128549772034535903",
       "classification": "community_reported_experience",
       "confidence": "low"
     },
     {
-      "id": "81a2c7404d0a",
+      "id": "b2f27a000e97",
       "source": "x",
-      "title": "@sea_two_go Accessibility labels suddenly matter a lot for every app dev out there",
+      "title": "@McDougallYYC Yeah, your government is the only one stealing the disability benefit from people with disabilities and you just kicked everyone off aish and onto your adap scheme. I see very clearly ho",
       "communities": [
-        "accessibility"
+        "disability"
       ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-03",
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-05",
       "flywheels": [
         "knowledge"
       ],
-      "url": "https://x.com/Fanfulladev/status/2128456161481613426",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "99bcf10ef6e3",
-      "source": "x",
-      "title": "Large areas of our UI, like our images, are entirely invisible to users with visual accessibility needs because we didn’t bother to add accessibility labels.  Screen-reading the login screen tries its",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/jacobtechtavern/status/2128436721796763695",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "080f26f567c7",
-      "source": "x",
-      "title": "ESET found TZRat, Android malware posing as Chrome. With Accessibility access, it can watch your screen. It was never on Google Play.  Install FG Wallet only from Google Play or the App Store, via htt",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/fg_wallet/status/2128427895622406346",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "554abf7d4bed",
-      "source": "x",
-      "title": "Technology creates the biggest impact when it becomes accessible to everyone.  Crypto has the potential to make financial services more open, efficient, and connected across borders. The journey towar",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-03",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/DurovPD/status/2128473743811039235",
+      "url": "https://x.com/miserablebytch/status/2129176712139460886",
       "classification": "community_reported_experience",
       "confidence": "low"
     }
