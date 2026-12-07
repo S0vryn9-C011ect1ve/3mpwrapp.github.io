@@ -92,14 +92,15 @@
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu">Menu</button>
   {%- assign current = page.url | default: '/' -%}
   {%- assign lang_code = page.lang | default: 'en' -%}
-  {%- assign switch_to = site.data.locales[lang_code].switch_href -%}
+  {%- assign switch_to = site.data.locales[lang_code].switch_href | default: '/' -%}
+  {%- assign switch_label = site.data.locales[lang_code].switch_label | default: 'English' -%}
   {%- if current == '/about/' -%}{% assign switch_to = '/fr/about/' %}{%- endif -%}
   {%- if current == '/fr/about/' -%}{% assign switch_to = '/about/' %}{%- endif -%}
   {%- if current == '/features/' -%}{% assign switch_to = '/fr/features/' %}{%- endif -%}
   {%- if current == '/fr/features/' -%}{% assign switch_to = '/features/' %}{%- endif -%}
   {%- if current == '/user-guide/' -%}{% assign switch_to = '/fr/user-guide/' %}{%- endif -%}
   {%- if current == '/fr/user-guide/' -%}{% assign switch_to = '/user-guide/' %}{%- endif -%}
-  <a class="lang-switch" href="{{ switch_to | relative_url }}">{{ site.data.locales[lang_code].switch_label }}</a>
+  <a class="lang-switch" href="{{ switch_to | relative_url }}">{{ switch_label }}</a>
   </div>
 
   <!-- Global site search (inline results, no separate page) -->

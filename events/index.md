@@ -499,7 +499,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
         
                 ${event.imageUrl ? `
         <figure style="margin: 1.5rem 0;">
-          <a href="${event.imageUrl}" target="_blank" rel="noopener noreferrer">
+          <a href="${event.imageUrl}" target="_blank" rel="noopener noreferrer" aria-label="View event poster">
             <img src="${event.imageUrl}" alt="${(event.imageAlt || ('Event poster: ' + event.title)).replace(/"/g, '&quot;')}" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; border: 2px solid rgba(0,0,0,0.15); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
           </a>
           <figcaption style="margin-top: 0.5rem; font-size: 1.25rem; color: #333;">Event poster — select to view full size</figcaption>

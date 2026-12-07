@@ -66,7 +66,7 @@ The Five Sails culinary director made a splash on the show.
 **Score:** 7.50
 
 ## 12. Straight, No Chaser: Kabir Sehgal is an average guy who loves weird rabbit holes
-<h3>Get the best of Vancouver in your inbox, every Tuesday and Thursday. <a class="c-link" href="http://newsletter.straight.com/subscribe/?utm_source=straight&amp;utm_medium=article" target="_blank" rel="noopener noreferrer" data-stringify-link="http://newsletter.straight.com/subscribe/?utm_source=s&lt;/body&gt;&lt;/html&gt;"></a></h3>
+<h3>Get the best of Vancouver in your inbox, every Tuesday and Thursday. <a class="c-link" href="http://newsletter.straight.com/subscribe/?utm_source=straight&amp;utm_medium=article" target="_blank" rel="noopener noreferrer" data-stringify-link="http://newsletter.straight.com/subscribe/?utm_source=s&lt;/body&gt;&lt;/html&gt;" aria-label="Subscribe to Vancouver newsletter"></a></h3>
 📍 [Source](https://www.straight.com/food/straight-no-chaser-kabir-sehgal-is-an-average-guy-who-loves-weird-rabbit-holes)
 **Score:** 8.10
 
