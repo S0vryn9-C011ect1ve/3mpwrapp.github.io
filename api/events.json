@@ -6031,5 +6031,73 @@
     "endDate": "2026-12-06",
     "updatedAt": "2026-12-06T01:52:46.433Z",
     "createdAt": "2026-12-06T01:41:14.199Z"
+  },
+  {
+    "id": "evw-20261207-01",
+    "title": "OHC webinar and peer support session",
+    "description": "All are welcome to join Manitoba’s Occupational Health Centre (OHC) free webinar and peer support session for injured and ill workers and their allies. Part 1 – Doing Work That Hurts by Garvin Pinette (First Hour) Over time, repeated exposure to stressful and emotionally challenging situations can affect our well-being, relationships, and ability to do the work we care about. Join Garvin Pinette f",
+    "date": "2026-12-08",
+    "location": "Online",
+    "category": "workshop",
+    "tags": [
+      "injured-workers",
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "userBases": [
+      "injured_workers",
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "url": "https://injuredworkersonline.org/iwevents/event/ohc-webinar-and-peer-support-session/",
+    "source": "injuredworkersonline.org",
+    "isVirtual": true,
+    "time": "10:00",
+    "updatedAt": "2026-12-07T21:14:29.853Z",
+    "createdAt": "2026-12-07T21:14:29.853Z"
+  },
+  {
+    "id": "evw-20261207-03",
+    "title": "Queer Rights & Button Making Cafe",
+    "description": "Queer Rights & Button Making Cafe — via Eventbrite (verify details at source link).",
+    "date": "2026-12-10",
+    "location": "147 Besserer St, Ottawa, ON",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/queer-rights-button-making-cafe-tickets-2005411401486",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-10",
+    "updatedAt": "2026-12-07T21:14:29.853Z",
+    "createdAt": "2026-12-07T21:14:29.853Z"
+  },
+  {
+    "id": "evw-20261207-06",
+    "title": "Our Bodies, Our Stories: A Community Health Gathering for BIPOC Women",
+    "description": "Our Bodies, Our Stories: A Community Health Gathering for BIPOC Women — via Eventbrite (verify details at source link).",
+    "date": "2027-01-16",
+    "location": "Creekside Community Recreation Centre, Vancouver, BC",
+    "category": "educational",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/our-bodies-our-stories-a-community-health-gathering-for-bipoc-women-tickets-2004051541107",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-16",
+    "updatedAt": "2026-12-07T21:14:29.853Z",
+    "createdAt": "2026-12-07T21:14:29.853Z"
   }
 ]
