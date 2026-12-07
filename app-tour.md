@@ -991,7 +991,7 @@ permalink: /app-tour/
     </div>
     <div class="preview-card">
       <a href="/user-guide/#complexity-mode?utm_source=app_tour&utm_campaign=visual_refresh" title="Standard & Power modes" aria-label="Standard & Power modes">
-        <img src="/assets/images/screenshots/1-Official3mpwrAppScreenshots/laptop/settings/Settings-ComplexityModes2- StandardANDPowerUserMode.png" alt="Complexity modes: Standard (50 features) and Power User (150+ features) for advanced advocacy - 3mpwrApp" loading="lazy">
+        <img src="/assets/images/screenshots/1-Official3mpwrAppScreenshots/laptop/settings/Settings-ComplexityModes2- StandardANDPowerUserMode.png" alt="Complexity modes: Simple (5 features), Standard (17 features), Power User (all 50 features) for advanced advocacy - 3mpwrApp" loading="lazy">
       </a>
       <div class="caption">Standard & Power Modes | <a href="/user-guide/#complexity-mode">Advanced</a></div>
     </div>

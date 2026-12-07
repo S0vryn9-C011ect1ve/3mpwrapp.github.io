@@ -327,7 +327,7 @@ Contrast meets WCAG 2.2 AAA standards (maximum contrast).
 Complexity Mode lets you choose:
 - **Simple** (5 essential tools for crisis/bad days)
 - **Standard** (17 tools for regular use)
-- **Power User** (all 31 features)
+- **Power User** (all 50 features)
 
 You can switch as many times per day as you want. Perfect for managing disability.
 

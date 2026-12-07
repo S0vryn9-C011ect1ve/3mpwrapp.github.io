@@ -246,7 +246,7 @@ https://3mpwrapp.ca/user-guide/#complexity-mode?utm_source=mastodon&utm_medium=s
 
 **Bluesky** (295 chars):
 Simple Mode = 5 features  
-Power Mode = 150+ features
+Power Mode = 50 features
 
 Same app. YOUR choice. Switch anytime.
 
