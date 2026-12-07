@@ -1,0 +1,355 @@
+/* ============================================
+   3mpwrApp Print Stylesheet
+   Optimized for printing guides, letter templates,
+   and accessibility documentation
+   ============================================ */
+
+/* Hide non-essential elements when printing */
+@media print {
+  /* Navigation and interactive elements */
+  nav,
+  .skip-link,
+  .accessibility-toolbar,
+  .toolbar-toggle,
+  .theme-toggle,
+  .contrast-toggle,
+  .mobile-menu-toggle,
+  .search-toggle,
+  .social-share,
+  .back-to-top,
+  .cookie-consent,
+  .newsletter-popup,
+  .feedback-widget,
+  .chat-widget,
+  .banner,
+  .hero-banner,
+  .compliance-badge,
+  .commitment-card,
+  .goal-card {
+    display: none !important;
+  }
+
+  /* Hide decorative elements */
+  .decorative,
+  .hero-image,
+  .promo-badge,
+  .advertisement,
+  .sponsor-logo {
+    display: none !important;
+  }
+
+  /* Hide interactive form controls that don't print well */
+  button,
+  .button,
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-outline,
+  input[type="button"],
+  input[type="submit"],
+  .help-button,
+  .filter-chip,
+  .category-chip {
+    display: none !important;
+  }
+
+  /* Base page setup */
+  body {
+    background: white !important;
+    color: #000000 !important;
+    font-size: 12pt !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Links - show URLs in print */
+  a {
+    color: #000000 !important;
+    text-decoration: underline !important;
+    font-weight: bold !important;
+  }
+
+  /* Show link URLs after link text for print */
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    font-weight: normal;
+    color: #666666;
+  }
+
+  /* Don't show URLs for internal anchor links */
+  a[href^="#"]:after {
+    content: "";
+  }
+
+  /* Don't show URLs for javascript links */
+  a[href^="javascript:"]:after {
+    content: "";
+  }
+
+  /* Headings - prevent orphan headings */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid !important;
+    color: #000000 !important;
+  }
+
+  h1 {
+    font-size: 18pt !important;
+    margin-top: 0 !important;
+  }
+
+  h2 {
+    font-size: 15pt !important;
+  }
+
+  h3 {
+    font-size: 13pt !important;
+  }
+
+  /* Paragraphs and text */
+  p {
+    page-break-inside: avoid !important;
+    orphans: 2 !important;
+    widows: 2 !important;
+  }
+
+  /* Lists */
+  ul, ol {
+    page-break-inside: avoid !important;
+  }
+
+  li {
+    page-break-after: avoid !important;
+  }
+
+  /* Tables */
+  table {
+    page-break-inside: auto !important;
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  th, td {
+    border: 1px solid #000000 !important;
+    padding: 4pt !important;
+    font-size: 10pt !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+  }
+
+  /* Images - scale down for print */
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Hide background images and colors */
+  * {
+    background: white !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Restore text colors for links and specific elements */
+  a {
+    color: #000000 !important;
+  }
+
+  /* Cards and panels */
+  .card,
+  .panel,
+  .feature-card,
+  .commitment-card,
+  .goal-card,
+  .info-box,
+  .warning-box,
+  .error-box,
+  .success-box {
+    border: 1px solid #000000 !important;
+    page-break-inside: avoid !important;
+    margin-bottom: 12pt !important;
+    padding: 8pt !important;
+    background: white !important;
+  }
+
+  /* Feature sections */
+  .feature-box,
+  .resource-box,
+  .step-box,
+  .warning-box,
+  .tip-box {
+    border: 1px solid #666666 !important;
+    page-break-inside: avoid !important;
+    margin-bottom: 10pt !important;
+    padding: 8pt !important;
+    background: white !important;
+  }
+
+  /* Forms - print form fields */
+  .form-group {
+    page-break-inside: avoid !important;
+    margin-bottom: 10pt !important;
+  }
+
+  label {
+    font-weight: bold !important;
+    font-size: 11pt !important;
+  }
+
+  input, select, textarea {
+    border: 1px solid #000000 !important;
+    font-size: 11pt !important;
+    padding: 4pt !important;
+    background: white !important;
+  }
+
+  /* Letter templates - special handling */
+  .letter-template,
+  .appeal-letter,
+  .document-template {
+    page-break-inside: auto !important;
+    border: 1px solid #000000 !important;
+    padding: 16pt !important;
+    margin-bottom: 16pt !important;
+    font-family: "Times New Roman", serif !important;
+    font-size: 12pt !important;
+    line-height: 1.6 !important;
+  }
+
+  .letter-header {
+    text-align: center !important;
+    margin-bottom: 16pt !important;
+    page-break-after: avoid !important;
+  }
+
+  .letter-body {
+    text-align: justify !important;
+  }
+
+  .letter-signature {
+    margin-top: 24pt !important;
+    page-break-after: avoid !important;
+  }
+
+  /* Accessibility toolbar - hide in print */
+  .accessibility-toolbar,
+  #accessibility-toolbar {
+    display: none !important;
+  }
+
+  /* Skip links - hide in print */
+  .skip-link {
+    display: none !important;
+  }
+
+  /* QR codes - ensure they print at good size */
+  .qr-code {
+    page-break-inside: avoid !important;
+    width: 100pt !important;
+    height: 100pt !important;
+  }
+
+  /* Footer */
+  footer {
+    page-break-before: always !important;
+    border-top: 2px solid #000000 !important;
+    margin-top: 24pt !important;
+    padding-top: 12pt !important;
+    font-size: 9pt !important;
+    color: #333333 !important;
+  }
+
+  /* Page numbers */
+  @page {
+    margin: 2cm 1.5cm 2cm 1.5cm;
+    @bottom-center {
+      content: "3mpwrApp - Page " counter(page) " of " counter(pages);
+      font-size: 9pt;
+      color: #666666;
+    }
+    @bottom-right {
+      content: "Printed " counter(page);
+      font-size: 9pt;
+      color: #666666;
+    }
+  }
+
+  /* Ensure content doesn't break awkwardly */
+  .section {
+    page-break-inside: avoid !important;
+    margin-bottom: 16pt !important;
+  }
+
+  /* Print-only notes */
+  .print-note {
+    display: block !important;
+    font-size: 9pt;
+    color: #666666;
+    font-style: italic;
+    margin-top: 8pt !important;
+  }
+
+  /* Hide screen-only content */
+  .screen-only,
+  .js-only,
+  .interactive-only {
+    display: none !important;
+  }
+
+  /* Show print-only content */
+  .print-only {
+    display: block !important;
+  }
+}
+
+/* ============================================
+   Print-specific enhancements
+   ============================================ */
+
+/* Larger touch targets become print-friendly sizes */
+@media print {
+  .touch-target,
+  [role="button"],
+  [role="link"] {
+    min-height: auto !important;
+    min-width: auto !important;
+    padding: 4pt 8pt !important;
+  }
+
+  /* Ensure sufficient contrast for print */
+  .low-contrast-text {
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+}
+
+/* High contrast print mode */
+@media print and (forced-colors: active) {
+  * {
+    forced-color-adjust: exact !important;
+  }
+
+  a {
+    color: LinkText !important;
+    border-bottom: 1px solid LinkText !important;
+  }
+
+  button,
+  .button,
+  .btn {
+    color: ButtonText !important;
+    border: 1px solid ButtonBorder !important;
+    background: ButtonFace !important;
+  }
+
+  .card,
+  .panel,
+  .feature-box {
+    border: 1px solid ButtonBorder !important;
+    background: Canvas !important;
+  }
+}
