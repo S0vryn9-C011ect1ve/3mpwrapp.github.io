@@ -5,33 +5,12 @@
     "imgs_no_alt": 0,
     "links_no_name": 0,
     "controls_no_label": 0,
-    "broken_internal": 24,
+    "broken_internal": 3,
     "duplicate_ids": 38
   },
   "broken": [
-    "fr\\accessibility.html -> /fr/accessibility-walkthrough/",
-    "fr\\roadmap.html -> /fr/crisis-resources",
-    "wins\\index.html -> /guides/wsiat-nel-benefits-guide/",
-    "wsib\\research\\transparency\\2026\\04\\20\\wsib-transparency-gap-outcome-obscurity-REVISED\\index.html -> /docs/data-sources-methodology/",
-    "updates\\2025\\12\\07\\weekly-update-week-50\\index.html -> /blog/2025/12/07/feature-spotlight-production-release/",
-    "research\\employer-retaliation\\claim-suppression\\workers-rights\\2026\\04\\16\\claim-suppression-playbook-employer-retaliation\\index.html -> /blog/2026-04-29-bc-wcat-data-unknown-outcomes-systemic-patterns/",
-    "news\\events\\2026\\09\\23\\ofl-oniwg-conference-oct-1\\index.html -> /2026-09-23-wsib-strike-appeals-paused/",
-    "news\\advocacy\\2026\\09\\23\\wsib-strike-appeals-paused\\index.html -> /2026-09-23-ofl-oniwg-conference-oct-1/",
-    "fr\\about\\index.html -> /fr/data-ownership/",
-    "fr\\about\\index.html -> /fr/privacy-controls/",
-    "fr\\about\\index.html -> /fr/legal/disclaimers/",
-    "fr\\contact\\index.html -> /fr/ressources-crise",
-    "fr\\demo\\index.html -> /fr/feedback/",
-    "fr\\faq\\index.html -> /fr/site-map/",
-    "fr\\features\\index.html -> /fr/recherche.html",
-    "fr\\features\\index.html -> /fr/ressources-crise",
-    "fr\\features\\index.html -> /fr/soutenir/",
-    "fr\\features\\index.html -> /fr/partager/",
-    "fr\\security\\index.html -> /fr/security-updates/",
-    "fr\\whats-new\\index.html -> /fr/connect/",
-    "community-updates\\research\\tribunal-analysis\\2026\\04\\26\\onsbt-2020-2026-comprehensive-analysis\\index.html -> /blog/2026/04/26/onsbt-accessibility-barriers-vulnerable-communities/",
-    "community-updates\\research\\2026\\05\\08\\onca-precedent-overview\\index.html -> /blog/2026/04/26/onsbt-2020-2026-comprehensive-analysis/",
-    "blog\\2026\\04\\29\\bc-wcat-data-unknown-outcomes-systemic-patterns\\index.html -> /human-rights/research/access%20to%20justice/2026/04/20/hrto-email-crisis-abandonment-epidemic/",
-    "blog\\2026\\04\\17\\claim-suppression-playbook\\index.html -> /blog/2026/04/16/claim-suppression-playbook-employer-retaliation/"
+    "news\\events\\2026\\09\\23\\ofl-oniwg-conference-oct-1\\index.html -> /2026/09/23/wsib-strike-appeals-paused/",
+    "news\\advocacy\\2026\\09\\23\\wsib-strike-appeals-paused\\index.html -> /2026/09/23/ofl-oniwg-conference-oct-1/",
+    "blog\\2026\\04\\17\\claim-suppression-playbook\\index.html -> /2026/04/16/claim-suppression-playbook-employer-retaliation/"
   ]
 }
