@@ -3,6 +3,7 @@ title: Agent Feature Updates - January 2026
 date: 2026-01-18
 version: 4.4
 purpose: Update all autonomous agents with latest 3mpwrApp features and user guide content
+layout: default
 ---
 
 # AGENT FEATURE UPDATE - JANUARY 2026

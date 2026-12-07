@@ -1,7 +1,7 @@
 ---
 title: Verified Indigenous Sources — Research Scan 2026-10-09
+layout: default
 ---
-
 **Scan executed:** 2026-10-09 across X (Athena), Reddit, official government sources (Canada.ca / ISC / VAC), academic journals (SAGE), and event listings.
 
 **Verified sources incorporated (nothing invented):**
