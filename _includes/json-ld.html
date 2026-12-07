@@ -1,0 +1,52 @@
+---
+# JSON-LD structured data include for SEO
+# Usage: {% include json-ld.html %}
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "3mpwrApp",
+  "url": "https://www.3mpwrapp.ca",
+  "logo": "https://www.3mpwrapp.ca/assets/images/3mpwrApp-logo.png",
+  "description": "Free community-powered platform connecting injured workers, persons with disabilities, and allies. Tools, resources, and support for disability rights and advocacy.",
+  "sameAs": [
+    "https://app.3mpwrapp.ca",
+    "https://abstractemporium.art"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-807-555-0199",
+    "contactType": "customer service",
+    "availableLanguage": ["en", "fr"]
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Lissa"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Thunder Bay",
+    "addressRegion": "Ontario",
+    "addressCountry": "CA",
+    "postalCode": "P7B 5E5"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "3mpwrApp",
+  "url": "https://www.3mpwrapp.ca",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.3mpwrapp.ca/search?q={search_term}",
+    "query-input": "required name=search_term"
+  },
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true
+}
+</script>
