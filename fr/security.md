@@ -226,7 +226,7 @@ Courriel : empowrapp08162025@gmail.com
 Sujet : "Divulgation de vulnérabilité de sécurité"
 
 **Mises à jour :**  
-[Page des mises à jour de sécurité](/fr/security-updates/)
+[Page des mises à jour de sécurité](/fr/security/)
 
 ---
 

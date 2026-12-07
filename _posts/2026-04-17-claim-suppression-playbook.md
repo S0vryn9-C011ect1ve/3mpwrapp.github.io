@@ -806,7 +806,7 @@ This section is framed as community-centered pathways for documentation, access,
 
 This post provides **statistical research and cross-provincial analysis**. For a **tactical defense guide** with employer tactics and worker response strategies, see:
 
-**[Employer Tactics to Suppress Workers' Comp Claims: A Defense Playbook](/blog/2026/04/16/claim-suppression-playbook-employer-retaliation/)**
+**[Employer Tactics to Suppress Workers' Comp Claims: A Defense Playbook](/2026/04/16/claim-suppression-playbook-employer-retaliation/)**
 
 That post includes:
 - Step-by-step breakdown of employer suppression tactics

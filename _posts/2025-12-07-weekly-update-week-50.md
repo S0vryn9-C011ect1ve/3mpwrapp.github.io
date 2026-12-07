@@ -54,7 +54,7 @@ All legal and policy documents updated to December 7, 2025:
 
 ##  New Blog Posts
 
--  [Production Release Feature Spotlight](/blog/2025/12/07/feature-spotlight-production-release/) - Complete details on the milestone
+-  [Production Release Feature Spotlight](/features/announcements/2025/12/07/feature-spotlight-production-release/) - Complete details on the milestone
 - Daily feature articles throughout the week
 
 * * *

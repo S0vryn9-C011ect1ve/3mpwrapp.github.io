@@ -466,7 +466,7 @@ Vous voulez aider à façonner l'avenir de 3mpwrApp ?
 
 <div class="crisis-resources" role="alert">
   <p><strong>🆘 Besoin d'aide immédiate ?</strong></p>
-  <p>Ligne de crise 24h/7 : <a href="tel:1-833-456-4566">1-833-456-4566</a> | <a href="/fr/crisis-resources">Plus de ressources →</a></p>
+  <p>Ligne de crise 24h/7 : <a href="tel:1-833-456-4566">1-833-456-4566</a> | <a href="/crisis-resources/">Plus de ressources →</a></p>
 </div>
 
 <div class="page-feedback">

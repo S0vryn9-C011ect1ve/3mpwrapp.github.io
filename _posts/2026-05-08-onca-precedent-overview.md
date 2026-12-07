@@ -397,7 +397,7 @@ ONCA precedents become useful when:
 
 - [**WSIAT Analysis**](/investigations/wsib/data-analysis/2026/04/30/suppression-gap) - 98,992 decisions (outcome rates keyword-inferred)
 - [**HRTO Analysis**](/blog/2026/04/20/hrto-email-crisis-abandonment-epidemic/) - 62,093 decisions (5.4% allowed / 43.9% abandonment among classified decisions, VERIFIED)
-- [**ONSBT Analysis**](/blog/2026/04/26/onsbt-2020-2026-comprehensive-analysis/) - 13,798 decisions (67.4% success among classified)
+- [**ONSBT Analysis**](/community-updates/research/tribunal-analysis/2026/04/26/onsbt-2020-2026-comprehensive-analysis/) - 13,798 decisions (67.4% success among classified)
 
 ### 🔧 Practical Guides
 

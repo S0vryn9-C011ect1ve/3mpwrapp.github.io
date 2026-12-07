@@ -63,4 +63,4 @@ The strike will end. When it does, there will be a backlog — and you'll be rea
 
 ---
 
-**Related:** [OFL Injured & Ill Worker Conference — Oct 1, 2026](/2026-09-23-ofl-oniwg-conference-oct-1/)
+**Related:** [OFL Injured & Ill Worker Conference — Oct 1, 2026](/2026/09/23/ofl-oniwg-conference-oct-1/)

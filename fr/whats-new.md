@@ -329,7 +329,7 @@ published: true
   <div class="feature-box">
     <h3>📱 Réseaux sociaux</h3>
     <p>Suivez les mises à jour rapides, astuces et temps forts de la communauté.</p>
-    <p><a href="/fr/connect/" class="btn btn-secondary">Nous suivre →</a></p>
+    <p>Restez informés via nos pages sociales →</p>
   </div>
   
   <div class="feature-box">

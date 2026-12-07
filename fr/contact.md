@@ -225,7 +225,7 @@ Si vous êtes en crise, veuillez contacter ces ressources immédiatement :
 
 **🚨 Pour les urgences médicales : Appelez le 911 immédiatement.**
 
-<a href="/fr/ressources-crise" class="btn btn-secondary">Voir toutes les ressources de crise →</a>
+<a href="/crisis-resources/" class="btn btn-secondary">Voir toutes les ressources de crise →</a>
 
 </div>
 

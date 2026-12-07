@@ -84,7 +84,7 @@ result you can't verify.
 > Using the **NEL benefits guide**, they identified the specific issue and
 > appealed on that point alone. The appeal was allowed.
 
-*Path used:* [WSIAT NEL benefits guide](/guides/wsiat-nel-benefits-guide/) ·
+*Path used:* [WSIAT NEL benefits guide](/guides/wsiat-nel-benefits/) ·
 [WSIAT outcomes 2020–2026](/wsiat-outcome-timeline-2020-2026.html)
 
 ---

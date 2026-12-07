@@ -234,7 +234,7 @@ Testée avec les versions actuelles de tous les lecteurs d'écran principaux.
 
 **Guides utiles :**
 - [Paramètres d'accessibilité](/fr/accessibility-settings/)
-- [Guide pas à pas de l'accessibilité](/fr/accessibility-walkthrough/)
+- [Guide pas à pas de l'accessibilité](/accessibility-walkthrough/)
 - [Feuille de route d'accessibilité](/fr/roadmap)
 
 **Ressources externes :**

@@ -413,8 +413,8 @@ Au-delà de 3mpwrApp, je gère **[Les travailleurs blessés s'unissent](https://
   
   <div class="resource-links">
     <a href="/fr/privacy/" class="resource-link">Politique de confidentialité →</a>
-    <a href="/fr/data-ownership/" class="resource-link">Déclaration de propriété des données →</a>
-    <a href="/fr/privacy-controls/" class="resource-link">Contrôles de confidentialité →</a>
+    <a href="/data-ownership/" class="resource-link">Déclaration de propriété des données →</a>
+    <a href="/privacy-controls/" class="resource-link">Contrôles de confidentialité →</a>
     <a href="/fr/terms/" class="resource-link">Conditions d'utilisation →</a>
   </div>
 </div>
@@ -456,7 +456,7 @@ Au-delà de 3mpwrApp, je gère **[Les travailleurs blessés s'unissent](https://
 </div>
 
 <div class="resource-links">
-  <a href="/fr/legal/disclaimers/" class="resource-link">Lire tous les avertissements →</a>
+  <a href="/legal/disclaimers/" class="resource-link">Lire tous les avertissements →</a>
 </div>
 
 {%- include social-share.html title="À propos de 3mpwrApp - Mission, valeurs et communauté" description="Apprenez-en plus sur notre mission d'outiller les travailleurs blessés et les personnes en situation de handicap" -%}

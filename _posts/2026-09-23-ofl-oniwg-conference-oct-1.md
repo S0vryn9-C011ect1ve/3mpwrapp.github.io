@@ -50,4 +50,4 @@ This conference directly feeds our **Collective Action flywheel**:
 
 ---
 
-**Related:** [WSIB Strike Alert: Appeals Paused](/2026-09-23-wsib-strike-appeals-paused/)
+**Related:** [WSIB Strike Alert: Appeals Paused](/2026/09/23/wsib-strike-appeals-paused/)

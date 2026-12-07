@@ -355,7 +355,7 @@ Courriel : empowrapp08162025@gmail.com
 
 **Communauté :**  
 - [Forums communautaires](https://app.3mpwrapp.ca/community)
-- [Retour d'information bêta](/fr/feedback/)
+- [Retour d'information bêta](/feedback/)
 
 ---
 

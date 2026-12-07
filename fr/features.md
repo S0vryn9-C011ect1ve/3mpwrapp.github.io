@@ -687,7 +687,7 @@ Vous ne comprenez pas « fardeau de la preuve ». Vous recherchez dans la Base d
 - [Assistant de lettres](#assistant-lettres) — référencer les droits juridiques
 
 **En savoir plus :**
-- [Parcourir le Centre de recherche : Base de connaissances, guides et modèles →](/fr/recherche.html)
+- [Parcourir le Centre de recherche : Base de connaissances, guides et modèles →](/research/)
 - [FAQ : Est-ce un conseil juridique?](#faq-conseil-juridique)
 - [Guide de test →](/fr/beta-guide/#test-base-connaissances)
 
@@ -827,7 +827,7 @@ Aujourd'hui est une très mauvaise journée de poussée. Vous passez en Mode sim
 - [Groupes de soutien](#groupes-soutien) — soutien par les pairs
 
 **En savoir plus :**
-- [Liste complète des ressources →](/fr/ressources-crise)
+- [Liste complète des ressources →](/crisis-resources/)
 - [Guide de test →](/fr/beta-guide/#test-ressources-crise)
 
 ---
@@ -857,8 +857,8 @@ Non. 3mpwrApp n'est PAS un conseil juridique, médical ou financier. Nous fourni
 ### Comment puis-je aider?
 
 - [Rejoindre les tests bêta](/fr/beta/)
-- [Faire un don à la communauté](/fr/soutenir/)
-- [Partager 3mpwrApp avec d'autres](/fr/partager/)
+- Faire un don à la communauté — soutien par les pairs
+- Partager 3mpwrApp avec d'autres — parlez-en autour de vous
 - [Contribuer au code open-source](https://github.com/3mpowrApp/)
 
 ---

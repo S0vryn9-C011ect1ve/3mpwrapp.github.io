@@ -30,7 +30,7 @@ Consultez [Quoi de neuf](/fr/whats-new/) pour les derniers changements.
 Utilisez la barre de recherche dans l'en-tête (en haut de chaque page). Les résultats s'affichent au fur et à mesure que vous tapez.
 
 ### Où est le plan du site ?
-Consultez notre [Plan du site](/fr/site-map/) pour un aperçu complet.
+Consultez notre [Plan du site](/site-map/) pour un aperçu complet.
 
 ### Comment m'abonner aux mises à jour ?
 Abonnez-vous via notre flux RSS dans le pied de page ou sur la page [Quoi de neuf](/fr/whats-new/).
