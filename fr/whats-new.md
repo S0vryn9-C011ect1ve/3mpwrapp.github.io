@@ -12,8 +12,6 @@ published: true
 <link rel="stylesheet" href="{{ '/assets/css/page-enhancements.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/whats-new.css' | relative_url }}">
 
-{%- include sticky-transparency-banner.html -%}
-
 <div class="gradient-banner">
   <h1 style="margin: 0 0 0.5rem;">📜 Quoi de neuf - Historique complet</h1>
   <p style="margin: 0;">Chaque fonctionnalité, correctif et amélioration de 3mpwrApp. Nous construisons en public - voyez chaque commit depuis le premier jour!</p>

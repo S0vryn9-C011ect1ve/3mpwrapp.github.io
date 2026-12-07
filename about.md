@@ -5,9 +5,6 @@ lang: en
 description: 3mpwrApp empowers Canada's disability and injured-worker community with 100% free advocacy tools, plain-language resources, and peer connection. Learn our mission, the three flywheels of change, and how user-owned data powers collective advocacy. <span class="sr-only">Updated with accessibility improvements November 2026</span>
 ---
 
-<!-- Complexity Mode Toggle -->
-{%- include complexity-toggle.html -%}
-
 <link rel="stylesheet" href="{{ '/assets/css/page-enhancements.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">
 

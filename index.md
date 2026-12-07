@@ -24,7 +24,6 @@ personalized: true
   }
 </style>
 
-{%- include accessibility-toolbar.html -%}
 {%- include building-public-hero.html -%}
 
 <!-- Who 3mpwrapp Serves -->

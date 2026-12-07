@@ -6,7 +6,7 @@
 <!-- Form success/error messages with enhanced ARIA -->
 <div id="form-messages" role="alert" aria-live="polite" aria-atomic="true" class="form-messages" style="display: none;"></div>
 
-<form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form" novalidate aria-labelledby="form-legend">
+<form id="contact-form-submit" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form" novalidate aria-labelledby="form-legend">
   <fieldset>
     <legend id="form-legend">Send us a message</legend>
     
@@ -379,7 +379,7 @@
 (function() {
   'use strict';
   
-  const form = document.getElementById('contact-form');
+  const form = document.getElementById('contact-form-submit');
   const resetBtn = document.getElementById('reset-btn');
   const resetDialog = document.getElementById('reset-confirmation-dialog');
   const confirmResetBtn = document.getElementById('confirm-reset');

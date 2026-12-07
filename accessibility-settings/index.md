@@ -56,7 +56,7 @@ The counter lets you name that honestly instead of guessing.
 
 This is not a medical tool and it tracks nothing you did not enter yourself.
 
-### <a id="emergency-simplify"></a>Emergency Simplify — bad-day mode
+<h3 id="emergency-simplify">Emergency Simplify — bad-day mode</h3>
 
 One control that strips the page back to large text, generous spacing, plain
 contrast and minimal navigation.
@@ -67,28 +67,28 @@ the layout to get to the information you need.
 
 Press it once. The page simplifies. Turn it off when you are ready.
 
-### <a id="text-size"></a>Text size
+<h3 id="text-size">Text size</h3>
 
 Three controls: smaller, **reset to default**, larger.
 
 Default is already set larger than most sites, because a lot of our readers are
 tired, in pain, or reading on a phone in bad light.
 
-### <a id="spacing"></a>Spacing
+<h3 id="spacing">Spacing</h3>
 
 Two settings — **normal** and **loose**.
 
 Loose spacing increases line height and letter spacing. It helps with dyslexia,
 visual fatigue, migraine, and reading after a concussion.
 
-### <a id="reading-aids"></a>Reading aids
+<h3 id="reading-aids">Reading aids</h3>
 
 - **Dyslexia-friendly font** — switches to a typeface with distinct letter shapes,
   so `b` and `d` stop looking alike.
 - **Reading mask** — dims everything except the line or paragraph you are on.
   Useful for scanning dense policy text.
 
-### <a id="colour-filters"></a>Colour filters
+<h3 id="colour-filters">Colour filters</h3>
 
 Three options: **none**, **grayscale**, **invert**.
 

@@ -6,8 +6,6 @@ permalink: /fr/accessibility
 lang: fr
 ---
 
-<!-- Complexity Mode Toggle -->
-{%- include complexity-toggle.html -%}
 
 {%- include status-banner.html -%}
 

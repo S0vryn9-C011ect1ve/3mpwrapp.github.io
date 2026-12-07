@@ -5,9 +5,6 @@ lang: fr
 description: Outiller la communauté des personnes en situation de handicap et des travailleurs blessés du Canada avec des outils de défense des droits 100 % gratuits.
 ---
 
-<!-- Complexity Mode Toggle -->
-{%- include complexity-toggle.html -%}
-
 <link rel="stylesheet" href="{{ '/assets/css/page-enhancements.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">
 

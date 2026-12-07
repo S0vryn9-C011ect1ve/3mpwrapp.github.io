@@ -6,9 +6,6 @@ permalink: /accessibility/
 ---
 
 
-<!-- Complexity Mode Toggle -->
-{%- include complexity-toggle.html -%}
-
 {%- include status-banner.html -%}
 
 <link rel="stylesheet" href="{{ '/assets/css/page-enhancements.css' | relative_url }}">
