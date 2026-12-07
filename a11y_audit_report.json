@@ -1,18 +1,14 @@
 {
   "summary": {
     "files": 867,
-    "html_lang_missing": 6,
+    "html_lang_missing": 5,
     "imgs_no_alt": 0,
     "links_no_name": 175,
     "controls_no_label": 53,
-    "broken_internal": 118,
+    "broken_internal": 114,
     "duplicate_ids": 38
   },
   "broken": [
-    "research.html -> /guides/wsiat-chronic-pain-guide/",
-    "research.html -> /research/tribunal-transparency/wsiat-vs-bc-wcat-transparency-divide/",
-    "research.html -> /human%20rights/research/access%20to%20justice/2026/04/20/hrto-email-crisis-abandonment-epidemic/",
-    "about\\index.html -> /blog/2026/02/02/six-months-endless-rebuilds-zero-half-measures/",
     "fr\\accessibility.html -> /fr/research",
     "fr\\accessibility.html -> /fr/flywheels",
     "fr\\accessibility.html -> /fr/app-tour",
