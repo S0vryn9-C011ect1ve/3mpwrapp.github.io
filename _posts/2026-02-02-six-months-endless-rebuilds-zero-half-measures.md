@@ -5,6 +5,7 @@ date: 2026-02-02
 categories: [founder-story, development, journey]
 permalink: /blog/2026/02/02/six-months-endless-rebuilds-zero-half-measures/
 author: Lissa Beaulieu
+image_alt: "3mpwrApp logo"
 description: "The raw, unfiltered story of building 3mpwrApp — six months of rebuilds, testing, and refusing to compromise on accessibility or quality."
 image: /assets/empwrapp-logo.png
 ---
