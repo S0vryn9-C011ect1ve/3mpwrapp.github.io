@@ -12,7 +12,7 @@ lastUpdated: 2026-10-03
 These tools are built into this website and the app. **No install, no account, no
 payment.** Use the ones that help; ignore the rest.
 
-Jump to: [Spoon Counter](#spoon-counter) · [Emergency Simplify](#emergency-simplify) ·
+Jump to: [Spoon Counter](#spoon-counter) · [Emergency Simplify](#emergency-simplify-section) ·
 [Text size](#text-size) · [Spacing](#spacing) · [Reading aids](#reading-aids) ·
 [Colour filters](#colour-filters)
 
@@ -56,7 +56,7 @@ The counter lets you name that honestly instead of guessing.
 
 This is not a medical tool and it tracks nothing you did not enter yourself.
 
-<h3 id="emergency-simplify">Emergency Simplify — bad-day mode</h3>
+<h3 id="emergency-simplify-section">Emergency Simplify — bad-day mode</h3>
 
 One control that strips the page back to large text, generous spacing, plain
 contrast and minimal navigation.
