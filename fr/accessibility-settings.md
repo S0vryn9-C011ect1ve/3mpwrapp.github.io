@@ -85,7 +85,7 @@ Utilisez ces contrôles pour personnaliser votre expérience de visualisation. V
 		</select>
 	</div>
 	<p>
-		<button type="button" data-reset class="button">Réinitialiser aux valeurs par défaut</button>
+				<button type="button" data-reset class="button" aria-label="Réinitialiser aux valeurs par défaut">Réinitialiser aux valeurs par défaut</button>
 	</p>
 </form>
 

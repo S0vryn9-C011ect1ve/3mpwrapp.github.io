@@ -77,7 +77,7 @@ Aidez-nous à façonner l'avenir de l'application 3mpwrApp en rejoignant notre p
   </div>
   <br>
 
-  <button type="submit">S'inscrire</button>
+  <button type="submit" aria-label="S'inscrire">S'inscrire</button>
 </form>
 
 <script>

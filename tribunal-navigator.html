@@ -353,15 +353,15 @@
             <div class="question-number">Question 1 of 5</div>
             <div class="question-text">Was your disability/injury caused by or related to work?</div>
             <div class="options">
-                <button class="option-btn" onclick="answer('q1', 'workplace_yes')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q1', 'workplace_yes')">
                     <span class="emoji">🏭</span>
                     <span>Yes - Workplace injury or illness</span>
                 </button>
-                <button class="option-btn" onclick="answer('q1', 'workplace_no')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q1', 'workplace_no')">
                     <span class="emoji">🏠</span>
                     <span>No - Not work-related</span>
                 </button>
-                <button class="option-btn" onclick="answer('q1', 'workplace_maybe')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q1', 'workplace_maybe')">
                     <span class="emoji">❓</span>
                     <span>Unsure - Work may have contributed</span>
                 </button>
@@ -370,27 +370,27 @@
         
         <!-- Question 2 -->
         <div class="card question-card" id="q2">
-            <button class="back-btn" onclick="goBack('q2', 'q1')">← Back</button>
+            <button class="back-btn" aria-label="Go back" onclick="goBack('q2', 'q1')">← Back</button>
             <div class="question-number">Question 2 of 5</div>
             <div class="question-text">What happened AFTER the injury/disability?</div>
             <div class="options">
-                <button class="option-btn" onclick="answer('q2', 'fired')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q2', 'fired')">
                     <span class="emoji">🚪</span>
                     <span>Fired or forced to quit</span>
                 </button>
-                <button class="option-btn" onclick="answer('q2', 'benefits_denied')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q2', 'benefits_denied')">
                     <span class="emoji">❌</span>
                     <span>WSIB/ODSP/Insurance denied benefits</span>
                 </button>
-                <button class="option-btn" onclick="answer('q2', 'no_accommodation')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q2', 'no_accommodation')">
                     <span class="emoji">🚫</span>
                     <span>Employer refused accommodation</span>
                 </button>
-                <button class="option-btn" onclick="answer('q2', 'still_working')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q2', 'still_working')">
                     <span class="emoji">💼</span>
                     <span>Still employed but struggling</span>
                 </button>
-                <button class="option-btn" onclick="answer('q2', 'cant_work')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q2', 'cant_work')">
                     <span class="emoji">😔</span>
                     <span>Can't work, no income</span>
                 </button>
@@ -399,19 +399,19 @@
         
         <!-- Question 3 -->
         <div class="card question-card" id="q3">
-            <button class="back-btn" onclick="goBack('q3', 'q2')">← Back</button>
+            <button class="back-btn" aria-label="Go back" onclick="goBack('q3', 'q2')">← Back</button>
             <div class="question-number">Question 3 of 5</div>
             <div class="question-text">Are you in a union?</div>
             <div class="options">
-                <button class="option-btn" onclick="answer('q3', 'union_yes')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q3', 'union_yes')">
                     <span class="emoji">👥</span>
                     <span>Yes - Unionized workplace</span>
                 </button>
-                <button class="option-btn" onclick="answer('q3', 'union_no')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q3', 'union_no')">
                     <span class="emoji">🙅</span>
                     <span>No - Non-union</span>
                 </button>
-                <button class="option-btn" onclick="answer('q3', 'union_refused')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q3', 'union_refused')">
                     <span class="emoji">😡</span>
                     <span>Yes, but union won't help/file grievance</span>
                 </button>
@@ -420,19 +420,19 @@
         
         <!-- Question 4 -->
         <div class="card question-card" id="q4">
-            <button class="back-btn" onclick="goBack('q4', 'q3')">← Back</button>
+            <button class="back-btn" aria-label="Go back" onclick="goBack('q4', 'q3')">← Back</button>
             <div class="question-number">Question 4 of 5</div>
             <div class="question-text">Are you facing housing/financial crisis due to benefit loss?</div>
             <div class="options">
-                <button class="option-btn" onclick="answer('q4', 'housing_yes')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q4', 'housing_yes')">
                     <span class="emoji">🏚️</span>
                     <span>Yes - Eviction notice or rent arrears</span>
                 </button>
-                <button class="option-btn" onclick="answer('q4', 'housing_soon')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q4', 'housing_soon')">
                     <span class="emoji">⏰</span>
                     <span>Not yet, but worried about rent</span>
                 </button>
-                <button class="option-btn" onclick="answer('q4', 'housing_no')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q4', 'housing_no')">
                     <span class="emoji">✅</span>
                     <span>No - Housing is stable</span>
                 </button>
@@ -441,23 +441,23 @@
         
         <!-- Question 5 -->
         <div class="card question-card" id="q5">
-            <button class="back-btn" onclick="goBack('q5', 'q4')">← Back</button>
+            <button class="back-btn" aria-label="Go back" onclick="goBack('q5', 'q4')">← Back</button>
             <div class="question-number">Question 5 of 5</div>
             <div class="question-text">Was there a motor vehicle accident involved?</div>
             <div class="options">
-                <button class="option-btn" onclick="answer('q5', 'mva_yes')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q5', 'mva_yes')">
                     <span class="emoji">🚗</span>
                     <span>Yes - Car/truck accident</span>
                 </button>
-                <button class="option-btn" onclick="answer('q5', 'mva_work')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q5', 'mva_work')">
                     <span class="emoji">🚚</span>
                     <span>Yes - Accident happened during work</span>
                 </button>
-                <button class="option-btn" onclick="answer('q5', 'violence')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q5', 'violence')">
                     <span class="emoji">⚠️</span>
                     <span>No, but workplace violence/assault</span>
                 </button>
-                <button class="option-btn" onclick="answer('q5', 'mva_no')">
+                <button class="option-btn" aria-label="Select answer" onclick="answer('q5', 'mva_no')">
                     <span class="emoji">❌</span>
                     <span>No motor vehicle accident</span>
                 </button>
@@ -485,7 +485,7 @@
                 <a href="https://3mpwrapp.ca/tribunal-overlap-network.html" class="action-btn secondary">
                     🕸️ View Tribunal Network
                 </a>
-                <button class="action-btn secondary" onclick="restart()">
+                <button class="action-btn secondary" aria-label="Action: restart" onclick="restart()">
                     🔄 Start Over
                 </button>
             </div>

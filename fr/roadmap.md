@@ -47,7 +47,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
             <li>✅ Première présentation de démonstration/introduction avec Thunder Bay & District Injured Workers Support Group - SUCCÈS !</li>
             <li>✅ USA Lite lancé pour les partisans américains</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Afficher les détails</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -86,7 +86,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
             <li>📋 Raffinement et optimisation continus</li>
             <li>📋 Croissance et engagement de la communauté</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Afficher les détails</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -123,7 +123,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
             <li>📋 Annonces de partenariats</li>
             <li>📋 Publication de la version 1.0</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Afficher les détails</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -158,7 +158,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
             <li>📋 Automatisation juridique avancée</li>
             <li>📋 Planification de l'expansion mondiale</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Afficher les détails</span>
             <span class="expand-icon">▼</span>
           </button>

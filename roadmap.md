@@ -45,7 +45,7 @@ We're constantly improving 3mpwrApp based on your feedback and the community's n
             <li>✅ First demo/intro presentation with Thunder Bay & District Injured Workers Support Group - SUCCESS!</li>
             <li>✅ USA Lite launched for American supporters</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Show Details</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -84,7 +84,7 @@ We're constantly improving 3mpwrApp based on your feedback and the community's n
             <li>📋 Continued refinement and optimization</li>
             <li>📋 Community growth and engagement</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Show Details</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -121,7 +121,7 @@ We're constantly improving 3mpwrApp based on your feedback and the community's n
             <li>📋 Partnership announcements</li>
             <li>📋 Version 1.0 release</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Show Details</span>
             <span class="expand-icon">▼</span>
           </button>
@@ -156,7 +156,7 @@ We're constantly improving 3mpwrApp based on your feedback and the community's n
             <li>📋 Advanced legal automation</li>
             <li>📋 Global expansion planning</li>
           </ul>
-          <button class="timeline-expand" aria-expanded="false">
+          <button class="timeline-expand" aria-expanded="false" aria-label="Expand timeline">
             <span class="expand-text">Show Details</span>
             <span class="expand-icon">▼</span>
           </button>

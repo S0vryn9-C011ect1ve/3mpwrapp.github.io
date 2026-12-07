@@ -49,11 +49,11 @@ published: true
 <div class="controls-container">
   <input type="search" id="search-whatsnew" placeholder="🔍 Rechercher des mises à jour..." aria-label="Rechercher des mises à jour">
   <div class="filter-buttons" role="group" aria-label="Filtrer par catégorie">
-    <button class="filter-btn active" data-category="all">Tout</button>
-    <button class="filter-btn" data-category="feature">✨ Fonctionnalités</button>
-    <button class="filter-btn" data-category="fix">🐛 Correctifs</button>
-    <button class="filter-btn" data-category="improvement">⚡ Améliorations</button>
-    <button class="filter-btn" data-category="docs">📚 Documentation</button>
+    <button class="filter-btn active" data-category="all" aria-label="Tout">Tout</button>
+    <button class="filter-btn" data-category="feature" aria-label="Fonctionnalités">✨ Fonctionnalités</button>
+    <button class="filter-btn" data-category="fix" aria-label="Correctifs">🐛 Correctifs</button>
+    <button class="filter-btn" data-category="improvement" aria-label="Améliorations">⚡ Améliorations</button>
+    <button class="filter-btn" data-category="docs" aria-label="Documentation">📚 Documentation</button>
   </div>
 </div>
 

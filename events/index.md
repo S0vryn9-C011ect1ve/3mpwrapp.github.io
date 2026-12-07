@@ -205,7 +205,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
 </div>
 
 <div style="margin: 1rem 0; text-align: center;">
-  <button onclick="shareAllEvents()" style="display: inline-block; padding: 12px 24px; background: linear-gradient(135deg, #4a3aa0 0%, #3d2f7a 100%); color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 1rem; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+  <button onclick="shareAllEvents()" style="display: inline-block; padding: 12px 24px; background: linear-gradient(135deg, #4a3aa0 0%, #3d2f7a 100%); color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 1rem; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.2); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'" aria-label="Share all events">
     📢 Share Events Calendar
   </button>
 </div>
@@ -276,7 +276,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
   </fieldset>
   <div class="evtf-footer">
     <p id="evtf-count" role="status" aria-live="polite">Loading events…</p>
-    <button type="button" id="evtf-clear">Clear filters</button>
+    <button type="button" id="evtf-clear" aria-label="Clear filters">Clear filters</button>
   </div>
 </section>
 
