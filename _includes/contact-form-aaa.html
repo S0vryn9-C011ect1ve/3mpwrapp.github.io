@@ -7,6 +7,11 @@
 <div id="form-messages" role="alert" aria-live="polite" aria-atomic="true" class="form-messages" style="display: none;"></div>
 
 <form id="contact-form-submit" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form" novalidate aria-labelledby="form-legend">
+  <!-- Honeypot field - hidden from humans, filled by bots -->
+  <div style="position: absolute; left: -9999px; display: none; visibility: hidden;">
+    <label>Leave this field empty</label>
+    <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" />
+  </div>
   <fieldset>
     <legend id="form-legend">Send us a message</legend>
     

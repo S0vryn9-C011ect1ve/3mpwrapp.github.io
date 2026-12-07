@@ -716,4 +716,69 @@ All headings, questions, answers, and links have adequate contrast ratios (WCAG 
 
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is 3MPWRAPP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3MPWRAPP is a Canadian platform for the entire disability community. Built by and for injured workers, persons with disabilities, advocates, supporters, and vulnerable Canadians seeking justice. Available coast-to-coast-to-coast. It helps you understand decisions, organize evidence, manage cases, track health, connect with community, and advocate for change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the 3 Flywheels?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three flywheels that turn individual struggles into collective power: 1) Evidence Flywheel - your wins become templates for others. 2) Pattern Detection Flywheel - data reveals systemic issues and creates change. 3) Collective Action Flywheel - organized advocacy creates institutional change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does 3MPWRAPP cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Completely free. Forever. There are no hidden costs, no premium versions, no ads. 3MPWRAPP is funded by grants and donations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. You can create an account (email/password or Google) so data saves permanently, or continue as guest to use immediately with data deleted when you close the app. Creating an account is recommended so you don't lose your data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What devices can I use 3MPWRAPP on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3MPWRAPP is ready for all devices: iPhone (iOS 14+), iPad & iOS tablets (iOS 14+), Android phones (Android 10+), Android tablets (Android 10+), Windows & Mac computers (via web app), and the website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about users outside Canada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3MPWRAPP is primarily built for Canada. Tribunal data covers Ontario + British Columbia; app accessible nationwide for health tracking, community, and evidence storage. Most features work worldwide (health tracking, community, evidence storage). Legal/tribunal features are Canada-specific."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I get help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email empowrapp08162025@gmail.com (response time: 24-48 hours). Or open the app, go to Settings → Help & Support, and choose Report Bug, Send Feedback, or Contact Us."
+      }
+    }
+  ]
+}
+</script>
+
 > 📱 **Also in the app:** The same FAQs are built into the 3mpwrApp mobile app — tap **FAQ** in the tab bar, or find it under **Settings → About**. ([open the app](https://app.3mpwrapp.ca))
