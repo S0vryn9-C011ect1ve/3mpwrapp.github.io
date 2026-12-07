@@ -34,7 +34,7 @@ description: 3mpwrApp is built on 100% user data ownership and sovereignty — y
       <span class="tldr-icon">🚫</span>
       <div>
         <strong>We Can't See It</strong>
-        <p style="margin: 0; font-size: 0.95rem;">We don't collect, store, or access your data - ever</p>
+        <p style="margin: 0; font-size: 0.95rem;">We don't collect, store, or access your data in Strict BYOC or Hybrid BYOC mode — ever</p>
       </div>
     </div>
     <div class="tldr-item">
@@ -71,8 +71,8 @@ description: 3mpwrApp is built on 100% user data ownership and sovereignty — y
 
 **All user information created or stored within 3mpwrApp belongs entirely to the user.**
 
-- The app does not collect, store, transmit, or access any user data on external servers, repositories, or developer systems
-- **We control the app, users control their data — always**
+- The app does not collect, store, transmit, or access any user data on external servers in Strict BYOC or Hybrid BYOC mode
+- **We control the app, users control their data — always** (Default Mode optional Firebase backup is user-controlled)
 - No user data is ever owned, claimed, or retained by 3mpwrApp or its developers
 - Users maintain complete sovereignty over all personal information, notes, preferences, and content
 

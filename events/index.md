@@ -17,12 +17,12 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
 📖 **2 minute read** | 🔋 **Energy: Very Light**
 
 <div class="gradient-banner" style="background: linear-gradient(135deg, #4a3aa0 0%, #3d2f7a 100%); color: white; padding: 2rem; border-radius: 12px; margin: 2rem 0; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
-  <h2 style="margin: 0 0 1rem; font-size: 2rem; color: white;">📅 Real-Time Auto-Sync is LIVE! ✅</h2>
-  <p style="font-size: 1.3rem; margin: 0 0 1.5rem; font-weight: 600;">Seamless calendar integration is now active</p>
+  <h2 style="margin: 0 0 1rem; font-size: 2rem; color: white;">📅 Community Events Calendar</h2>
+  <p style="font-size: 1.3rem; margin: 0 0 1.5rem; font-weight: 600;">Events from the community feed</p>
   <div style="background: rgba(255,255,255,0.2); padding: 1.5rem; border-radius: 8px; margin: 1rem auto; max-width: 600px; backdrop-filter: blur(10px);">
     <p style="margin: 0 0 1rem; font-size: 1rem;">✅ <strong>Now Live:</strong></p>
     <p style="font-size: 0.95rem; margin: 0; line-height: 1.6; opacity: 0.95;">
-      Our real-time calendar synchronization system is active! Events created in the 3mpwrApp automatically appear below within 5 minutes. Subscribe to the calendar feed below for automatic updates to your calendar app.
+      Our community events calendar is now active! Events are pulled from our static events feed (api/events.json) and updated regularly. Subscribe to the calendar feed below for automatic updates to your calendar app.
     </p>
     <p style="margin: 1rem 0 0; font-size: 0.9rem; opacity: 0.85;">
       📍 Scroll down for calendar subscription instructions
@@ -53,7 +53,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
       <span class="tldr-icon">📅</span>
       <div>
         <strong>Auto-Sync Calendar</strong>
-        <p style="margin: 0; font-size: 0.95rem;">Subscribe to our ICS feed for automatic event updates (131+ events!)</p>
+        <p style="margin: 0; font-size: 0.95rem;">Subscribe to our ICS feed for automatic event updates (308 events!)</p>
       </div>
     </div>
     <div class="tldr-item">
@@ -1636,7 +1636,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
 
 <span class="energy-cost" data-energy="2" aria-label="Energy cost: light">🔋🔋 Energy: Light</span>
 
-**When you subscribe, you get 131+ events automatically, including:**
+**When you subscribe, you get 308 events automatically, including:**
 
 ### 🎗️ Disability Awareness Days
 

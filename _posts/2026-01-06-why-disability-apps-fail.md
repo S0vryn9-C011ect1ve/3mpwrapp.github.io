@@ -141,9 +141,9 @@ That's 3mpwrApp.
 
 This article is part of a connected series documenting how we're building 3mpwrApp:
 
-📖 **[Research Hub: Guides, Templates & Analysis](https://3mpwrapp.ca//research/)** - Proof of concept: see the 3 flywheels in action with 98,992 cases analyzed, knowledge base articles, and appeal templates
+📖 **[Research Hub: Guides, Templates & Analysis](https://3mpwrapp.ca/research/)** - Proof of concept: see the 3 flywheels in action with knowledge base articles, and appeal templates
 
-📖 **[Building Canada's Legal Database from Cold Start](https://3mpwrapp.ca/community/development/2026/04/05/building-canadas-legal-database-from-cold-start/)** - The journey: collecting 14,000+ tribunal decisions across all of Canada (complete transparency on process)
+📖 **[Building Canada's Legal Database from Cold Start](https://3mpwrapp.ca/blog/2026-04-05-building-canadas-legal-database-from-cold-start/)** - The journey: collecting 14,000+ tribunal decisions across all of Canada (complete transparency on process)
 
 📖 **[The 3 Flywheels of Change: Thunder Bay Presentation Success](https://3mpwrapp.ca/2026/03/31/3-flywheels-thunder-bay-presentation-success/)** - Real-world validation from Thunder Bay's injured worker community (40+ years of advocacy experience)
 

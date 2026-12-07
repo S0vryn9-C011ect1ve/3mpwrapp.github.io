@@ -112,9 +112,9 @@ Every feature in 3mpwrApp maps to one (or more) of these pillars:
 
 This article is part of a connected series documenting how we're building 3mpwrApp:
 
-📖 **[Research Hub: Guides, Templates & Analysis](https://3mpwrapp.ca//research/)** - See the philosophy in action: knowledge base, appeal templates, and comprehensive guides from 98,992 tribunal cases
+📖 **[Research Hub: Guides, Templates & Analysis](https://3mpwrapp.ca/research/)** - See the philosophy in action: knowledge base, appeal templates, and comprehensive guides from our tribunal data sources
 
-📖 **[Building Canada's Legal Database from Cold Start](https://3mpwrapp.ca/community/development/2026/04/05/building-canadas-legal-database-from-cold-start/)** - The journey from zero to 1,500+ Ontario cases (transparency on successes and failures)
+📖 **[Building Canada's Legal Database from Cold Start](https://3mpwrapp.ca/blog/2026-04-05-building-canadas-legal-database-from-cold-start/)** - The journey from zero to 1,500+ Ontario cases (transparency on successes and failures)
 
 📖 **[The 3 Flywheels of Change: Thunder Bay Presentation Success](https://3mpwrapp.ca/2026/03/31/3-flywheels-thunder-bay-presentation-success/)** - How the three pillars become three flywheels: Evidence, Pattern Detection, and Collective Action working together
 

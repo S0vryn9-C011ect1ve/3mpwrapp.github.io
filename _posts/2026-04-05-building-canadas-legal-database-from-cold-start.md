@@ -485,7 +485,7 @@ That's what we're building. That's the mission.
 
 This article is part of a connected series documenting how we're building 3mpwrApp:
 
-📖 **[Research Hub: Guides, Templates & Analysis](https://3mpwrapp.ca//research/)** - The results: 98,992 cases analyzed, knowledge base articles, appeal templates, comprehensive guides (complete transparency on process, failures, and pivots)
+📖 **[Building Canada's Legal Database from Cold Start](https://3mpwrapp.ca/blog/2026-04-05-building-canadas-legal-database-from-cold-start/)** - The results: tribunal data transparency, knowledge base articles, appeal templates, comprehensive guides (complete transparency on process, failures, and pivots)
 
 📖 **[The 3 Flywheels of Change: Thunder Bay Presentation Success](https://3mpwrapp.ca/2026/03/31/3-flywheels-thunder-bay-presentation-success/)** - The presentation that validated this approach with Thunder Bay's injured worker community
 

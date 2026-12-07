@@ -321,7 +321,7 @@ We've added six major new features based on community feedback and ongoing consu
 - Accommodation documentation and tracking
 
 **Appeals and Complaints:**
-- Workers' compensation appeals (all provinces)
+- Workers' compensation appeals (Ontario + BC)
 - Disability benefit appeals
 - Human rights complaint filing
 - Accessibility complaint processes

@@ -44,14 +44,14 @@ featured: true
 
 **🦵 Knee injuries flagged as "pre-existing" 20% of the time** vs. 13.3% baseline (χ² = 32.7, p < 0.001) — *computed from WSIAT Open Data Portal keyword co-occurrence (98,992 export), NOT the CanLII scrape; the CanLII scrape cannot reproduce this stat.*
 
-**📉 July 2023: Only 39 of ~140 WSIAT decisions published on CanLII** (~72% publication gap vs. the ~154/mo CanLII norm)
+**📉 July 2023: Only 39 of ~140 WSIAT decisions published on CanLII** (~72% publication gap vs. the ~131/mo CanLII norm)
 
 **💡 What This Means:** Statistical patterns indicate repeat process variation across 98,992 cases spanning 6 years
 
 </div>
 </div>
 
-**TL;DR:** We analyzed 98,992 WSIB tribunal decisions (2020-2026) using statistical methods. **Dataset findings:** 43.9% (95% CI: 42.3-45.6%) of 2024 decisions were missing from the public record (1,545 cases), reconsideration adds about 1.5 years vs. 0.5 for direct appeals (4x longer), 20% (95% CI: 17.3-22.7%) of knee-injury decisions cite "pre-existing" vs. 13.3% (95% CI: 12.7-13.9%) baseline, and July 2023 dropped to 39 published decisions (99.7% unlikely to be random). **Interpretation:** repeated structural patterns are visible across 6 years. **Alternative explanations:** administrative constraints, organizational variation, and understaffing may also explain portions of these effects. **Full methodology appears below.**
+**TL;DR:** We analyzed 98,992 WSIAT tribunal decisions (2020-2026) using statistical methods. **Dataset findings:** 43.9% (95% CI: 42.3-45.6%) of 2024 decisions were missing from the public record (1,545 cases), reconsideration adds about 1.5 years vs. 0.5 for direct appeals (4x longer), 20% (95% CI: 17.3-22.7%) of knee-injury decisions cite "pre-existing" vs. 13.3% (95% CI: 12.7-13.9%) baseline, and July 2023 dropped to 39 published decisions (~96.6% unlikely to be random, one-tailed p ≈ 0.034). **Interpretation:** repeated structural patterns are visible across 6 years. **Alternative explanations:** administrative constraints, organizational variation, and understaffing may also explain portions of these effects. **Full methodology appears below.**
 
 **💡 Disability Justice Context:** This research serves **injured workers, people with disabilities, and vulnerable communities**. While this analysis focuses on workplace injury appeals (WSIAT), similar denial patterns affect disability benefit claims (ONSBT: ODSP/OW eligibility) and human rights claims (HRTO: disability discrimination). Systemic bias doesn't stop at one tribunal—it's a disability justice issue.
 
@@ -78,7 +78,7 @@ You'll see these terms throughout this investigation. Here's what they mean in p
 **Z-score / Standard Deviation (σ):** How "weird" a number is compared to normal.
 - **Z = -2.0** means "2 standard deviations below average" = Very unusual (only happens 2.3% of the time)
 - **Z = -3.0** means "3 standard deviations below average" = Extremely unusual (only happens 0.3% of the time)
-- **Example:** July 2023 had only **39 of ~140 WSIAT decisions published on CanLII** (Z = -2.94 on publication volume) → 99.7% certain NOT random
+- **Example:** July 2023 had only **39 of ~140 WSIAT decisions published on CanLII** (Z = -1.83 on publication volume) → ~96.6% certain NOT random (one-tailed p ≈ 0.034, two-tailed ≈ 0.068)
 
 **Baseline Rate:** The normal/average percentage across ALL cases. We compare specific groups (like knee injuries) to this baseline to see if they're treated differently.
 
@@ -203,10 +203,10 @@ Using **anomaly detection** (measuring how far monthly volumes deviate from aver
 | Month | Decisions | Statistical Deviation | Probability This Is Random |
 |-------|-----------|----------------------|---------------------------|
 | June 2023 | 59 | **-2.43σ** | **1.5%** (98.5% certain NOT random) |
-| July 2023 (CanLII-published) | 39 of ~140 | **-2.94σ** | **0.3%** publication-gap (99.7% certain NOT random) |
+| July 2023 (CanLII-published) | 39 of ~140 | **-1.83σ** | **~0.034** publication-gap (one-tailed; ~0.068 two-tailed) |
 | August 2023 | 58 | **-2.45σ** | **1.4%** (98.6% certain NOT random) |
 
-**Plain English:** July 2023 had only **39 of ~140 WSIAT decisions published on CanLII** vs. the **~154/mo CanLII norm**. The probability this publication gap happened by chance is **0.3%** (1 in 333). **This was the lowest publication month ever recorded.**
+**Plain English:** July 2023 had only **39 of ~140 WSIAT decisions published on CanLII** vs. the **~131/mo CanLII norm**. The probability this publication gap happened by chance is **~0.034** (one-tailed; ~0.068 two-tailed). **This was the lowest publication month ever recorded.**
 
 **What Happened in Summer 2023?**
 
@@ -624,7 +624,7 @@ Tribunal volume is driven by **administrative calendar, not medical need**:
 
 **WHAT THE DATA SHOWS (provable, measurable):**
 - 43.9% (95% CI: 42.3-45.6%) of 2024 decisions missing from CanLII (1,545 out of 3,516 expected)
-- July 2023 had 39 decisions vs. 154 average (Z = -2.94, p = 0.003 = 99.7% not random)
+- July 2023 had 39 decisions vs. ~131 average (Z = -1.83, p ≈ 0.034 one-tailed / ≈ 0.068 two-tailed)
 - Reconsideration averages 2.0 years vs. 0.5 for direct appeals (consistent 4x difference)
 - "Pre-existing" appears in 13.3% (95% CI: 12.7-13.9%) of all cases, 20% (95% CI: 17.3-22.7%) of knee injuries (statistically significant difference, χ² test confirms p < 0.001)
 - In CanLII keyword/API data, 91.8% of cases (10,491 out of 98,992) have no explicit outcome-labeled keywords
@@ -922,7 +922,7 @@ More Cases Analyzed... (CYCLE ACCELERATES)
 - Standard deviation (σ) thresholds: 
   - 1.96σ = 95% confidence (2.5% random chance)
   - 2.58σ = 99% confidence (0.5% random chance)
-- July 2023 collapse: **-2.94σ** (99.7% certain NOT random)
+- July 2023 collapse: **-1.83σ** (~96.6% certain NOT random, one-tailed)
 - 43.9% missing decisions: Statistical impossibility if random
 
 **Research Status:**

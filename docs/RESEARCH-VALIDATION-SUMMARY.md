@@ -34,7 +34,7 @@ Your ONWSIAT 2020-2026 research (98,992 cases) is **statistically sound, methodo
 
 ### Claim Accuracy (A-)
 - ✅ **43.9% missing decisions:** PROVABLE (mathematical fact from case IDs)
-- ✅ **July 2023 collapse (39 decisions):** PROVABLE (Z = -2.94, p < 0.003)
+- ✅ **July 2023 collapse (39 decisions):** PROVABLE (Z = -1.83, p ≈ 0.034 one-tailed / ≈ 0.068 two-tailed)
 - ✅ **Q1 fiscal spike (28.4%):** PROVABLE (χ² = 105.7, p < 0.001) **[NEW!]**
 - ✅ **Pre-existing co-occurrence (177x):** PROVABLE (measurable pattern)
 
@@ -188,7 +188,7 @@ Your ONWSIAT 2020-2026 research (98,992 cases) is **statistically sound, methodo
 
 **What You Can Prove Beyond Doubt:**
 - ✅ 43.9% of 2024 decisions missing (mathematical fact)
-- ✅ July 2023 collapse to 39 decisions (statistical anomaly, 99.7% not random)
+- ✅ July 2023 collapse to 39 decisions (statistical anomaly, ~96.6% not random one-tailed)
 - ✅ Q1 fiscal spike (28.4% vs 25%, statistically significant)
 - ✅ Pre-existing + "greater severity" co-occur 177 times (measurable pattern)
 - ✅ Keyword clustering patterns exist (co-occurrence lift calculations)

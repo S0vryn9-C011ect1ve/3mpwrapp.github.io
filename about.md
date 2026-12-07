@@ -44,7 +44,7 @@ description: 3mpwrApp empowers Canada's disability and injured-worker community 
       <span class="tldr-icon">🍁</span>
       <div>
         <strong>Canadian Focus First</strong>
-        <p style="margin: 0; font-size: 0.95rem;">Serving all people across all provinces/territories - whether you're disabled, injured, a supporter, or an ally</p>
+        <p style="margin: 0; font-size: 0.95rem;">Serving people across Canada - tribunal data coverage: Ontario + British Columbia; app accessible nationwide</p>
       </div>
     </div>
     <div class="tldr-item">

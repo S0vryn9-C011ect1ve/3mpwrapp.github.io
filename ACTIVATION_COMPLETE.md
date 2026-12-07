@@ -21,7 +21,7 @@
 
 ### 3. **CanLII Database**
 - **Current:** Ontario (1,800+ cases)
-- **Status:** Expanding daily to all provinces
+- **Status:** Expanding daily — Ontario + BC tribunal data coverage
 - **Feature:** Automatically documented in blog rotation
 
 ---

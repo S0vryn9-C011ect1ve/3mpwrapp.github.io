@@ -38,11 +38,11 @@ Methods Used:
 - **Z-score analysis:** Measure how many standard deviations monthly volumes deviate from mean
   - Formula: `Z = (X - μ) / σ`
   - Interpretation: |Z| > 2 = 95% confidence NOT random; |Z| > 3 = 99.7% confidence
-- **Baseline calculation:** Mean = 154 decisions/month (from 73-month sample)
-- **Standard deviation:** 42 decisions/month
+- **Baseline calculation:** Mean = ~131 decisions/month (from 73-month sample)
+- **Standard deviation:** ~42 decisions/month
 - **Outlier threshold:** Months with Z < -2.0 flagged as anomalies
 
-Example: July 2023 = 39 decisions (Z = -2.94, p = 0.003) → 99.7% certain NOT random
+Example: July 2023 = 39 decisions (Z = -1.83, p ≈ 0.034 one-tailed / ≈ 0.068 two-tailed) → ~96.6% certain NOT random (one-tailed)
 
 **B. Keyword Co-Occurrence Analysis**
 
@@ -93,7 +93,7 @@ These are **direct observations** from the dataset—not interpretations:
 1. **43.9% of 2024 decisions missing from CanLII** (1,545 out of 3,516 expected based on numbering)
    - Evidence: Case numbering sequence gaps (2024 WSIAT 1 → 2024 WSIAT 3516, only 1,971 published)
    
-2. **July 2023 had 39 decisions vs. 154 average** (statistical anomaly, Z = -2.94, p = 0.003)
+2. **July 2023 had 39 decisions vs. ~131 average** (statistical anomaly, Z = -1.83, p ≈ 0.034 one-tailed / ≈ 0.068 two-tailed)
    - Evidence: Monthly decision counts, Z-score calculation, probability test
    
 3. **Reconsideration cases take 2.0 years vs. 0.5 years for direct appeals** (4x longer)

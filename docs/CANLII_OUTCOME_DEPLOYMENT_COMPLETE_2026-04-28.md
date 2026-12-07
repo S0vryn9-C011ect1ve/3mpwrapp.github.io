@@ -71,7 +71,7 @@ node scripts/import-outcome-data-to-firestore.js
 
 **Win Rates by Tribunal:**
 - WSIAT (Ontario): 100%* (28,551 cases)
-- BCWCAT (BC): 86.4% (7,916 cases)
+- BCWCAT (BC): 86.4% (7,386 cases)
 - Other Tribunals: 84.1% (77,718 cases)
 - HRTO: ~varies (9,269 cases, high abandonment)
 - ONSBT: ~varies (13,798 cases, 30% administrative costs decisions)

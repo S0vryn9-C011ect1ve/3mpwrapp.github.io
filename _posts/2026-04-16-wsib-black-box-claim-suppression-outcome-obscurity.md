@@ -224,7 +224,7 @@ Only 93 of 98,992 cases (0.8%) show clear worker victories in CanLII metadata. T
 6. **Delay Risks:**
    - Reconsideration adds 1.5 years (505 cases, 4.4%)
    - Multiple rounds of "independent" medical exams (WSIB-selected doctors)
-   - Strategic scheduling delays (summer 2023 collapse—39 decisions vs. 154 average)
+   - Strategic scheduling delays (summer 2023 collapse—39 decisions vs. ~131 average)
 
 ---
 

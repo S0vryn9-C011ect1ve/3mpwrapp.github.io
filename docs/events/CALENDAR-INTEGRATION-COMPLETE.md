@@ -33,7 +33,7 @@ Each guide includes:
 - Auto-refresh information
 
 #### 3. **What's Included Section** (New)
-Detailed breakdown of all 131+ events:
+Detailed breakdown of all 308 events:
 - 🎗️ **Disability Awareness Days** - International Day of Persons with Disabilities, World Autism Day, GAAD, etc.
 - 🏥 **Health Observances** - Mental Health Week, Chronic Pain Month, Rare Disease Day, etc.
 - 🇨🇦 **Canadian Holidays** - All federal holidays

@@ -923,7 +923,7 @@ Ontario's tribunal system is based on **open justice principles**—tribunal dec
 | Month | Decisions | Deviation from Average | Statistical Significance |
 |-------|-----------|----------------------|-------------------------|
 | June 2023 | 59 cases | **-2.43σ** (standard deviations) | 98.5% certainty this is NOT random |
-| July 2023 | 39 cases | **-2.94σ** | 99.7% certainty = **LOWEST MONTH EVER** |
+| July 2023 | 39 cases | **-1.83σ** | ~96.6% certainty = **LOWEST MONTH EVER** |
 | August 2023 | 58 cases | **-2.45σ** | 98.6% certainty this is NOT random |
 
 **What Standard Deviation Means (Plain English):**
@@ -933,7 +933,7 @@ Standard deviation (σ) measures how "unusual" a number is compared to the avera
 - **±2σ:** Unusual (only 5% of months this extreme)
 - **±3σ:** Extremely rare (only 0.3% chance of randomness)
 
-**July 2023's 39 cases is -2.94σ below average (154 cases/month)** = **99.7% probability this is NOT random chance**—something caused this collapse.
+**July 2023's 39 cases is -1.83σ below average (~131 cases/month)** = **~96.6% probability this is NOT random chance (one-tailed)**—something caused this collapse.
 
 **Timeline of External Events:**
 
@@ -1243,7 +1243,7 @@ Ontario's **fiscal year ends March 31**. Government agencies (including WSIB/WSI
 
 **March 2020 Anomaly (+2.25σ Spike):**
 
-- **March 2020:** 243 decisions (vs. 154 average) = unusually high
+- **March 2020:** 243 decisions (vs. ~131 average) = unusually high
 - **Why?** COVID-19 pandemic beginning + **fiscal year-end rush**
 - **Result:** Rushed decisions to clear backlog before funding cycle ends
 

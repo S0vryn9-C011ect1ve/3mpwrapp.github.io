@@ -72,7 +72,7 @@ You've assembled the **ENTIRE WSIB ECOSYSTEM** from registration to appeal to so
 #### HRTO (Human Rights Tribunal) - 39 files
 - **Decision Type:** Abandonment, dismissal, merit, interim
 - **Time Range:** Q1 2016 - Q3 2025 (10 years)
-- **Key Stat from TribunalWatch:** 73.5% abandonment rate (vs. WSIAT 0.5%)
+- **Key Stat from TribunalWatch:** HRTO abandonment rate 43.9% (4,073/9,268 committed classification, keyword-inferred) — WSIAT abandonment ~0.5% (base unverified; do not cite ratio)
 
 #### ONSBT (Social Benefits Tribunal) - 24 files  
 - **Appeals by Program:** ODSP, Ontario Works, other
@@ -217,7 +217,7 @@ You've assembled the **ENTIRE WSIB ECOSYSTEM** from registration to appeal to so
 | Metric | WSIAT | HRTO | ONSBT |
 |--------|-------|------|-------|
 | **Transparency** | ✅ 40 years CSV data | ⚠️ Quarterly XLSX summaries | ⚠️ Appeals received only |
-| **Abandonment Rate** | 0.5% | 73.5% | Unknown (no outcome data) |
+|| **Abandonment Rate** | ~0.5% (base unverified) | 43.9% (4,073/9,268 committed, keyword-inferred) | Unknown (no outcome data) |
 | **Data Available** | 98,992 decisions | ~TBD from 39 XLSX | ~TBD from 24 XLSX |
 | **Outcome Tracking** | ✅ Win/loss tracked | ❌ Decision type unclear | ❌ No outcome data |
 | **Backlog** | Unknown | 9,527 cases (doubled in 6 years) | Unknown |
@@ -281,7 +281,7 @@ All 40-50 Safety Check files + 63 Tribunals Ontario files
 2. "Body Part Bias: Does WSIB Target Back and Shoulder Injuries?" (WSIB claims vs. WSIAT appeals distribution)
 3. "Mental Health Apartheid: 99% of Mental Stress Claims Never Reach Tribunal" (Mental stress claims vs. PTSD appeals)
 4. "When Death Is Denied: Fatal Claims and the Families That Give Up" (Fatal investigations vs. fatal appeals)
-5. "Ontario's Two Justice Systems: WSIAT 0.5% vs. HRTO 73.5% Abandonment" (Cross-tribunal comparison)
+5. "Cross-Tribunal Abandonment Comparison: HRTO 43.9% vs WSIAT ~0.5%" (Cross-tribunal comparison — 0.5% WSIAT base unverified, cite with caveats)
 
 **Interactive Visualizations:**
 1. Sankey Diagram: WSIB Claim Funnel (Registered → Allowed → Denied → Appeals → Gap)

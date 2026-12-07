@@ -1,83 +1,8 @@
 {
   "year": 2026,
   "version": "1.0",
-  "lastUpdated": "2026-11-28T17:33:37-05:00",
+  "lastUpdated": "2026-11-05T12:00:00-05:00",
   "entries": [
-    {
-      "id": "wn-2026-11-28-wsib-tb-layoffs-backlog",
-      "title": "WSIB crisis update — 55 Thunder Bay layoffs, 18,000 unassigned claims",
-      "summary": "CBC News reports 55 WSIB staff laid off in Thunder Bay and 18,000 unassigned claims province-wide, with call waits up to 3 hours. What advocates say, what WSIB says, and how to protect your claim while you wait.",
-      "details": "Verified community alert from CBC News (Nov 23), TBNewswatch, and Canadian Occupational Safety. 55 WSIB employees laid off in Thunder Bay as part of a modernization that consolidated office functions; 200+ jobs cut across northern Ontario; advocates (TBDIWSG's Steve Mantis) report 18,000 unassigned files, 3-hour call waits, and a 100,000+ work-item backlog. WSIB says unassigned does not mean unaddressed. Full story with sources, WSIB's response, and five practical steps to protect your claim is on the blog.",
-      "date": "2026-11-28T17:33:37-05:00",
-      "category": "content",
-      "repo": "website",
-      "url": "/news/injured-workers/2026/11/28/wsib-thunder-bay-layoffs-backlog/"
-    },
-    {
-      "id": "wn-2026-11-20-events-calendar-refresh",
-      "title": "Events calendar refresh — 49 new events, longer visibility",
-      "summary": "We've added 49 newly reviewed community events to the calendar in the app and on the website — workshops, peer support groups, webinars, and the Dec 7 injured-worker rallies — tagged across the nine communities we serve so you can filter to what matters to you. Events also stay in Upcoming for 30 days after they happen before moving to the Archive, so you won't miss one that just passed.",
-      "details": [
-        "49 new reviewed events added — workshops, peer support, webinars, and rallies.",
-        "Events are tagged by community, so you can filter the calendar to your group.",
-        "30-day grace: events stay in Upcoming for 30 days after their date, then move to the 📚 Archive (kept, not deleted)."
-      ],
-      "date": "2026-11-20T21:28:33-05:00",
-      "category": "events",
-      "repo": "website"
-    },
-    {
-      "id": "whatsnew-2026-11-20-dec7-fight-back-rally",
-      "title": "Dec 7 Fight Back Rally — Queen's Park, Toronto (poster added)",
-      "summary": "Province-wide Day of Action: 'Fight Back! No More Gifts to Employers' — rally at the Ministry of Labour, 400 University Avenue, Toronto, Monday December 7, 2026, 11:00 AM. Afterwards at Workers' Health & Safety Legal Clinic, 180 Dundas St W, Unit #2000, Toronto.",
-      "details": [
-        "Part of the December 7 province-wide Day of Action for injured workers.",
-        "11:00 AM at the Ministry of Labour, 400 University Avenue, Toronto M7A 1T7.",
-        "Afterwards at Workers' Health & Safety Legal Clinic, 180 Dundas St W, Unit #2000, Toronto M5G 1Z8.",
-        "Event poster attached to the event card.",
-        "Official event page: https://www.facebook.com/share/1YpGTE5wC2/"
-      ],
-      "category": "events",
-      "date": "2026-11-20",
-      "imageUrl": "/assets/images/events/fight-back-rally-toronto-2026-12-07.jpg",
-      "imageAlt": "Fight Back Rally poster — Queen's Park, Toronto, December 7, 2026, 11 AM to 1 PM",
-      "lastUpdated": "2026-11-20T02:12:07-05:00"
-    },
-    {
-      "id": "whatsnew-2026-11-20-dec7-tb-follow-the-money-rally",
-      "title": "Dec 7 Follow the Money Rally — Thunder Bay (poster added)",
-      "summary": "'Looking for the WSIB? We should follow the money' — Rally for the Injured Worker's Support Group, Monday December 7, 2026, 11:00 AM at 1113 Jade Court (old WSIB Office), Thunder Bay. Followed by a Holiday Social at 12:00 PM, PSAC Thunder Bay Regional Office, Ste. 301 - 1113 Jade Court.",
-      "details": [
-        "Part of the December 7 province-wide Day of Action for injured workers.",
-        "11:00 AM at 1113 Jade Court (old WSIB Office), Thunder Bay.",
-        "Holiday Social at 12:00 PM, PSAC Thunder Bay Regional Office, Ste. 301 - 1113 Jade Court.",
-        "Hosted by the Injured Worker's Support Group.",
-        "Event poster attached to the event card.",
-        "Official event page: https://www.facebook.com/share/1LrPsPhmw4/"
-      ],
-      "category": "events",
-      "date": "2026-11-20",
-      "imageUrl": "/assets/images/events/follow-the-money-rally-thunder-bay-2026-12-07.jpg",
-      "imageAlt": "Follow the Money Rally poster — Thunder Bay, December 7, 2026, 11:00 AM to 12:30 PM, Ministry of Labour office",
-      "lastUpdated": "2026-11-20T02:12:07-05:00"
-    },
-    {
-      "id": "wn-2026-11-20-dec7-injured-worker-rallies",
-      "title": "📢 Two Dec 7 rallies added with posters — Toronto 'Fight Back!' + Thunder Bay 'Follow the Money'",
-      "summary": "Two injured-worker rallies on Monday, December 7, 2026 now appear on the events calendar with their full posters attached. Toronto: 'Fight Back! No More Gifts to Employers' — 11:00 AM at the Ministry of Labour, 400 University Avenue (afterwards at Workers' Health & Safety Legal Clinic, 180 Dundas St W, Unit #2000). Thunder Bay: 'Looking for the WSIB? We should follow the money' — Rally for the Injured Worker's Support Group, 11:00 AM at 1113 Jade Court (old WSIB Office), followed by a Holiday Social at 12:00 PM, PSAC Thunder Bay Regional Office, Ste. 301 - 1113 Jade Court. Details transcribed from the event posters; open any event to view its poster full-size.",
-      "date": "2026-11-20T01:28:18-05:00",
-      "category": "content",
-      "repo": "website"
-    },
-    {
-      "id": "wn-2026-11-19-tbdiwsg-media-conference",
-      "title": "📢 TBDIWSG media conference — Fri Nov 20, 3 PM: Injured workers demand action to fix WSIB",
-      "summary": "The Thunder Bay & District Injured Workers Support Group holds a media conference Friday, November 20, 2026, 3:00–5:00 PM EST at the PSAC Office (1113 Jade Court, Suite 301, Thunder Bay), calling on Premier Ford to fix the WSIB. Guest speakers: Lise Vaugeois, MPP for Thunder Bay-Superior North and Opposition Critic for WSIB, and Harry Goslin, President of CUPE Local 1750 (representing 3,400+ workers at the WSIB). Workers' compensation is a right, not a privilege. Full announcement: https://thunderbayinjuredworkers.com/2026/11/18/injured-workers-demand-action-media-conference-calls-on-premier-ford-to-fix-wsib/ 📺 Can't attend in person? Watch live — streamed simultaneously on TBDIWSG Facebook (https://www.facebook.com/ThunderBayInjuredWorkersSupportGroup), Lise Vaugeois' Facebook (https://www.facebook.com/LiseVaugeoisOntarioNDP) and YouTube (https://www.youtube.com/@LiseVaugeoisNDP). Tune in and share to amplify injured workers' voices across Ontario and beyond.",
-      "date": "2026-11-19T23:45:00-05:00",
-      "category": "content",
-      "repo": "website",
-      "commitSha": "27dfa28"
-    },
     {
       "id": "wn-2026-11-05-pwa-install-spa",
       "title": "Web app loads more reliably — install, refresh, and deep links",
@@ -162,7 +87,7 @@
     {
       "id": "wn-2026-10-08-research-number-legitimacy",
       "title": "🔢 Research page: number legitimacy reconciled",
-      "summary": "Aligned /research/ counts to the canonical source-of-truth (DATA_SOURCES_METHODOLOGY.md): WSIAT standalone figures now use 98,992 (re-verified Open Data parse; 99,036 is the retired extraction-manifest figure used in the 127,556 sum). Explicitly separated HRTO 9,269 (classified decisions) from 62,093 (applications, INFERRED) so the two are never mis-added. Added scope footnotes for every tribunal count. All arithmetic verified: 230,392 = 127,556 + 102,792; 127,556 = 98,992+9,269+13,798+463+5,034.",
+      "summary": "Aligned /research/ counts to the canonical source-of-truth (DATA_SOURCES_METHODOLOGY.md): WSIAT standalone figures now use 98,992 (re-verified Open Data parse; 99,036 is the retired extraction-manifest figure). Explicitly separated HRTO 9,269 (classified decisions) from 62,093 (applications, INFERRED) so the two are never mis-added. Added scope footnotes for every tribunal count. All arithmetic verified: 230,392 = 127,556 + 102,792; 127,556 = 98,992+9,269+13,798+463+5,034.",
       "date": "2026-10-08T07:00:00-04:00",
       "category": "improvement",
       "repo": "website",
@@ -180,7 +105,7 @@
     {
       "id": "wn-2026-10-08-research-number-harmonize",
       "title": "🔢 Research page: number clarity + careful language",
-      "summary": "Added a 'How these numbers relate' explainer to /research/ (230,392 = 127,556 tribunal + 102,792 employer; WSIAT 99,036 raw / 98,992 curated; 50,161 cases classified at 85.1% (39.3% of 127,556 Ontario tribunal decisions)). Reconciled the 99,036 vs 98,992 WSIAT figures and softened 'playbook'/'tactics' wording to 'recurring denial patterns and language' so the page doesn't imply proven intentional coordination.",
+      "summary": "Added a 'How these numbers relate' explainer to /research/ (230,392 = 127,600 tribunal + 102,792 employer; WSIAT 99,036 raw / 98,992 curated; 50,161 cases classified at 85.1%). Reconciled the 99,036 vs 98,992 WSIAT figures and softened 'playbook'/'tactics' wording to 'recurring denial patterns and language' so the page doesn't imply proven intentional coordination.",
       "date": "2026-10-08T06:00:00-04:00",
       "category": "improvement",
       "repo": "website",
@@ -1351,8 +1276,8 @@
     },
     {
       "id": "wn-site-2026-09-16-canlii-audit",
-      "title": "CANLII research updated — 99,036 WSIAT cases, BC WCAT data recovered",
-      "summary": "Fixed research page numbers: WSIAT cases updated from 98,992 to 99,036. BC WCAT data that was lost in laptop failure has been recovered — 7,386 decisions now committed and verifiable.",
+      "title": "CANLII research updated — 98,992 WSIAT cases, BC WCAT data recovered",
+      "summary": "Fixed research page numbers: WSIAT cases corrected from 99,036 to 98,992. BC WCAT data that was lost in laptop failure has been recovered — 7,386 decisions now committed and verifiable.",
       "date": "2026-09-16T23:59:00-04:00",
       "category": "improvement",
       "repo": "website",
@@ -12071,7 +11996,7 @@
     {
       "id": "wn-2026-10-08-homepage-review-fixes",
       "title": "🏠 Homepage: fixed duplicate hero + broken flywheels link",
-      "summary": "Final proofread of the homepage: removed a duplicated hero include (building-public-hero.html was rendered twice), and fixed a 404 — the 'Flywheels' button pointed to /flywheels/ (does not exist) instead of the live public visual at /flywheels-public.html. 22 other internal links verified live (HTTP 200). Note: the CanLII Keyword Network stat '134,920 cases (98,992 WSIAT + 35,928 other tribunals)' is internally consistent and intentionally broader than /research/'s 127,556 Ontario-only figure (it includes BC WCAT); scope is clarified in the section text.",
+      "summary": "Final proofread of the homepage: removed a duplicated hero include (building-public-hero.html was rendered twice), and fixed a 404 — the 'Flywheels' button pointed to /flywheels/ (does not exist) instead of the live public visual at /flywheels-public.html. 22 other internal links verified live (HTTP 200). Note: the CanLII Keyword Network stat '134,920 cases (98,992 WSIAT + 35,928 other tribunals)' is internally consistent and intentionally broader than /research/'s 127,600 Ontario-only figure (it includes BC WCAT); scope is clarified in the section text.",
       "date": "2026-10-08T10:30:00-04:00",
       "category": "improvement",
       "repo": "website",

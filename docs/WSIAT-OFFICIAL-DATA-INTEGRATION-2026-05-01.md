@@ -336,9 +336,9 @@ Data Sources Distinguished:
 
 ### **Abandonment Gap** (Unchanged)
 
-- WSIAT: **0.5% abandonment** (3 of 2,000 cases)
-- HRTO: **73.5% abandonment** (1,672 of 2,274 cases)
-- **Gap**: **147x difference**
+- WSIAT: **~0.5% abandonment** (3 of 2,000 cases; base unverified — cite with caveats)
+- HRTO: **43.9% abandonment** (4,073 / 9,268 committed classification, keyword-inferred)
+- **Gap**: ~98x difference (WSIAT base unverified — do not cite ratio)
 
 ### **Email Failure Correlation** (Unchanged)
 
@@ -428,9 +428,8 @@ Data Sources Distinguished:
 
 ✅ **General Public now understands**:
 - WSIAT's strong performance (exceeds targets, 65-73% success, improving over time)
-- Contrast with HRTO's challenges (73.5% abandonment, 0.7% victory)
-- Official resources available (not just advocacy claims)
-- System design differences (mail+phone vs. email, 0.5% vs. 73.5% abandonment)
+- Contrast with HRTO's challenges (43.9% abandonment per committed classification; WSIAT ~0.5% base unverified)
+- System design differences (mail+phone vs. email, WSIAT ~0.5% vs. HRTO 43.9% per committed classification — WSIAT base unverified)
 
 ---
 

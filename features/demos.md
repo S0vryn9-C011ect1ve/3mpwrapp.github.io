@@ -40,7 +40,7 @@ Experience the quick daily wellness tracker that helps you monitor your health j
 
 These demos show just a glimpse of what 3mpwr App can do. Download the full app to access:
 
-- 🔒 **74 features** with offline support
+- 🔒 **31 features** with offline support
 - 🛡️ **Military-grade encryption** for your data
 - 📱 **Works completely offline** - no internet required
 - 🎯 **Complexity modes** - Simple, Standard, or Power User

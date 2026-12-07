@@ -112,7 +112,7 @@ Major data discovery from **Tribunals Ontario Open Data Portal** revealing syste
 | Tribunal | Jurisdiction | Transparency | Abandonment Rate | Data Access | Outcome Tracking |
 |----------|--------------|--------------|------------------|-------------|------------------|
 | **WSIAT** (ON) | Workers' comp appeals | ✅ **Excellent** | 0.5% | ✅ CSV export (98,992 decisions, 40 years) | ✅ Win/loss tracked |
-| **HRTO** (ON) | Human rights | ⚠️ **Crisis** | 73.5% (2024) | ⚠️ Quarterly XLSX summaries only | ❌ Decision type unclear |
+|| **HRTO** (ON) | Human rights | ⚠️ **Crisis** | 43.9% (committed, keyword-inferred) | ⚠️ Quarterly XLSX summaries only | ❌ Decision type unclear |
 | **ONSBT** (ON) | Social assistance | ⚠️ **Limited** | Unknown | ⚠️ Appeals received only (no outcomes) | ❌ No outcome data |
 | **BC WCAT** (BC) | Workers' comp appeals | ❌ **Opaque** | Unknown | ❌ 7,386 decisions, 100% unknown outcomes | ❌ No metadata |
 
@@ -120,7 +120,7 @@ Major data discovery from **Tribunals Ontario Open Data Portal** revealing syste
 
 **Same province (Ontario), opposite outcomes:**
 - **WSIAT:** 65-73% worker victories, 0.5% abandonment, 40 years of CSV data
-- **HRTO:** 96% dismissals without hearing, 73.5% abandonment, backlog doubled
+- **HRTO:** 96% dismissals without hearing, 43.9% abandonment (committed classification), backlog doubled
 
 **Across provinces:**
 - **Ontario WSIAT:** Transparent, accessible, worker-friendly
@@ -270,7 +270,7 @@ WSIB Initial Decision (Ontario) or WorkSafeBC (BC)
 - **3-5 year backlogs** followed by "Notice of Intent to Dismiss" = systemic abandonment manufacturing
 
 ### For WSIB/WSIAT Advocacy
-- **WSIAT proves transparency works** (0.5% abandonment vs. 73.5% HRTO)
+- **WSIAT proves transparency works** (~0.5% abandonment base unverified vs. HRTO 43.9% committed)
 - **CSV data export** should be mandatory for all tribunals
 - **Outcome tracking** essential for accountability
 
@@ -317,7 +317,7 @@ data/tribunal-decisions/tribunals-ontario/
 5. ✅ **Archived annual reports** (pre-merger vs. post-merger comparison)
 
 **What this proves:**
-- **Same province, opposite outcomes:** WSIAT works (0.5% abandonment), HRTO fails (73.5%)
+- **Same province, opposite outcomes:** WSIAT works (~0.5% abandonment, base unverified), HRTO faces challenges (43.9% committed)
 - **Transparency matters:** WSIAT publishes 40 years of CSV data, HRTO hides behind quarterly XLSX summaries
 - **Systematic barriers:** HRTO's 2021 jurisdictional test change manufactured abandonment crisis
 - **Data suppression:** ONSBT publishes appeals received but NOT outcomes (why?)

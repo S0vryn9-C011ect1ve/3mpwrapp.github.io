@@ -13,16 +13,16 @@ permalink: /privacy/
 
 **Last updated: September 11, 2026**
 
-This policy describes how 3mpwr App ("we", "us", "our") collects, uses, and protects information in the 3mpwr App mobile application and web experience. By using the app, you agree to these practices.
+This policy describes how 3mpwrApp ("we", "us", "our") collects, uses, and protects information in the 3mpwrApp mobile application and web experience. By using the app, you agree to these practices.
 
 ## 🔐 100% User Data Ownership Guarantee
 
-**Your data belongs entirely to you.** 3mpwr App is built on the fundamental principle of complete user data sovereignty:
+**Your data belongs entirely to you.** 3mpwrApp is built on the fundamental principle of complete user data sovereignty:
 
 - **🏠 100% User Ownership:** All data created in 3mpwr App belongs entirely to you. We never own, claim, or retain your personal information.
 - **🔒 Local-First & Air-Gapped:** All processing happens on your device. Data stays in your possession unless you choose to sync to your own cloud.
 - **☁️ Your Cloud, Your Control:** Optional sync connects only to your chosen services (Google Drive, iCloud, WebDAV, Dropbox, OneDrive, AWS S3). No data passes through our servers.
-- **🚫 Zero Tracking:** No embedded analytics, trackers, or third-party data collection without your explicit consent.
+- **🚫 Zero Tracking:** No embedded analytics, trackers, or third-party data collection unless you explicitly opt in to analytics.
 - **🛡️ Military-Grade Security:** AES-256 encryption, hardware-backed key storage, TLS 1.3 network security, and anti-tampering protection.
 - **🔍 Verifiable Privacy:** Our codebase contains no hidden data-logging functions. You can inspect and verify our claims.
 
@@ -61,7 +61,7 @@ This policy describes how 3mpwr App ("we", "us", "our") collects, uses, and prot
 ### 2) Information collected automatically:
 
 - **App diagnostics:** app version, device OS version, basic capabilities, crash/error logs (when enabled)
-- **Analytics events:** pseudonymous identifiers to improve features and reliability (opt-out available)
+- **Analytics events:** pseudonymous identifiers to improve features and reliability (opt-in only — disabled by default)
 - **Push notification token:** required only if you enable notifications
 - **Network status:** for community features and offline indicators
 - **Security monitoring:** device integrity checks, tamper detection events
@@ -163,10 +163,10 @@ We may update this policy to reflect changes to our practices, new features, leg
 
 ## 📞 Contact Us
 
-**3mpwr App Privacy Team**
+**3mpwrApp Privacy Team**
 
 - **Email:** empowrapp08162025@gmail.com
-- **Organization:** 3mpwr App
+Organization: 3mpwrApp
 - **Location:** Toronto, ON, Canada
 - **Website:** https://3mpwrapp.ca
 

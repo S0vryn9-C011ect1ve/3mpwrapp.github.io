@@ -401,7 +401,7 @@ function createDataInventory() {
     },
     analysisGoals: {
       claimFunnel: 'Registered → Allowed → Denied → WSIAT Appeals → Suppression Gap',
-      crossTribunal: 'WSIAT vs HRTO abandonment rates (0.5% vs 73.5%)',
+      crossTribunal: 'WSIAT vs HRTO abandonment rates (~0.5% vs 43.9% — WSIAT base unverified, cite with caveats)',
       bodyPartValidation: 'WSIB body part data vs WSIAT body part patterns',
       mentalStressSuppression: 'Mental stress claims vs WSIAT PTSD appeals (159)',
       fatalClaimsSuppression: 'Fatal investigations vs WSIAT fatal appeals',

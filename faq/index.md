@@ -113,12 +113,12 @@ Not necessarily. You can:
 
 ### What about users outside Canada?
 
-**3MPWRAPP is primarily built for Canada.** All features work across every province and territory.
+**3MPWRAPP is primarily built for Canada.** Tribunal data covers Ontario + British Columbia; app accessible nationwide for health tracking, community, and evidence storage.
 
-**Available in Canada:** All provinces and territories (coast-to-coast-to-coast)
-- ✅ Full app access
-- ✅ All features working
-- ✅ Canadian legal references (WSIAT, provincial tribunals)
+**Available in Canada:** Nationwide app access with Ontario + BC tribunal data coverage
+- ✅ Full app access (all provinces/territories)
+- ✅ Tribunal data: Ontario (WSIAT/HRTO/ONSBT) + British Columbia (BC WCAT)
+- ✅ Canadian legal references for covered provinces
 - ✅ Canadian health system integration
 
 **Limited USA-lite availability:** We're doing a slow rollout in select US states. If you're in the USA and interested, [email us →](mailto:empowrapp08162025@gmail.com)
@@ -326,8 +326,8 @@ Contrast meets WCAG 2.2 AAA standards (maximum contrast).
 
 Complexity Mode lets you choose:
 - **Simple** (5 essential tools for crisis/bad days)
-- **Standard** (20 tools for regular use)
-- **Power User** (all 74 features)
+- **Standard** (17 tools for regular use)
+- **Power User** (all 31 features)
 
 You can switch as many times per day as you want. Perfect for managing disability.
 

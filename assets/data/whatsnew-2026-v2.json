@@ -439,8 +439,8 @@
     },
     {
       "id": "wn-site-2026-09-16-canlii-audit",
-      "title": "CANLII research updated — 99,036 WSIAT cases, BC WCAT data recovered",
-      "summary": "Fixed research page numbers: WSIAT cases updated from 98,992 to 99,036. BC WCAT data that was lost in laptop failure has been recovered — 7,386 decisions now committed and verifiable.",
+      "title": "CANLII research updated — 98,992 WSIAT cases, BC WCAT data recovered",
+      "summary": "Fixed research page numbers: WSIAT cases corrected from 99,036 to 98,992. BC WCAT data that was lost in laptop failure has been recovered — 7,386 decisions now committed and verifiable.",
       "date": "2026-09-16T23:59:00-04:00",
       "category": "improvement",
       "repo": "website",

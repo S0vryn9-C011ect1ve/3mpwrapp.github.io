@@ -142,7 +142,7 @@ node scripts/geographic-analysis.js
      "generated_at": "2026-04-28T03:41:15.234Z",
      "by_province": {
        "Ontario": { "total": 100785, "win_rate": 84.12, ... },
-       "British Columbia": { "total": 7916, "win_rate": 86.41, ... }
+       "British Columbia": { "total": 7386, "win_rate": 86.41, ... }
      },
      "ontario_regions": {
        "Greater Toronto Area": { "total": ..., "win_rate": ... },

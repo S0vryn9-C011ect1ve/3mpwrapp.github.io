@@ -105,7 +105,7 @@ Replaced "will work" with "works" and added technical details:
 
 Now displays:
 - ✅ Actual calendar feed URL (copy-ready)
-- ✅ Stats: 131+ events, updates every 5 minutes
+- ✅ Stats: 308 events, static feed at /api/events.json
 - ✅ Compatible platforms listed
 - ✅ Pro tips for best experience
 
