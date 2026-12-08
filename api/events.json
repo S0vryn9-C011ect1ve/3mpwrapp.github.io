@@ -6165,5 +6165,27 @@
     "endDate": "2027-01-07",
     "updatedAt": "2026-12-08T19:06:09.276Z",
     "createdAt": "2026-12-08T19:02:51.690Z"
+  },
+  {
+    "id": "evw-20261208-04",
+    "title": "Surrey Veteran Job Fair - Surrey Career Fair",
+    "description": "Surrey Veteran Job Fair - Surrey Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "Surrey, Surrey, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/surrey-veteran-job-fair-surrey-career-fair-registration-2004690203363",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-08T23:06:44.537Z",
+    "createdAt": "2026-12-08T23:06:44.537Z"
   }
 ]
