@@ -6099,5 +6099,71 @@
     "endDate": "2027-01-16",
     "updatedAt": "2026-12-07T21:14:29.853Z",
     "createdAt": "2026-12-07T21:14:29.853Z"
+  },
+  {
+    "id": "evw-20261208-01",
+    "title": "Group Therapy for Queers 18-22",
+    "description": "Group Therapy for Queers 18-22 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "119 W Pender St #127, Vancouver, BC",
+    "category": "support",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/group-therapy-for-queers-18-22-tickets-2003379349564",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-08T19:02:51.690Z",
+    "createdAt": "2026-12-08T19:02:51.690Z"
+  },
+  {
+    "id": "evw-20261208-02",
+    "title": "Edmonton Veteran Job Fair - Edmonton Career Fair",
+    "description": "Edmonton Veteran Job Fair - Edmonton Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "Edmonton, Edmonton, AB",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/edmonton-veteran-job-fair-edmonton-career-fair-registration-2006081245006",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "updatedAt": "2026-12-08T19:02:51.690Z",
+    "createdAt": "2026-12-08T19:02:51.690Z"
+  },
+  {
+    "id": "evw-20261208-03",
+    "title": "Saskatoon Veteran Job Fair - Saskatoon Career Fair",
+    "description": "Saskatoon Veteran Job Fair - Saskatoon Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-07",
+    "location": "Saskatoon, Saskatoon, SK",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/saskatoon-veteran-job-fair-saskatoon-career-fair-registration-2006093767461",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-07",
+    "updatedAt": "2026-12-08T19:02:51.690Z",
+    "createdAt": "2026-12-08T19:02:51.690Z"
   }
 ]
