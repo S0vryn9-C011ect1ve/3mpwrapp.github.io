@@ -703,7 +703,7 @@ Vous ne comprenez pas « fardeau de la preuve ». Vous recherchez dans la Base d
 **Ce qu'il fait :** Choisissez votre niveau d'expérience :
 - **Mode simple (5 outils)** — pour les crises, le brouillard mental, les mauvais jours
 - **Mode standard (20 outils)** — la plupart des utilisateurs, la plupart du temps
-- **Mode utilisateur avancé (150+ outils)** — tout déverrouillé
+- **Mode utilisateur avancé (74 outils)** — tout déverrouillé
 
 **Pourquoi c'est important :** Trop de choix est accablant. Le Mode de complexité ne montre que ce dont vous avez besoin maintenant.
 

@@ -309,7 +309,7 @@ permalink: /app-tour/
     <div class="stat-label">Categories</div>
   </div>
   <div class="stat-item">
-    <div class="stat-number">150+</div>
+    <div class="stat-number">74</div>
     <div class="stat-label">Features</div>
   </div>
 </div>

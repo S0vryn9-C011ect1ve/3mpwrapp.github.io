@@ -1197,7 +1197,7 @@ Free tools → https://3mpwrapp.ca/beta-guide/?utm_source=twitter&utm_medium=soc
 **Beta Guide**: https://3mpwrapp.ca/beta-guide/#january-2026-powertools
 
 **Mastodon** (492 chars):
-Resources = 150+ tools organized into 4 tabs 🛠️
+Resources = 74 tools organized into 4 tabs 🛠️
 
 **PowerTools Tab**: Advanced advocacy features  
 → Case Tracker Pro (multi-case management)  
@@ -1215,7 +1215,7 @@ Explore tools → https://3mpwrapp.ca/user-guide/#resources?utm_source=mastodon&
 #DisabilityTech #AdvocacyTools
 
 **Bluesky** (297 chars):
-150+ advocacy tools. Organized. Searchable. Yours 🛠️
+74 advocacy tools. Organized. Searchable. Yours 🛠️
 
 PowerTools = Advanced features for serious cases. Case tracking. Policy simulator. Rights checker. Appeal center.
 
@@ -1229,7 +1229,7 @@ Explore → https://3mpwrapp.ca/beta-guide/?utm_source=bluesky&utm_medium=social
 Need beginner tools? Tab 4.  
 Need expert tools? Tab 1.
 
-150+ resources sorted by complexity. You choose your level →
+74 resources sorted by complexity. You choose your level →
 
 Free toolkit → https://3mpwrapp.ca/beta-guide/?utm_source=twitter&utm_medium=social&utm_campaign=visual_refresh_march2026&utm_content=resources
 

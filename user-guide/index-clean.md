@@ -24,7 +24,7 @@ Step-by-step tutorials for using all app features. Each section includes clear i
 ### First Time Using the App?
 
 1. **Create Account** - Email, password, or continue as guest
-2. **Choose Complexity Mode** - Simple (5 features), Standard (20), or Power User (150+)
+2. **Choose Complexity Mode** - Simple (5 features), Standard (20), or Power User (74)
 3. **Set Up Profile** - Add your disability type, symptoms, and preferences (optional)
 4. **Explore Features** - Start with Home tab Quick Actions
 
