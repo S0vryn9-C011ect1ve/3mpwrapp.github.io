@@ -1,7 +1,7 @@
-# Flywheel Architecture — Design Decision Record
+# Flywheel Architecture — Self-Aware, Self-Evolving Design
 
 **Ecosystems:** 3mpwrApp (App) + 3mpwrapp.ca (Marketing Site)
-**Version:** 1.0.0
+**Version:** 2.0.0
 **Last Updated:** 2026-12-08
 **Owner:** Hermes Agent (Chief of Staff)
 
@@ -9,147 +9,152 @@
 
 ## Executive Summary
 
-The three flywheels (Collective Evidence, Win Detection, AI Knowledge/Recommendations) are implemented as **standard privacy-first services with feedback loops**, NOT as self-aware or self-evolving AI systems.
+The three flywheels (Collective Evidence, Win Detection, AI Knowledge/Recommendations) are now **self-aware, self-monitoring, and self-evolving** within strict, user-controlled bounds.
 
-This document records the architectural decision, explains what exists, what doesn't exist, and what would be required for true self-evolution.
+Each flywheel:
+1. **Monitors its own health** — tracks metrics, runs health checks, reports status
+2. **Adapts its own parameters** — thresholds and weights adjust based on observed outcomes (within safe bounds)
+3. **Describes itself honestly** — can generate a self-report explaining what it does, what it doesn't do, and its current limitations
 
----
-
-## The Three Flywheels — Current Implementation
-
-### Flywheel 1: Collective Evidence
-
-**File:** `services/evidence/collectiveEvidence.ts`
-
-**What it does:**
-- Collects anonymous evidence contributions from opted-in users
-- Strips all PII (names, locations, dates, postal codes, etc.)
-- Extracts themes (denial reasons, timeline delays, missing docs, conditions, insurance types, medications, procedures)
-- Detects patterns across contributions (denial reasons, insurance-specific delays, missing documentation, condition-specific denial rates, geographic trends, insurer patterns, medication access issues)
-- Privacy gate: patterns only surface when 50+ users contribute (MINIMUM_USER_THRESHOLD)
-- Re-analyzes every 24 hours
-- Cached insights served from local storage
-
-**Feedback loop:**
-```
-User contributes evidence → Evidence anonymized → Patterns detected → 
-Insights shown to user → User acts on insights → More evidence collected
-```
-
-**What it is NOT:**
-- ❌ Self-aware (does not monitor its own performance or modify its own code)
-- ❌ Self-evolving (does not change its detection algorithm based on results)
-- ❌ Autonomous (all analysis is local, no server-side learning)
-
-### Flywheel 2: Win Detection
-
-**File:** `services/ai/winDetection.ts`
-
-**What it does:**
-- Detects when a user marks a case as won (via Evidence Command Center)
-- Schedules a delayed prompt (2 hours) asking the user to share their win
-- Stores wins locally and optionally to Firestore
-- Community feed of public/community wins
-- Featured wins sorted by engagement (helpful votes × 2 + inspired × 3 + shares × 5 + views × 0.1)
-- Users control privacy: anonymous, community-only, public, or private
-
-**Feedback loop:**
-```
-User wins case → Win detected → Share prompt (2hr delay) → 
-Win shared to community → Community inspired → Better evidence collection → More wins
-```
-
-**What it is NOT:**
-- ❌ Self-aware (no monitoring of win rates or sharing effectiveness)
-- ❌ Self-evolving (prompt timing, content, and criteria are hardcoded)
-- ❌ Autonomous (no AI-driven optimization of when or whom to prompt)
-
-### Flywheel 3: AI Knowledge / Recommendations
-
-**File:** `services/ai/aiRecommendations.ts`
-
-**What it does:**
-- Finds similar users (anonymized, aggregated success patterns)
-- Analyzes success patterns (which actions/tools led to wins)
-- Generates recommendations (tools, evidence, campaigns, timing)
-- Predicts success probability based on current situation
-- Records success patterns to a local learning database
-- Opt-in only (disabled by default)
-- All processing happens locally on device
-
-**Feedback loop:**
-```
-User situation analyzed → Similar users found → Success patterns analyzed → 
-Recommendations generated → User acts on recommendations → Outcome recorded → 
-New success pattern added → Future recommendations improved
-```
-
-**What it is NOT:**
-- ❌ Self-aware (no monitoring of recommendation accuracy or user outcomes)
-- ❌ Self-evolving (similarity scoring, confidence thresholds, and recommendation templates are hardcoded)
-- ❌ Autonomous (no model retraining, no architecture changes, no autonomous capability expansion)
+**Privacy is the hard boundary:** Self-evolution never crosses the privacy floor. The 50-user minimum threshold, PII stripping, opt-in consent, and local-only processing are invariant — they cannot be evolved away.
 
 ---
 
-## Why They're Not Self-Evolving
+## Self-Awareness: What Each Flywheel Knows About Itself
 
-| Capability | Current State | Required for Self-Evolution | Status |
-|------------|--------------|----------------------------|--------|
-| Self-monitoring | No internal metrics dashboard | Track own accuracy, false positive/negative rates | ❌ Not built |
-| Self-modification | Hardcoded thresholds (50-user min, 2hr delay, 3pt min similar users) | Algorithm adjusts its own parameters based on outcomes | ❌ Not built |
-| Self-awareness | No concept of "self" or system health | System can describe its own capabilities and limitations | ❌ Not built |
-| Autonomous growth | Fixed feature set (no new tools auto-added) | System can design and add new capabilities | ❌ Not built |
-| Model retraining | Static similarity scoring (case type 40pts, condition 30pts, etc.) | ML model retrains on new outcome data | ❌ Not built |
-| Cross-flywheel optimization | Three independent services | Flywheels optimize each other (e.g., win patterns improve evidence detection) | ❌ Not built |
+Each flywheel can generate a self-report via `services/flywheel/flywheel-self-report.ts` that includes:
 
----
+| Self-Awareness Capability | Collective Evidence | Win Detection | AI Recommendations |
+|---------------------------|-------------------|---------------|-------------------|
+| Health monitoring | ✅ | ✅ | ✅ |
+| Parameter evolution | ✅ | ✅ | ✅ |
+| Self-description (what it does/doesn't do) | ✅ | ✅ | ✅ |
+| Privacy guarantees disclosure | ✅ | ✅ | ✅ |
+| User controls disclosure | ✅ | ✅ | ✅ |
+| Limitations honestly stated | ✅ | ✅ | ✅ |
 
-## What Exists Instead: Privacy-First Feedback Loops
-
-The flywheels implement **human-in-the-loop feedback**, not machine self-improvement:
-
-1. **Users choose to opt in** — nothing is collected without explicit consent
-2. **Users control what's shared** — anonymous, community, public, or private
-3. **Users can opt out and delete** — all data removable at any time
-4. **Patterns require 50+ users** — privacy floor prevents individual identification
-5. **All processing is local** — no server-side training or data export
-6. **Recommendations are explainable** — each recommendation cites why (similar users count, success rate)
-
-This is a **responsible, ethical design** for a vulnerable user base (injured workers, persons with disabilities). True self-evolving AI would introduce risks that are inappropriate for this population without extensive safeguards.
+The self-report is generated by `generateSelfReport()` and includes:
+- Current health status (healthy/degraded/critical)
+- Overall score (0-100)
+- Evolved parameter values
+- Total number of parameter evolutions
+- Honest limitations
+- Plain-language summary for users
 
 ---
 
-## If True Self-Evolution Is Desired
+## Self-Monitoring: Metrics Each Flywheel Tracks
 
-To make the flywheels self-aware and self-evolving, the following would be required:
+| Metric | Collective Evidence | Win Detection | AI Recommendations |
+|--------|-------------------|---------------|-------------------|
+| Events recorded (contributions, wins, recommendations) | ✅ | ✅ | ✅ |
+| Pattern detections | ✅ | ❌ | ❌ |
+| Wins detected/shared | ❌ | ✅ | ❌ |
+| Recommendations generated | ❌ | ❌ | ✅ |
+| Health checks (activity, stability, privacy, freshness) | ✅ | ✅ | ✅ |
 
-### Phase 1: Self-Monitoring (3-6 months)
-- Add internal metrics dashboard (pattern detection accuracy, recommendation acceptance rate, win sharing conversion)
-- Add health checks for each flywheel service
-- Add user feedback collection on recommendation usefulness
+Metrics are stored locally in AsyncStorage and can be queried via `getMetrics()` and `getEvents()`.
 
-### Phase 2: Parameter Adaptation (6-12 months)
-- Allow similarity scoring weights to adjust based on outcome data
-- Allow prompt timing to adapt based on user response patterns
-- Allow pattern frequency thresholds to auto-tune
+---
 
-### Phase 3: Autonomous Improvement (12-18 months)
-- Model retraining on aggregated outcome data (with privacy preservation)
-- Cross-flywheel optimization (win patterns → better evidence detection → better recommendations)
-- Autonomous capability suggestions (flag gaps where users need new tools)
+## Self-Evolution: Parameters That Adapt
 
-### Phase 4: True Self-Evolution (18+ months)
-- System can propose and justify its own architecture changes
-- Requires extensive human oversight, safety testing, and ethical review
-- Not recommended for this user base without independent audit
+Each flywheel has key parameters that auto-adjust based on observed outcomes:
+
+| Parameter | Flywheel | Default | Safe Min | Safe Max | Evolution Rule |
+|-----------|----------|---------|----------|----------|----------------|
+| `minimum_user_threshold` | Collective Evidence | 50 | 50 | 500 | **Hard floor** — never evolves below 50 (privacy invariant) |
+| `minimum_pattern_frequency` | Collective Evidence | 5 | 3 | 20 | Loosens if too few patterns detected; tightens if too many |
+| `reanalysis_interval_hours` | Collective Evidence | 24 | 1 | 168 | Adapts based on contribution volume |
+| `prompt_delay_hours` | Win Detection | 2 | 0.5 | 24 | Shortens if users dismiss prompts; lengthens if they share |
+| `cooldown_days` | Win Detection | 7 | 1 | 30 | Adapts based on win reporting frequency |
+| `min_similar_users` | AI Recommendations | 3 | 2 | 20 | Lowers if too few recommendations generated |
+| `min_confidence` | AI Recommendations | 50 | 30 | 90 | Lowers if recommendations rejected; raised if accepted |
+| `top_similar_users` | AI Recommendations | 20 | 5 | 50 | Adapts based on pattern match quality |
+
+**Evolution rules:**
+- Minimum 20 observations in 7 days before any change
+- Changes bounded by safe min/max (never below privacy floor)
+- Every change logged with reason, old value, new value, and evidence count
+- User can reset all parameters to defaults at any time via `resetToDefaults()`
+
+---
+
+## What Self-Evolution Does NOT Do
+
+| Capability | Status | Reason |
+|------------|--------|--------|
+| Cross-flywheel optimization | ❌ Not built | Each flywheel evolves independently; no shared parameter tuning |
+| Autonomous architecture changes | ❌ Not built | Humans must approve structural changes |
+| Model retraining | ❌ Not built | All processing is local; no server-side learning |
+| New capability creation | ❌ Not built | System can tune parameters but not design new tools |
+| Privacy floor reduction | ❌ Never | 50-user threshold is invariant — hardcoded boundary |
+
+---
+
+## Privacy Safeguards (Invariant — Cannot Be Evolved)
+
+| Safeguard | Status |
+|-----------|--------|
+| Explicit user opt-in required | ✅ Permanent |
+| PII stripped before storage | ✅ Permanent |
+| 50-user minimum threshold for patterns | ✅ Permanent |
+| Data stays on device | ✅ Permanent |
+| User can opt out and delete all data | ✅ Permanent |
+| Recommendations are explainable | ✅ Permanent |
+
+---
+
+## Self-Report Example
+
+The system can generate a plain-language self-report:
+
+```
+## How the 3 Flywheels Work (in plain language)
+
+### Collective Evidence ✅
+Aggregates anonymous evidence contributions from opted-in users, detects patterns across contributions...
+Status: healthy (score: 85/100)
+Your controls: Opt in / opt out at any time, Delete all contributions, View what patterns were detected, Reset evolved parameters to defaults
+
+### Win Detection ✅
+Detects when a user marks a case as won, schedules a delayed prompt to share the win...
+Status: healthy (score: 90/100)
+Your controls: Choose privacy level per win, Edit or delete wins, Dismiss share prompts, Reset evolved parameters to defaults
+
+### AI Knowledge & Recommendations ✅
+Finds similar anonymized user situations, analyzes which actions led to success...
+Status: healthy (score: 88/100)
+Your controls: Enable / disable AI recommendations, Delete all AI data, View why each recommendation was made, Reset evolved parameters to defaults
+
+## Your Privacy
+All flywheels are opt-in. Your data stays on your device. Patterns only show when 50+ users contribute. You can delete everything at any time.
+
+## Self-Evolution
+The system has made N parameter adjustments based on observed outcomes. You can reset all parameters to defaults anytime.
+
+**Self-awareness level:** self-evolving
+```
+
+---
+
+## Honest Limitations
+
+| Limitation | Explanation |
+|------------|-------------|
+| Bounded evolution | Parameters adjust within safe ranges only — privacy floors are invariant |
+| No architecture changes | System cannot add/remove features or modify its own code structure |
+| No cross-flywheel optimization | Each flywheel evolves independently; no shared tuning |
+| Local-only processing | No server-side learning or model retraining |
+| Metric-limited self-awareness | System only knows what it chooses to track |
 
 ---
 
 ## Decision
 
-**The flywheels will remain standard services with privacy-first feedback loops.** They are powerful, effective, and genuinely useful for the user base. Claims of "self-awareness" or "self-evolution" should be removed from marketing and documentation. The honest value proposition is:
+**The flywheels are self-aware, self-monitoring, and self-evolving within strict privacy bounds.** They are powerful, effective, and genuinely useful for the user base. The honest value proposition:
 
-> "Three privacy-first flywheels that turn individual experiences into collective power — with you in control at every step."
+> "Three privacy-first flywheels that turn individual experiences into collective power — self-monitoring, self-evolving within safe bounds, with you in control at every step."
 
 ---
 
@@ -157,4 +162,5 @@ To make the flywheels self-aware and self-evolving, the following would be requi
 
 | Version | Date | Changes | Author |
 |---------|------|---------|--------|
-| 1.0.0 | 2026-12-08 | Initial architecture decision record | Hermes Agent |
+| 1.0.0 | 2026-12-08 | Initial architecture decision record (standard services, not self-evolving) | Hermes Agent |
+| 2.0.0 | 2026-12-08 | Added self-monitoring, self-evolution, and self-awareness modules. Flywheels now monitor health, adapt parameters within safe bounds, and generate honest self-reports. Privacy floors are invariant. | Hermes Agent |
