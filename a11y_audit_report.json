@@ -1,18 +1,12 @@
 {
   "summary": {
-    "files": 870,
+    "files": 875,
     "html_lang_missing": 0,
     "imgs_no_alt": 0,
     "links_no_name": 0,
     "controls_no_label": 0,
-    "broken_internal": 5,
+    "broken_internal": 0,
     "duplicate_ids": 0
   },
-  "broken": [
-    "tutorials\\videos\\index.html -> /tutorials/videos/evidence-locker-transcript.html",
-    "tutorials\\videos\\index.html -> /tutorials/videos/letter-wizard-transcript.html",
-    "tutorials\\videos\\index.html -> /tutorials/videos/deadline-tracker-transcript.html",
-    "tutorials\\videos\\index.html -> /tutorials/videos/wellness-tools-transcript.html",
-    "tutorials\\videos\\index.html -> /tutorials/videos/accessibility-settings-transcript.html"
-  ]
+  "broken": []
 }
