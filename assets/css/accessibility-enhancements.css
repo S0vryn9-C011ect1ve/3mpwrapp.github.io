@@ -483,30 +483,80 @@ label:has(+ textarea:required)::after {
     font-size: 0.9em;
     color: #555;
   }
-  
+
   /* Don't print navigation elements */
-  nav, .skip-link, .back-to-top, footer .social-links {
+  nav, .skip-link, .back-to-top, footer .social-links,
+  .accessibility-toolbar, .toolbar-toggle {
     display: none !important;
   }
-  
+
+  /* Force light mode for printing - never print dark background */
+  body[data-theme="dark"],
+  [data-theme="dark"] {
+    background: white !important;
+    color: black !important;
+  }
+  [data-theme="dark"] * {
+    background: white !important;
+    color: black !important;
+    border-color: #000 !important;
+  }
+
   /* High contrast for printing */
   * {
     background: white !important;
     color: black !important;
   }
-  
+
   /* Preserve focus indicators */
   :focus {
     outline: 2px solid black !important;
   }
-  
+
+  /* Better typography for print */
+  body {
+    font-size: 12pt !important;
+    line-height: 1.4 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
   /* Page break controls */
   h1, h2, h3 {
     page-break-after: avoid;
+    color: black !important;
   }
-  
+
+  h1 { font-size: 18pt !important; }
+  h2 { font-size: 16pt !important; }
+  h3 { font-size: 14pt !important; }
+
   img {
     page-break-inside: avoid;
+    max-width: 100% !important;
+  }
+
+  /* Avoid breaking inside cards and boxes */
+  .card, .commitment-card, .toolbar-content, nav, footer {
+    page-break-inside: avoid;
+  }
+
+  /* Remove decorative backgrounds */
+  .hero-banner, .commitment-card, .feature-card {
+    background: white !important;
+    border: 1px solid #000 !important;
+    box-shadow: none !important;
+  }
+
+  /* Print page numbers */
+  @page {
+    margin: 2cm;
+    @bottom-center {
+      content: "3mpwrapp — " counter(page) " of " counter(pages);
+      font-size: 10pt;
+      color: #000;
+    }
   }
 }
 

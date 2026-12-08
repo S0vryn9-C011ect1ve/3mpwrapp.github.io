@@ -113,7 +113,18 @@
         <button type="button" class="toolbar-btn" id="filter-invert" aria-pressed="false" aria-label="Invert colors">Invert</button>
       </div>
     </div>
-    
+
+    <!-- Dark Mode Toggle -->
+    <div class="toolbar-group">
+      <button type="button" class="toolbar-btn toolbar-btn-full" id="dark-mode-toggle" aria-pressed="false" aria-label="Toggle Dark Mode">
+        <span class="btn-icon" aria-hidden="true">🌓</span>
+        <span class="btn-text">
+          <strong id="dark-mode-label">Switch to Dark Mode</strong><br>
+          <small id="dark-mode-subtitle">Easy on your eyes at night</small>
+        </span>
+      </button>
+    </div>
+
     <!-- Link to Full Settings -->
     <div class="toolbar-group">
       <a href="{{ '/accessibility-settings/' | relative_url }}" class="toolbar-link">

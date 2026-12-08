@@ -16,6 +16,7 @@
   let breakInterval = 0;
   let breakTimer = null;
   let lastBreakTime = Date.now();
+  let darkMode = 'system';
   
   // Wait for DOM to be ready
   if (document.readyState === 'loading') {
@@ -74,6 +75,7 @@
     setupDyslexiaToggle();
     setupReadingMask();
     setupColorFilters();
+    setupDarkModeToggle();
     
     function expandToolbar() {
       toolbar.classList.remove('collapsed');
@@ -505,10 +507,62 @@
     const noneBtn = document.getElementById('filter-none');
     const grayscaleBtn = document.getElementById('filter-grayscale');
     const invertBtn = document.getElementById('filter-invert');
-    
+
     if (noneBtn) noneBtn.setAttribute('aria-pressed', colorFilter === 'none');
     if (grayscaleBtn) grayscaleBtn.setAttribute('aria-pressed', colorFilter === 'grayscale');
     if (invertBtn) invertBtn.setAttribute('aria-pressed', colorFilter === 'invert');
+  }
+
+  // Dark Mode Toggle
+  function setupDarkModeToggle() {
+    const btn = document.getElementById('dark-mode-toggle');
+    const labelEl = document.getElementById('dark-mode-label');
+    const subtitleEl = document.getElementById('dark-mode-subtitle');
+    if (!btn) return;
+
+    btn.addEventListener('click', function() {
+      if (darkMode === 'system') {
+        darkMode = 'dark';
+      } else if (darkMode === 'dark') {
+        darkMode = 'light';
+      } else {
+        darkMode = 'system';
+      }
+      applyDarkMode();
+      btn.setAttribute('aria-pressed', darkMode === 'dark');
+      updateDarkModeLabel();
+      announceToScreenReader(darkMode === 'system' ? 'Dark mode set to system default' : darkMode === 'dark' ? 'Dark mode enabled' : 'Dark mode disabled, light mode active');
+    });
+
+    function updateDarkModeLabel() {
+      if (!labelEl || !subtitleEl) return;
+      if (darkMode === 'system') {
+        labelEl.textContent = 'Switch to Dark Mode';
+        subtitleEl.textContent = 'Follows your device setting';
+        btn.setAttribute('aria-label', 'Toggle Dark Mode - System default');
+      } else if (darkMode === 'dark') {
+        labelEl.textContent = 'Switch to Light Mode';
+        subtitleEl.textContent = 'Dark background, light text';
+        btn.setAttribute('aria-label', 'Toggle Dark Mode - Dark mode active');
+      } else {
+        labelEl.textContent = 'Switch to Dark Mode';
+        subtitleEl.textContent = 'Light background, dark text';
+        btn.setAttribute('aria-label', 'Toggle Dark Mode - Light mode active');
+      }
+    }
+  }
+
+  function applyDarkMode() {
+    if (darkMode === 'dark') {
+      document.body.setAttribute('data-theme', 'dark');
+    } else if (darkMode === 'light') {
+      document.body.setAttribute('data-theme', 'light');
+    } else {
+      // System default - remove attribute, let CSS prefers-color-scheme handle it
+      document.body.removeAttribute('data-theme');
+    }
+    localStorage.setItem('darkMode', darkMode);
+    updateDarkModeLabel();
   }
   
   // Load saved preferences
@@ -520,13 +574,15 @@
     colorFilter = localStorage.getItem('colorFilter') || 'none';
     spoonCount = parseInt(localStorage.getItem('spoonCount')) || 5;
     emergencyMode = localStorage.getItem('emergencyMode') === 'true';
-    
+    darkMode = localStorage.getItem('darkMode') || 'system';
+
     applyTextSize();
     applyLineSpacing();
     applyDyslexiaFont();
     applyReadingMask();
     applyColorFilter();
     applyEmergencyMode();
+    applyDarkMode();
     
     // Update button states
     setTimeout(function() {
@@ -538,10 +594,13 @@
       
       const maskBtn = document.getElementById('reading-mask-toggle');
       if (maskBtn) maskBtn.setAttribute('aria-pressed', readingMask);
-      
+
       const emergencyBtn = document.getElementById('emergency-simplify');
       if (emergencyBtn) emergencyBtn.setAttribute('aria-pressed', emergencyMode);
-      
+
+      const darkModeBtn = document.getElementById('dark-mode-toggle');
+      if (darkModeBtn) darkModeBtn.setAttribute('aria-pressed', darkMode === 'dark');
+
       const spoonDisplay = document.querySelector('.spoon-display');
       const spoonCountEl = document.getElementById('spoon-count');
       if (spoonCountEl) spoonCountEl.textContent = spoonCount;
