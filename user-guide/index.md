@@ -143,7 +143,7 @@ Your individual actions create exponential impact through these flywheels:
 3. Choose:
    - **🔋 Simple Mode** (5 essential tools — for crisis, brain fog, bad days)
    - **📊 Standard Mode** (17 important tools — for most users, most of the time)
-   - **🚀 Power User** (All 50 features — for advanced users)
+   - **🚀 Power User** (All 74 features — for advanced users)
 4. Tap your choice
 5. App redesigns instantly
 

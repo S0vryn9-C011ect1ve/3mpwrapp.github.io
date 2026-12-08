@@ -200,7 +200,7 @@
 | Settings2-QuietHoursAlertTypes.png | Settings - Quiet Hours | Settings quiet hours configuration and alert type customization - cognitive accessibility - 3mpwrApp |
 | Settings3-PushNotificationTypes-ComplexityModes.png | Settings - Notifications & Complexity | Settings push notification types and complexity mode selection (simple, standard, power user) - 3mpwrApp |
 | Settings-ComplexityModes1-BadDayModeANDSimpleMode.png | Complexity Modes - Bad Day & Simple | Complexity modes: Bad Day Mode (5 features) and Simple Mode (5 essential tools) for cognitive accessibility - 3mpwrApp |
-| Settings-ComplexityModes2- StandardANDPowerUserMode.png | Complexity Modes - Standard & Power | Complexity modes: Simple (5 features), Standard (17 features), Power User (all 50 features) for advanced advocacy - 3mpwrApp |
+| Settings-ComplexityModes2- StandardANDPowerUserMode.png | Complexity Modes - Standard & Power | Complexity modes: Simple (5 features), Standard (17 features), Power User (all 74 features) for advanced advocacy - 3mpwrApp |
 | MoreSettings1-Accessibility-TextSize-PreferredResourceFormat.png | More Settings - Accessibility | More settings accessibility options including text size, preferred format, and reading level - WCAG AAA - 3mpwrApp |
 | MoreSettings2-QuickSettings-CulturalANDLanguage.png | More Settings - Cultural & Language | More settings quick access to cultural safety, language options, and personalization - 3mpwrApp diversity |
 | MoreSettings3-PrivacySecurity-RequirePasscodeFeature.png | More Settings - Privacy & Security | More settings privacy and security including passcode protection and encryption options - 3mpwrApp data safety |

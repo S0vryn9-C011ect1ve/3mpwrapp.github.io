@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 3MPWRAPP Features - Complete Feature Guide
-description: Explore all 50 features in 3MPWRAPP for the disability community. Learn what each feature does, why it matters, how to use it, and who it helps - for injured workers, persons with disabilities, advocates, and vulnerable Canadians.
+description: Explore all 74 features in 3MPWRAPP for the disability community. Learn what each feature does, why it matters, how to use it, and who it helps - for injured workers, persons with disabilities, advocates, and vulnerable Canadians.
 version: 2.1 (Full Update — Oct 09, 2026)
 lastUpdated: 2026-10-09
 accessibility: WCAG 2.2 AAA - fully readable in light, dark, and high contrast modes
@@ -60,7 +60,7 @@ Every feature, guide, resource, and research section links directly to each comm
 
 | **Simple Mode** | **Standard Mode** | **Power User Mode** |
 |---|---|---|
-| **5 essential tools** | **17 important tools** | **All 50 features** |
+| **5 essential tool categories** | **17 tool categories** | **All 74 features** |
 | For crisis, brain fog, bad days | For ongoing advocacy | For full power |
 | [See what's in Simple Mode](#simple-features) | [See what's in Standard Mode](#standard-features) | [All features shown below → Flywheels Public](https://www.3mpwrapp.ca/flywheels-public#all-features) |
 

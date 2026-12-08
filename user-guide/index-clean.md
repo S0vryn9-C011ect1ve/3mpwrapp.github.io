@@ -293,7 +293,7 @@ Step-by-step tutorials for using all app features. Each section includes clear i
 <a id="complexity-mode"></a>
 ### 🎯 Complexity Mode
 
-**What it does:** Adjusts app to show 5, 17, or 50 features based on your capacity.
+**What it does:** Adjusts app to show 5, 17, or 74 features based on your capacity.
 
 **How to access:** Settings → Complexity Mode
 
@@ -314,7 +314,7 @@ Step-by-step tutorials for using all app features. Each section includes clear i
 
 **Use when:** Most of the time for most users
 
-**🚀 Power User Mode (50 features)**
+**🚀 Power User Mode (74 features)**
 - Everything unlocked
 - Advanced tools, beta features, experimental functionality
 

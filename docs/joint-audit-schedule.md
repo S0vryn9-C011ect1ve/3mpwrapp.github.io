@@ -20,7 +20,7 @@ This document establishes a regular cadence for joint accessibility and accuracy
 | Audit | Owner | Ecosystem | Deliverable |
 |-------|-------|-----------|-------------|
 | Accessibility regression check | Hermes Agent | App + Website | Updated site debt score + WCAG violations list |
-| Feature count drift check | Hermes Agent | App + Website | App registry (50 features) vs marketing site claims |
+| Feature count drift check | Hermes Agent | App + Website | App registry (74 features) vs marketing site claims |
 | Content accuracy check | Hermes Agent | Website | Tribunal data, statistics, claims verification |
 | Link integrity check | Hermes Agent | Website | Broken internal/external links report |
 
