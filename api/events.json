@@ -6253,5 +6253,27 @@
     "endDate": "2027-01-12",
     "updatedAt": "2026-12-09T00:56:01.928Z",
     "createdAt": "2026-12-09T00:56:01.928Z"
+  },
+  {
+    "id": "evw-20261209-03",
+    "title": "Waterloo Veteran Job Fair - Waterloo Career Fair",
+    "description": "Waterloo Veteran Job Fair - Waterloo Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-14",
+    "location": "Waterloo, Waterloo, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/waterloo-veteran-job-fair-waterloo-career-fair-registration-2004691036856",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-14",
+    "updatedAt": "2026-12-09T23:42:33.352Z",
+    "createdAt": "2026-12-09T23:42:33.352Z"
   }
 ]
