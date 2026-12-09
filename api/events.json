@@ -6187,5 +6187,71 @@
     "endDate": "2026-12-14",
     "updatedAt": "2026-12-08T23:06:44.537Z",
     "createdAt": "2026-12-08T23:06:44.537Z"
+  },
+  {
+    "id": "evw-20261206-01",
+    "title": "Calgary Veteran Job Fair - Calgary Career Fair",
+    "description": "Calgary Veteran Job Fair - Calgary Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2026-12-08",
+    "location": "Calgary, Calgary, AB",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/calgary-veteran-job-fair-calgary-career-fair-registration-2005474652672",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-09T00:56:01.928Z",
+    "createdAt": "2026-12-09T00:56:01.928Z"
+  },
+  {
+    "id": "evw-20261206-05",
+    "title": "KULAN's 5th Annual Youth Summit!",
+    "description": "KULAN's 5th Annual Youth Summit! — via Eventbrite (verify details at source link).",
+    "date": "2026-12-19",
+    "location": "10580 113 St, Edmonton, AB",
+    "category": "conference",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/kulans-5th-annual-youth-summit-tickets-2001890866471",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-19",
+    "updatedAt": "2026-12-09T00:56:01.928Z",
+    "createdAt": "2026-12-09T00:56:01.928Z"
+  },
+  {
+    "id": "evw-20261207-04",
+    "title": "Age-Friendly Community Voices Series: Respect and Inclusion",
+    "description": "Age-Friendly Community Voices Series: Respect and Inclusion — via Eventbrite (verify details at source link).",
+    "date": "2027-01-12",
+    "location": "Brant Sports Complex, Brant, ON",
+    "category": "community",
+    "tags": [
+      "seniors",
+      "public"
+    ],
+    "userBases": [
+      "seniors",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/age-friendly-community-voices-series-respect-and-inclusion-tickets-2001598068705",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-12",
+    "updatedAt": "2026-12-09T00:56:01.928Z",
+    "createdAt": "2026-12-09T00:56:01.928Z"
   }
 ]
