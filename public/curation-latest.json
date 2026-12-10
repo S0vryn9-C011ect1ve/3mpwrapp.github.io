@@ -1,43 +1,106 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08T23:15:59.738Z",
-  "count": 5,
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10T02:35:18.828Z",
+  "count": 14,
   "minScore": 3.5,
   "items": [
     {
       "title": "The Disability Bulletin",
       "link": "https://linktr.ee/thedisabilitybulletin",
-      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "description": "The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.",
       "score": 10,
-      "pubDate": "2026-12-08T23:15:59.734Z"
+      "pubDate": "2026-12-10T02:35:18.824Z"
     },
     {
-      "title": "Alberta is eroding municipal autonomy",
-      "link": "https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/",
-      "description": "Alberta Premier Danielle Smith is giving renewed meaning to the cobwebbed constitutional view of municipalities as “creatures of the provinces.” Neither the Constitution Act, 1867, nor the Constitution Act, 1982, grant municipalities status as a separate order of government. The phrase was used in a ruling by the Supreme Court of Canada in a 1993 […]",
-      "score": 22.4,
-      "pubDate": "Tue, 08 Dec 2026 11:22:00 +0000"
+      "title": "Rural Canada is not an innovation desert. It’s a blind spot",
+      "link": "https://policyoptions.irpp.org/2026/11/rural-canada-ai-funding/",
+      "description": "In October, the federal government added $500 million over five years to its regional artificial intelligence initiative, bringing the program’s total to $700 million. A month earlier, it launched a $13-million national AI literacy initiative with Amii, the Alberta Machine Intelligence Institute. The national strategy names rural communities as a priority and both programs deliver […]",
+      "score": 25.6,
+      "pubDate": "Fri, 13 Nov 2026 11:30:00 +0000"
     },
     {
-      "title": "Governments of Manitoba and Ontario Sign Four-Year Agreement to Strengthen Francophone Co-Operation",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76377",
+      "title": "Manitoba Government Announces Intake for Two Community Development Grant Programs",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76260",
       "description": "",
+      "score": 13.5,
+      "pubDate": "Tue, 01 Dec 2026 11:22:00 EST"
+    },
+    {
+      "title": "Manitoba Government Introduces Legislation to Protect Renters from Above-Guideline Rent Increases While Applications Are Reviewed",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76257",
+      "description": "",
+      "score": 13.5,
+      "pubDate": "Mon, 30 Nov 2026 13:37:00 EST"
+    },
+    {
+      "title": "Europe is a trade partner for Canada, not a trade saviour",
+      "link": "https://policyoptions.irpp.org/2026/12/europe-trade-diversification/",
+      "description": "Prime Minister Mark Carney is betting that the European Union (EU) can be Canada’s trade partner of choice as it diversifies away from the United States. However, today’s Europe is a puzzle, lacking cohesion when it is most needed. With U.S. President Donald Trump imposing unilateral tariffs on multiple countries while abandoning Ukraine, undermining NATO […]",
+      "score": 10.5,
+      "pubDate": "Wed, 09 Dec 2026 11:32:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Marks World AIDS Day, Continues to Expand HIV Prevention and Care",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76261",
+      "description": "",
+      "score": 10.1,
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 EST"
+    },
+    {
+      "title": "Deaths Spiked After Alberta Closed Red Deer’s Safe Consumption Site",
+      "link": "https://thetyee.ca/Opinion/2026/12/09/Deaths-Spiked-Red-Deer-Safe-Consumption-Site/",
+      "description": "The provincial government’s ‘rigorous, high-quality research’ has been called into question after new stats came to light.",
       "score": 8.5,
-      "pubDate": "Tue, 08 Dec 2026 16:00:00 EST"
+      "pubDate": "Wed, 09 Dec 2026 08:10:00 +0000"
     },
     {
-      "title": "Media notes expert concerns about Alberta study used to justify closing safe consumption sites",
-      "link": "https://rabble.ca/politics/canadian-politics/media-notes-expert-concerns-about-alberta-study-used-to-justify-closing-safe-consumption-sites/",
+      "title": "Doerkson’s Return-to-Office Order Comes with a Big Price Tag",
+      "link": "https://thetyee.ca/News/2026/12/09/Doerkson-Return-to-Office-Order/",
+      "description": "Documents leaked to the Greens show a high cost to ending flexible public sector work.",
+      "score": 5,
+      "pubDate": "Wed, 09 Dec 2026 08:20:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Encourages Immunization Before the Holiday Season",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76398",
       "description": "",
-      "score": 4.9,
-      "pubDate": "Tue, 08 Dec 2026 21:15:22 +0000"
+      "score": 7.5,
+      "pubDate": "Wed, 09 Dec 2026 15:00:00 EST"
     },
     {
-      "title": "The Kids Are Not All Right, Study Finds",
-      "link": "https://thetyee.ca/News/2026/12/08/Kids-Not-All-Right-Study-Finds/",
-      "description": "A new report shows BC kindergarten students are starting school at a 20-year low in core areas of development.",
+      "title": "Manitoba Government Announces Made-In-Manitoba Partnership to Help Lower Hydro Bills",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76397",
+      "description": "",
+      "score": 7.5,
+      "pubDate": "Wed, 09 Dec 2026 13:00:00 EST"
+    },
+    {
+      "title": "Sudden resignation of UCP president reveals continued rift in Alberta’s supposedly united governing party",
+      "link": "https://rabble.ca/politics/canadian-politics/sudden-resignation-of-ucp-president-reveals-continued-rift-in-albertas-supposedly-united-governing-party/",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Wed, 09 Dec 2026 21:28:45 +0000"
+    },
+    {
+      "title": "Can Alberta’s fledgling Progressive Tory Party survive the loss of its leader and sole MLA?",
+      "link": "https://rabble.ca/politics/canadian-politics/can-albertas-fledgling-progressive-tory-party-survive-the-loss-of-its-leader-and-sole-mla/",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Mon, 07 Dec 2026 20:27:40 +0000"
+    },
+    {
+      "title": "What happened when Red Deer’s supervised consumption site was closed?",
+      "link": "https://policyoptions.irpp.org/2026/12/red-deer-overdoses/",
+      "description": "In the year following the closure of the supervised consumption site in Red Deer, Alta., opioid-related overdose deaths increased by 58.3 per cent, to 38 from 24 in the previous year. While other factors, including the possible increased availability and toxicity of the drugs consumed, could have influenced this tragic trend, data show the magnitude […]",
       "score": 4,
-      "pubDate": "Tue, 08 Dec 2026 08:20:00 +0000"
+      "pubDate": "Mon, 07 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Manitobans Invited to the Legislative Building's Holiday Open House",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76258",
+      "description": "",
+      "score": 4.5,
+      "pubDate": "Mon, 30 Nov 2026 16:25:00 EST"
     }
   ]
 }
