@@ -6275,5 +6275,49 @@
     "endDate": "2026-12-14",
     "updatedAt": "2026-12-09T23:52:12.277Z",
     "createdAt": "2026-12-09T23:42:33.352Z"
+  },
+  {
+    "id": "evw-20261211-01",
+    "title": "Justice for Jacky Liang – A Community Candlelight Vigil",
+    "description": "Justice for Jacky Liang – A Community Candlelight Vigil — via Eventbrite (verify details at source link).",
+    "date": "2026-12-12",
+    "location": "Richmond Public Library Plaza - Brighouse Branch, Richmond, BC",
+    "category": "vigil",
+    "tags": [
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "userBases": [
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/justice-for-jacky-liang-a-community-candlelight-vigil-tickets-2006245245536",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-12",
+    "updatedAt": "2026-12-11T20:09:18.078Z",
+    "createdAt": "2026-12-11T20:09:18.078Z"
+  },
+  {
+    "id": "evw-20261211-02",
+    "title": "Lets Talk About: Mental Health Pt. 2",
+    "description": "Lets Talk About: Mental Health Pt. 2 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-19",
+    "location": "264 The Esplanade, Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/lets-talk-about-mental-health-pt-2-tickets-2005800749035",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-19",
+    "updatedAt": "2026-12-11T20:09:18.078Z",
+    "createdAt": "2026-12-11T20:09:18.078Z"
   }
 ]
