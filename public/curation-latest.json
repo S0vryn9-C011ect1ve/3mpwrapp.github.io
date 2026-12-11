@@ -1,106 +1,141 @@
 {
-  "date": "2026-12-10",
-  "timestamp": "2026-12-10T02:35:18.828Z",
-  "count": 14,
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11T05:29:32.698Z",
+  "count": 19,
   "minScore": 3.5,
   "items": [
     {
       "title": "The Disability Bulletin",
       "link": "https://linktr.ee/thedisabilitybulletin",
-      "description": "The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
       "score": 10,
-      "pubDate": "2026-12-10T02:35:18.824Z"
+      "pubDate": "2026-12-11T05:29:32.694Z"
     },
     {
-      "title": "Rural Canada is not an innovation desert. It’s a blind spot",
-      "link": "https://policyoptions.irpp.org/2026/11/rural-canada-ai-funding/",
-      "description": "In October, the federal government added $500 million over five years to its regional artificial intelligence initiative, bringing the program’s total to $700 million. A month earlier, it launched a $13-million national AI literacy initiative with Amii, the Alberta Machine Intelligence Institute. The national strategy names rural communities as a priority and both programs deliver […]",
+      "title": "Ottawa doesn’t have a monopoly on First Nations democracy",
+      "link": "https://policyoptions.irpp.org/2026/11/first-nations-democracy-elections/",
+      "description": "When Manitoba Premier Wab Kinew called recently for the Indian Act to be repealed, he restarted a debate about the federal government’s policies with respect to First Nations. Kinew received pushback from some chiefs and academics who see the proposal as a distraction from more urgent matters, especially concerns about Bill C-39, the Building Canada […]",
       "score": 25.6,
-      "pubDate": "Fri, 13 Nov 2026 11:30:00 +0000"
+      "pubDate": "Wed, 25 Nov 2026 11:30:00 +0000"
     },
     {
-      "title": "Manitoba Government Announces Intake for Two Community Development Grant Programs",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76260",
+      "title": "Canada can't retrofit millions of homes one project at a time",
+      "link": "https://policyoptions.irpp.org/2026/11/building-retrofits-canada/",
+      "description": "Buried beneath the headlines about heat pump rebates in Prime Minister Mark Carney's latest retrofit announcement is a $107-million investment that could help transform how Canada retrofits its buildings. The federal government is renewing the Deep Retrofit Accelerator Initiative (DRAI), which supports approaches that make building retrofits more accessible, efficient and scalable. It's a significant […]",
+      "score": 22.5,
+      "pubDate": "Mon, 16 Nov 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Weighing Ottawa’s $600-million alternative to the Netflix tax",
+      "link": "https://policyoptions.irpp.org/2026/11/canadian-content-funding/",
+      "description": "CTV’s Vassy Kapelos grilled culture and identity minister Marc Miller in November on the federal government’s pivot from a $200-million annual Netflix tax on foreign-owned streamers to a $600-million boost to media funds supporting Canadian content. The details of that taxpayer-funded $600 million were made public Nov. 8. The Online Streaming Act updated the Broadcasting […]",
+      "score": 20.4,
+      "pubDate": "Tue, 24 Nov 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Governments of Canada and Manitoba Announce More Child-Care Spaces Coming to Western Canada",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76457",
       "description": "",
+      "score": 20.6,
+      "pubDate": "Thu, 10 Dec 2026 16:31:00 EST"
+    },
+    {
+      "title": "After the rupture: Canada’s pivot away from the U.S. must not stop at China",
+      "link": "https://policyoptions.irpp.org/2026/11/china-trade-diversification/",
+      "description": "The recent elections in the United States resulted in a decisive victory for Democrats, who regained control of both the House and the Senate, and handed the Republicans one of the worst midterm defeats in decades. What would appear to be a vote of non-confidence in Donald Trump is likely to hinder many of his […]",
+      "score": 16.5,
+      "pubDate": "Tue, 17 Nov 2026 14:58:48 +0000"
+    },
+    {
+      "title": "Politicization is the real threat to merit in the public service",
+      "link": "https://policyoptions.irpp.org/2026/11/public-service-merit/",
+      "description": "(Version française disponible ici) The Alberta legislature recently passed Bill 33, The Justice Statutes Amendment Act, which would eliminate diversity, equity and inclusion (DEI) as considerations in the province’s public sector hiring and promotion, once it is proclaimed into law. Justice Minister Mickey Amery says the goal is to restore merit, qualifications and competence as […]",
+      "score": 14.5,
+      "pubDate": "Mon, 30 Nov 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Invests $100 Million to Raise Wages for Disability Support Workers",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76417",
+      "description": "",
+      "score": 18.9,
+      "pubDate": "Thu, 10 Dec 2026 11:18:00 EST"
+    },
+    {
+      "title": "Fixing the clock before it strikes on the Clarity Act",
+      "link": "https://policyoptions.irpp.org/2026/12/clarity-act-reform/",
+      "description": "(Version française disponible ici) Prime Minister Mark Carney called it a “clear choice.” In October, just under 75 per cent of Albertans who voted chose to remain in Canada rather than pursue independence through a binding referendum. The House of Commons never had to rule on whether the question itself was clear. The House would […]",
+      "score": 15,
+      "pubDate": "Wed, 02 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Don’t let the race for investment leave communities behind",
+      "link": "https://policyoptions.irpp.org/2026/11/industrial-strategy-communities/",
+      "description": "(Version française disponible ici) The Canada-EU summit in Montreal in late October marked an important step for both partners. The new alliance for the future sets ambitious priorities in energy and critical minerals, defence, artificial intelligence, digital trade and supply chain security. They also align with Canada's renewed economic ambitions. The November federal budget commits […]",
+      "score": 14.1,
+      "pubDate": "Mon, 23 Nov 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Planning for competition",
+      "link": "https://policyoptions.irpp.org/2026/11/canada-competition-plan/",
+      "description": "Canada needs more competition. On that, there is something close to an economic consensus. The OECD, IMF (Page 22) and Bank of Canada have all made the case that stronger competition and business dynamism are essential to lifting productivity. Higher productivity, in turn, is key to making life more affordable. Ottawa has already started to […]",
+      "score": 12.5,
+      "pubDate": "Tue, 17 Nov 2026 11:24:00 +0000"
+    },
+    {
+      "title": "The Tyee Podcast: Dispatches from the News Desert",
+      "link": "https://thetyee.ca/Tyeenews/2026/12/11/Tyee-Podcast-Dispatches-News-Desert/",
+      "description": "Northern BC reporter Amanda Follett Hosgood on how scrappy journalists are fighting the decline of community news.",
       "score": 13.5,
-      "pubDate": "Tue, 01 Dec 2026 11:22:00 EST"
+      "pubDate": "Fri, 11 Dec 2026 08:30:00 +0000"
     },
     {
-      "title": "Manitoba Government Introduces Legislation to Protect Renters from Above-Guideline Rent Increases While Applications Are Reviewed",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76257",
+      "title": "Anti-Abortion Group Thanks Fraser Health for ‘Hosting’ Them",
+      "link": "https://thetyee.ca/News/2026/12/10/Anti-Abortion-Group-Thanks-Fraser-Health/",
+      "description": "The crisis pregnancy centre sat on a breastfeeding celebration committee with the health authority.",
+      "score": 9,
+      "pubDate": "Thu, 10 Dec 2026 08:20:00 +0000"
+    },
+    {
+      "title": "Before data centres go up, show us who pays if things go wrong",
+      "link": "https://policyoptions.irpp.org/2026/12/ai-data-centre-costs/",
+      "description": "Alberta wants clearer rules about where large AI data centres can be built. Ontario wants to select projects that deliver economic and strategic benefits. Now, as both provinces compete for investment by the artificial intelligence (AI) industry, their approaches raise a question that should be answered before any construction begins: Exactly what has the developer […]",
+      "score": 11.5,
+      "pubDate": "Thu, 10 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Supreme Court’s Bill 21 ruling allowed Quebec to weaponize secularism and use it as a tool to legislate bigotry",
+      "link": "https://rabble.ca/human-rights/supreme-courts-bill-21-ruling-allowed-quebec-to-weaponize-secularism-and-use-it-as-a-tool-legislate-bigotry/",
       "description": "",
-      "score": 13.5,
-      "pubDate": "Mon, 30 Nov 2026 13:37:00 EST"
+      "score": 7,
+      "pubDate": "Thu, 10 Dec 2026 16:45:36 +0000"
     },
     {
-      "title": "Europe is a trade partner for Canada, not a trade saviour",
-      "link": "https://policyoptions.irpp.org/2026/12/europe-trade-diversification/",
-      "description": "Prime Minister Mark Carney is betting that the European Union (EU) can be Canada’s trade partner of choice as it diversifies away from the United States. However, today’s Europe is a puzzle, lacking cohesion when it is most needed. With U.S. President Donald Trump imposing unilateral tariffs on multiple countries while abandoning Ukraine, undermining NATO […]",
-      "score": 10.5,
-      "pubDate": "Wed, 09 Dec 2026 11:32:00 +0000"
-    },
-    {
-      "title": "Manitoba Government Marks World AIDS Day, Continues to Expand HIV Prevention and Care",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76261",
-      "description": "",
-      "score": 10.1,
-      "pubDate": "Tue, 01 Dec 2026 13:00:00 EST"
-    },
-    {
-      "title": "Deaths Spiked After Alberta Closed Red Deer’s Safe Consumption Site",
-      "link": "https://thetyee.ca/Opinion/2026/12/09/Deaths-Spiked-Red-Deer-Safe-Consumption-Site/",
-      "description": "The provincial government’s ‘rigorous, high-quality research’ has been called into question after new stats came to light.",
-      "score": 8.5,
-      "pubDate": "Wed, 09 Dec 2026 08:10:00 +0000"
-    },
-    {
-      "title": "Doerkson’s Return-to-Office Order Comes with a Big Price Tag",
-      "link": "https://thetyee.ca/News/2026/12/09/Doerkson-Return-to-Office-Order/",
-      "description": "Documents leaked to the Greens show a high cost to ending flexible public sector work.",
-      "score": 5,
-      "pubDate": "Wed, 09 Dec 2026 08:20:00 +0000"
-    },
-    {
-      "title": "Manitoba Government Encourages Immunization Before the Holiday Season",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76398",
+      "title": "Manitoba Government Invests in New Assiniboine River Bridge on Provincial Trunk Highway 5",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76437",
       "description": "",
       "score": 7.5,
-      "pubDate": "Wed, 09 Dec 2026 15:00:00 EST"
+      "pubDate": "Thu, 10 Dec 2026 14:52:00 EST"
     },
     {
-      "title": "Manitoba Government Announces Made-In-Manitoba Partnership to Help Lower Hydro Bills",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76397",
+      "title": "Manitobans Invited to Participate in Budget 2027 Survey and Consultations",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76280",
+      "description": "",
+      "score": 6.5,
+      "pubDate": "Wed, 02 Dec 2026 18:08:00 EST"
+    },
+    {
+      "title": "Manitoba Government Highlights Flood Recovery Efforts",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76279",
       "description": "",
       "score": 7.5,
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 EST"
+      "pubDate": "Wed, 02 Dec 2026 16:55:00 EST"
     },
     {
-      "title": "Sudden resignation of UCP president reveals continued rift in Alberta’s supposedly united governing party",
-      "link": "https://rabble.ca/politics/canadian-politics/sudden-resignation-of-ucp-president-reveals-continued-rift-in-albertas-supposedly-united-governing-party/",
-      "description": "",
-      "score": 4.5,
-      "pubDate": "Wed, 09 Dec 2026 21:28:45 +0000"
-    },
-    {
-      "title": "Can Alberta’s fledgling Progressive Tory Party survive the loss of its leader and sole MLA?",
-      "link": "https://rabble.ca/politics/canadian-politics/can-albertas-fledgling-progressive-tory-party-survive-the-loss-of-its-leader-and-sole-mla/",
-      "description": "",
-      "score": 4.5,
-      "pubDate": "Mon, 07 Dec 2026 20:27:40 +0000"
-    },
-    {
-      "title": "What happened when Red Deer’s supervised consumption site was closed?",
-      "link": "https://policyoptions.irpp.org/2026/12/red-deer-overdoses/",
-      "description": "In the year following the closure of the supervised consumption site in Red Deer, Alta., opioid-related overdose deaths increased by 58.3 per cent, to 38 from 24 in the previous year. While other factors, including the possible increased availability and toxicity of the drugs consumed, could have influenced this tragic trend, data show the magnitude […]",
+      "title": "‘I Remember Times When Rivers Were on Fire’",
+      "link": "https://thetyee.ca/News/2026/12/11/I-Remember-Times-Rivers-Fire/",
+      "description": "Scientists are sounding the alarm about environmental deregulation under Carney’s resource-focused government.",
       "score": 4,
-      "pubDate": "Mon, 07 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "title": "Manitobans Invited to the Legislative Building's Holiday Open House",
-      "link": "https://news.gov.mb.ca/news/index.html?item=76258",
-      "description": "",
-      "score": 4.5,
-      "pubDate": "Mon, 30 Nov 2026 16:25:00 EST"
+      "pubDate": "Fri, 11 Dec 2026 08:10:00 +0000"
     }
   ]
 }
