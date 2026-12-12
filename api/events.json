@@ -6319,5 +6319,113 @@
     "endDate": "2026-12-19",
     "updatedAt": "2026-12-11T20:09:18.078Z",
     "createdAt": "2026-12-11T20:09:18.078Z"
+  },
+  {
+    "id": "evw-20261211-03",
+    "title": "Moncton Veteran Job Fair - Moncton Career Fair",
+    "description": "Moncton Veteran Job Fair - Moncton Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "Moncton, Moncton, NB",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/moncton-veteran-job-fair-moncton-career-fair-registration-2006103497564",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "updatedAt": "2026-12-12T02:18:17.405Z",
+    "createdAt": "2026-12-12T02:18:17.405Z"
+  },
+  {
+    "id": "evw-20261211-04",
+    "title": "Windsor Veteran Job Fair - Windsor Career Fair",
+    "description": "Windsor Veteran Job Fair - Windsor Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "Windsor, Windsor, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/windsor-veteran-job-fair-windsor-career-fair-registration-2006094109484",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "updatedAt": "2026-12-12T02:18:17.405Z",
+    "createdAt": "2026-12-12T02:18:17.405Z"
+  },
+  {
+    "id": "evw-20261211-05",
+    "title": "London Veteran Job Fair - London Career Fair",
+    "description": "London Veteran Job Fair - London Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "London, London, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/london-veteran-job-fair-london-career-fair-registration-2006339851505",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "updatedAt": "2026-12-12T02:18:17.405Z",
+    "createdAt": "2026-12-12T02:18:17.405Z"
+  },
+  {
+    "id": "evw-20261211-06",
+    "title": "Kelowna Veteran Job Fair - Kelowna Career Fair",
+    "description": "Kelowna Veteran Job Fair - Kelowna Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "Kelowna, Kelowna, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/kelowna-veteran-job-fair-kelowna-career-fair-registration-2006341452293",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "updatedAt": "2026-12-12T02:18:17.405Z",
+    "createdAt": "2026-12-12T02:18:17.405Z"
+  },
+  {
+    "id": "evw-20261211-07",
+    "title": "Support for Your Journey After Breast Cancer: Free Info Night",
+    "description": "Support for Your Journey After Breast Cancer: Free Info Night — via Eventbrite (verify details at source link).",
+    "date": "2027-01-14",
+    "location": "Modern Medical Hyperbaric Clinic, Thunder Bay, ON",
+    "category": "info-session",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/support-for-your-journey-after-breast-cancer-free-info-night-tickets-2005780305889",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-14",
+    "updatedAt": "2026-12-12T02:18:17.405Z",
+    "createdAt": "2026-12-12T02:18:17.405Z"
   }
 ]
