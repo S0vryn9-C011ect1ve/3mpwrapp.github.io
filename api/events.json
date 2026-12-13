@@ -6427,5 +6427,51 @@
     "endDate": "2027-01-14",
     "updatedAt": "2026-12-12T02:33:39.472Z",
     "createdAt": "2026-12-12T02:18:17.405Z"
+  },
+  {
+    "id": "evw-20261212-01",
+    "title": "The Seniors Kitchen Workshop",
+    "description": "The Seniors Kitchen Workshop — via Eventbrite (verify details at source link).",
+    "date": "2026-12-15",
+    "location": "187 Cedar St S, Timmins, ON",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies",
+      "seniors"
+    ],
+    "userBases": [
+      "advocates",
+      "allies",
+      "seniors"
+    ],
+    "url": "https://www.eventbrite.ca/e/the-seniors-kitchen-workshop-tickets-2005305374356",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-15",
+    "updatedAt": "2026-12-13T02:01:08.721Z",
+    "createdAt": "2026-12-13T02:01:08.721Z"
+  },
+  {
+    "id": "evw-20261212-02",
+    "title": "Forest Teachings Workshop: Thurs, Dec 17, 6:00 - 9:00 PM",
+    "description": "Forest Teachings Workshop: Thurs, Dec 17, 6:00 - 9:00 PM — via Eventbrite (verify details at source link).",
+    "date": "2026-12-17",
+    "location": "Kitigan Zibi Kikinamadinan School, Maniwaki, QC",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/forest-teachings-workshop-thurs-dec-17-600-900-pm-tickets-2006101144526",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-17",
+    "updatedAt": "2026-12-13T02:01:08.721Z",
+    "createdAt": "2026-12-13T02:01:08.721Z"
   }
 ]
