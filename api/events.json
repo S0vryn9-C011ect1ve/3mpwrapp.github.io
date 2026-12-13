@@ -6473,5 +6473,69 @@
     "endDate": "2026-12-17",
     "updatedAt": "2026-12-13T02:01:08.721Z",
     "createdAt": "2026-12-13T02:01:08.721Z"
+  },
+  {
+    "id": "evw-20261212-03",
+    "title": "Global Conference on Human Rights, and Social Inclusion 2026",
+    "description": "Global Conference on Human Rights, and Social Inclusion 2026 — via Eventbrite (verify details at source link).",
+    "date": "2026-12-23",
+    "location": "University of British Columbia, Vancouver, BC",
+    "category": "conference",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/global-conference-on-human-rights-and-social-inclusion-2026-tickets-1993575613325",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-23",
+    "updatedAt": "2026-12-13T02:13:16.689Z",
+    "createdAt": "2026-12-13T02:13:16.689Z"
+  },
+  {
+    "id": "evw-20261212-04",
+    "title": "Janet's 65th Birthday Fundraiser Supporting Veterans Association  Food Bank",
+    "description": "Janet's 65th Birthday Fundraiser Supporting Veterans Association  Food Bank — via Eventbrite (verify details at source link).",
+    "date": "2027-01-09",
+    "location": "18504 111 Ave NW, Edmonton, AB",
+    "category": "community",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/janets-65th-birthday-fundraiser-supporting-veterans-association-food-bank-tickets-2004258336638",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-09",
+    "updatedAt": "2026-12-13T02:13:16.689Z",
+    "createdAt": "2026-12-13T02:13:16.689Z"
+  },
+  {
+    "id": "evw-20261212-05",
+    "title": "Family Communication Workshop",
+    "description": "Family Communication Workshop — via Eventbrite (verify details at source link).",
+    "date": "2027-01-10",
+    "location": "Howland Green Business Centre, Markham, ON",
+    "category": "workshop",
+    "tags": [
+      "families"
+    ],
+    "userBases": [
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/family-communication-workshop-tickets-2006014425146",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-02-07",
+    "updatedAt": "2026-12-13T02:13:16.689Z",
+    "createdAt": "2026-12-13T02:13:16.689Z"
   }
 ]
