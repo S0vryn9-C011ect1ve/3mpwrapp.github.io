@@ -5,8 +5,21 @@
     "imgs_no_alt": 0,
     "links_no_name": 0,
     "controls_no_label": 0,
-    "broken_internal": 0,
+    "broken_internal": 12,
     "duplicate_ids": 0
   },
-  "broken": []
+  "broken": [
+    "blog\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "blog\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "blog\\index.html -> /curation/news/2026/12/08/daily-curation/",
+    "blog\\index.html -> /curation/news/2026/12/08/daily-curation/",
+    "blog\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "blog\\index.html -> /curation/news/2026/12/08/daily-curation/",
+    "fr\\blog\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "fr\\blog\\index.html -> /curation/news/2026/12/08/daily-curation/",
+    "fr\\blog\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "fr\\blog\\index.html -> /curation/news/2026/12/08/daily-curation/",
+    "curation\\news\\index.html -> /curation/news/2026/12/10/daily-curation/",
+    "curation\\news\\index.html -> /curation/news/2026/12/08/daily-curation/"
+  ]
 }

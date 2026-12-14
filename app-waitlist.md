@@ -645,7 +645,7 @@ Before joining beta, explore what 3mpwrApp offers:
     <span class="link-arrow">→</span>
   </a>
   <a href="/features" class="resource-link">
-    <span class="link-text">✨ Features List - All 133+ features</span>
+    <span class="link-text">✨ Features List - All 50 features</span>
     <span class="link-arrow">→</span>
   </a>
   <a href="/accessibility" class="resource-link">
