@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "timestamp": "2026-12-14T03:26:59.274Z",
+  "count": 4,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-14T03:26:59.268Z"
+    },
+    {
+      "title": "Canada can help strengthen democracy in the Western Balkans",
+      "link": "https://policyoptions.irpp.org/2026/11/western-balkans-democracy/",
+      "description": "As the federal government increasingly anchors its strategic and geopolitical future to the European Union, its engagement in the Western Balkans should extend beyond regional crisis management to supporting the democratic values and civic engagement that shape its future. For decades, the Western Balkan nations – Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and […]",
+      "score": 25.7,
+      "pubDate": "Fri, 27 Nov 2026 11:02:00 +0000"
+    },
+    {
+      "title": "Canada needs an independent intelligence assessment agency",
+      "link": "https://policyoptions.irpp.org/2026/11/canada-intelligence-assessment/",
+      "description": "As it navigates an increasingly dangerous and capricious world, Canada must deal with unpredictable actors including great powers such as China and Russia and even the United States, with its constantly shifting attitude towards allies and adversaries alike. In this landscape, it is vital that our federal government’s senior decision-makers have a sophisticated, comprehensive understanding […]",
+      "score": 16.1,
+      "pubDate": "Fri, 20 Nov 2026 17:15:00 +0000"
+    },
+    {
+      "title": "Manitoba Government Honours Outstanding Early Childhood Educators Shaping Next Generation",
+      "link": "https://news.gov.mb.ca/news/index.html?item=76251",
+      "description": "",
+      "score": 7.5,
+      "pubDate": "Fri, 27 Nov 2026 16:22:00 EST"
+    }
+  ]
+}
