@@ -6599,5 +6599,27 @@
     "endDate": "2027-01-20",
     "updatedAt": "2026-12-14T22:55:33.251Z",
     "createdAt": "2026-12-14T22:55:33.251Z"
+  },
+  {
+    "id": "evw-20261214-04",
+    "title": "Gender Equality, Violence Prevention, Human Rights, and Social justice",
+    "description": "Gender Equality, Violence Prevention, Human Rights, and Social justice — via Eventbrite (verify details at source link).",
+    "date": "2027-01-10",
+    "location": "Best Western Plus Gatineau, Ottawa, ON",
+    "category": "advocacy",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/gender-equality-violence-prevention-human-rights-and-social-justice-tickets-1234519193139",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-10",
+    "updatedAt": "2026-12-14T23:31:00.418Z",
+    "createdAt": "2026-12-14T23:31:00.418Z"
   }
 ]
