@@ -6537,5 +6537,67 @@
     "endDate": "2027-02-07",
     "updatedAt": "2026-12-13T02:13:16.689Z",
     "createdAt": "2026-12-13T02:13:16.689Z"
+  },
+  {
+    "id": "evw-20261213-02",
+    "title": "Freelancing with ADHD Workshop",
+    "description": "Freelancing with ADHD Workshop — via Eventbrite (verify details at source link).",
+    "date": "2027-01-13",
+    "location": "Online",
+    "category": "workshop",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.co.uk/e/freelancing-with-adhd-workshop-tickets-2004943869084",
+    "source": "eventbrite.ca",
+    "isVirtual": true,
+    "endDate": "2027-01-13",
+    "updatedAt": "2026-12-14T22:55:33.251Z",
+    "createdAt": "2026-12-14T22:55:33.251Z"
+  },
+  {
+    "id": "evw-20261213-04",
+    "title": "Sources Food Bank Benefit Concert",
+    "description": "Sources Food Bank Benefit Concert — via Eventbrite (verify details at source link).",
+    "date": "2026-12-19",
+    "location": "The Bennett Craft & Kitchen, south surrey, BC",
+    "category": "community",
+    "tags": [
+      "allies",
+      "public"
+    ],
+    "userBases": [
+      "allies",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/sources-food-bank-benefit-concert-tickets-2004189775570",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-19",
+    "updatedAt": "2026-12-14T22:55:33.251Z",
+    "createdAt": "2026-12-14T22:55:33.251Z"
+  },
+  {
+    "id": "evw-20261214-02",
+    "title": "Phoenix Rising - A Mental Health Day",
+    "description": "Phoenix Rising - A Mental Health Day — via Eventbrite (verify details at source link).",
+    "date": "2027-01-20",
+    "location": "Brookstreet Hotel, Ottawa, ON",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/phoenix-rising-a-mental-health-day-tickets-1994976901616",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-20",
+    "updatedAt": "2026-12-14T22:55:33.251Z",
+    "createdAt": "2026-12-14T22:55:33.251Z"
   }
 ]
