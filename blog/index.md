@@ -57,7 +57,7 @@ Welcome to our blog! Stay informed with daily news highlights, feature spotlight
   {% for post in daily limit:7 %}
   <article class="post-card post-card--curated">
     <div class="post-card__badge">🌟 Curated</div>
-    <h3 class="post-card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <h3 class="post-card__title"><a href="/curation/news/{{ post.date | date: '%Y/%m/%d' }}/daily-curation/">{{ post.title }}</a></h3>
     <p class="post-card__date">📅 {{ post.date | date: "%B %-d, %Y" }}</p>
     {% if post.excerpt %}
     <p class="post-card__excerpt">{{ post.excerpt | strip_html | truncatewords: 20 }}</p>
