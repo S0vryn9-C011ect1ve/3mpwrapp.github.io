@@ -6621,5 +6621,115 @@
     "endDate": "2027-01-10",
     "updatedAt": "2026-12-14T23:31:00.418Z",
     "createdAt": "2026-12-14T23:31:00.418Z"
+  },
+  {
+    "id": "evw-20261215-01",
+    "title": "Hard Won, Easily Lost: The Fight for LGB Rights",
+    "description": "Hard Won, Easily Lost: The Fight for LGB Rights — via Eventbrite (verify details at source link).",
+    "date": "2026-12-16",
+    "location": "Online",
+    "category": "advocacy",
+    "tags": [
+      "public",
+      "advocates"
+    ],
+    "userBases": [
+      "public",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.co.uk/e/hard-won-easily-lost-the-fight-for-lgb-rights-tickets-2005911197389",
+    "source": "eventbrite.ca",
+    "isVirtual": true,
+    "endDate": "2026-12-16",
+    "updatedAt": "2026-12-15T23:07:39.116Z",
+    "createdAt": "2026-12-15T23:07:39.116Z"
+  },
+  {
+    "id": "evw-20261215-02",
+    "title": "Mental Health Café",
+    "description": "Mental Health Café — via Eventbrite (verify details at source link).",
+    "date": "2026-12-23",
+    "location": "45 Alderney Dr #210, Dartmouth, NS",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/mental-health-cafe-tickets-1992139965263",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-23",
+    "updatedAt": "2026-12-15T23:07:39.116Z",
+    "createdAt": "2026-12-15T23:07:39.116Z"
+  },
+  {
+    "id": "evw-20261215-03",
+    "title": "Vancouver Veteran Job Fair - Vancouver Career Fair",
+    "description": "Vancouver Veteran Job Fair - Vancouver Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-05",
+    "location": "Vancouver, Vancouver, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/vancouver-veteran-job-fair-vancouver-career-fair-registration-2006092520732",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-05",
+    "updatedAt": "2026-12-15T23:07:39.116Z",
+    "createdAt": "2026-12-15T23:07:39.116Z"
+  },
+  {
+    "id": "evw-20261215-04",
+    "title": "Ottawa Veteran Job Fair - Ottawa Career Fair",
+    "description": "Ottawa Veteran Job Fair - Ottawa Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-05",
+    "location": "Ottawa, Ottawa, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/ottawa-veteran-job-fair-ottawa-career-fair-registration-2006081208898",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-05",
+    "updatedAt": "2026-12-15T23:07:39.116Z",
+    "createdAt": "2026-12-15T23:07:39.116Z"
+  },
+  {
+    "id": "evw-20261215-05",
+    "title": "Thryve & Shine Speaker Series: Aging with Choice",
+    "description": "Thryve & Shine Speaker Series: Aging with Choice — via Eventbrite (verify details at source link).",
+    "date": "2027-01-13",
+    "location": "The Royal Canadian Legion Branch 643, Toronto, ON",
+    "category": "info-session",
+    "tags": [
+      "seniors",
+      "public",
+      "veterans"
+    ],
+    "userBases": [
+      "seniors",
+      "public",
+      "veterans"
+    ],
+    "url": "https://www.eventbrite.ca/e/thryve-shine-speaker-series-aging-with-choice-tickets-2006882217737",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-13",
+    "updatedAt": "2026-12-15T23:07:39.116Z",
+    "createdAt": "2026-12-15T23:07:39.116Z"
   }
 ]
