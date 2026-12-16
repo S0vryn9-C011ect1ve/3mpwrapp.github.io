@@ -1,8 +1,22 @@
 {
   "year": 2026,
   "version": "1.0",
-  "lastUpdated": "2026-12-16T12:00:00-05:00",
+  "lastUpdated": "2026-12-16T13:00:00-05:00",
   "entries": [
+    {
+      "id": "wn-2026-12-16-events-process-blog",
+      "title": "📰 New on the blog — every day we scan for events that matter to you",
+      "summary": "New post: how the 3mpwrapp events calendar gets built. A daily automated scan across Canada, a mission gate that blocked 67 non-aligned candidates today, two automated verification gates, and a personal review by Lissa Beaulieu before anything publishes. Includes the upcoming events worth your calendar: Meta Centre gala, Mental Health Café, veteran job fairs in five cities, and more.",
+      "details": [
+        "Daily scan → mission gate → dual verification gates → human review",
+        "Real numbers from December 16: 1 candidate, 67 blocked, 345 events live",
+        "Organizers: submit events at empowrapp08162025@gmail.com"
+      ],
+      "date": "2026-12-16T13:00:00-05:00",
+      "category": "docs",
+      "repo": "website",
+      "archived": false
+    },
     {
       "id": "wn-2026-12-16-roadmap-refresh",
       "title": "🗺️ Roadmap refreshed — where 3mpwrapp stands and what's next",
