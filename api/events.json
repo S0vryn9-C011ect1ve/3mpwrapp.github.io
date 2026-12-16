@@ -6731,5 +6731,113 @@
     "endDate": "2027-01-13",
     "updatedAt": "2026-12-15T23:07:39.116Z",
     "createdAt": "2026-12-15T23:07:39.116Z"
+  },
+  {
+    "id": "evw-20261209-02",
+    "title": "Red House Realty Holiday Gala in Support of Meta Centre",
+    "description": "Red House Realty Holiday Gala in Support of Meta Centre — via Eventbrite (verify details at source link).",
+    "date": "2026-12-17",
+    "location": "Bellvue, Vaughan, ON",
+    "category": "public-event",
+    "tags": [
+      "persons-with-disabilities",
+      "advocates"
+    ],
+    "userBases": [
+      "persons_with_disabilities",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.com/e/red-house-realty-holiday-gala-in-support-of-meta-centre-tickets-2004488177097",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-17",
+    "updatedAt": "2026-12-16T20:16:08.200Z",
+    "createdAt": "2026-12-16T20:16:08.200Z"
+  },
+  {
+    "id": "evw-20261209-04",
+    "title": "Health & Wellness Reset",
+    "description": "Health & Wellness Reset — via Eventbrite (verify details at source link).",
+    "date": "2027-01-17",
+    "location": "Mercedes Benz Edmonton West, Edmonton, AB",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/health-wellness-reset-tickets-2006131728002",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-17",
+    "updatedAt": "2026-12-16T20:16:08.200Z",
+    "createdAt": "2026-12-16T20:16:08.200Z"
+  },
+  {
+    "id": "evw-20261210-01",
+    "title": "Black Youth Drop-In",
+    "description": "Black Youth Drop-In — via Eventbrite (verify details at source link).",
+    "date": "2026-12-16",
+    "location": "504 Oakwood Ave, Toronto, ON",
+    "category": "support",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/black-youth-drop-in-tickets-1993679632449",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-16",
+    "updatedAt": "2026-12-16T20:16:08.200Z",
+    "createdAt": "2026-12-16T20:16:08.200Z"
+  },
+  {
+    "id": "evw-20261213-01",
+    "title": "Café de l’amitié - Club de lecture",
+    "description": "Café de l’amitié - Club de lecture — via Eventbrite (verify details at source link).",
+    "date": "2027-01-12",
+    "location": "Bibliothèque Publique de Whitehorse, Whitehorse, YT",
+    "category": "educational",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/cafe-de-lamitie-club-de-lecture-tickets-2005312393350",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-12",
+    "updatedAt": "2026-12-16T20:16:08.200Z",
+    "createdAt": "2026-12-16T20:16:08.200Z"
+  },
+  {
+    "id": "evw-20261216-01",
+    "title": "Youth Nalaxone Training Event",
+    "description": "Youth Nalaxone Training Event — via Eventbrite (verify details at source link).",
+    "date": "2026-12-20",
+    "location": "10425 Princess Elizabeth Ave NW, Edmonton, AB",
+    "category": "workshop",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/youth-nalaxone-training-event-tickets-2006107517588",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-20",
+    "updatedAt": "2026-12-16T20:16:08.200Z",
+    "createdAt": "2026-12-16T20:16:08.200Z"
   }
 ]
