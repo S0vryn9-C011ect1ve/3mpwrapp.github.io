@@ -4,6 +4,21 @@
   "lastUpdated": "2026-12-16T12:00:00-05:00",
   "entries": [
     {
+      "id": "wn-2026-12-16-roadmap-refresh",
+      "title": "🗺️ Roadmap refreshed — where 3mpwrapp stands and what's next",
+      "summary": "The public roadmap at 3mpwrapp.ca/roadmap is current again as of December 2026: Phase 1 closed beta is active on Android devices and the PWA web app (production hardening complete — 1,368 tests, all 9 communities covered, Case Brain live), Phase 2 Open Beta is planned for Q1 2027, and public launch targeting mid-2027. Progress on the page now reflects what has actually shipped.",
+      "details": [
+        "Phase 1 Closed Beta active — Android + PWA web",
+        "Phase 2 Open Beta planned Q1 2027",
+        "Public launch targeting mid-2027",
+        "Reviewed and re-dated after 11 months stale"
+      ],
+      "date": "2026-12-16T12:00:00-05:00",
+      "category": "docs",
+      "repo": "website",
+      "archived": false
+    },
+    {
       "id": "wn-2026-12-07-case-brain",
       "title": "🧠 Case Brain — resume your appeal on-device, with a guided gap interview",
       "summary": "New Case Brain feature in the app: pick up an appeal where you left off and work through a guided gap interview that surfaces what's missing before you submit. Runs on-device so your case details stay with you.",
