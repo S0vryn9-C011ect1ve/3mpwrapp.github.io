@@ -17,7 +17,7 @@ Key legislation affecting injured workers and disability rights.
 |---|---|
 | **WSIA 1997** (S.O. 1997, c. 12) | The Ontario workers' compensation statute — establishes the WSIB and the WSIAT |
 | **Bill 86 — Meredith Act** (Fair Compensation for Injured Workers), 2025 | Compensation reform. See [Bill 86 analysis](/knowledge-base/bill-86-meredith-act/) |
-| **Bill 105** | Proposed WSIB "lock-in" removal. See [Bill 105 explained](/knowledge-base/bill-105-wsib-lockin/) |
+| **Bill 105** | **Enacted Dec 2026 WITHOUT its WSIB schedule** — Schedule 9 (lock-in removal, 90% LOE, post-65, offsets, care-worker coverage) was voted down before passage. The 72-month lock-in **survives**. See [Bill 105 explained](/knowledge-base/bill-105-wsib-lockin/) |
 
 ### SIEF — CLOSED
 The **Second Injury and Enhancement Fund** **closed effective 16 June 2026** (WSIB

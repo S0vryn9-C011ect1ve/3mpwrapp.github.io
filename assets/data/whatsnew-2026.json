@@ -1,8 +1,24 @@
 {
   "year": 2026,
   "version": "1.0",
-  "lastUpdated": "2026-12-16T13:00:00-05:00",
+  "lastUpdated": "2026-12-16T14:00:00-05:00",
   "entries": [
+    {
+      "id": "wn-2026-12-16-bill-105-final",
+      "title": "⚖️ Bill 105 final: enacted WITHOUT the WSIB changes — the 72-month lock-in survives",
+      "summary": "Final outcome verified against the enacted statute (S.O. 2026, c. 13): Schedule 9 — the WSIB schedule containing the lock-in removal, 90% LOE raise, post-65 path, new offsets, and care-worker coverage — was voted down in committee before passage. Bill 105 became law without any of it. WSIB rules are unchanged: LOE stays 85%, the 72-month lock-in is intact, benefits still stop at 65. The one surviving worker-adjacent provision: OHSA protective-headwear reimbursement.",
+      "details": [
+        "Schedule 9 voted down Dec 1-2, 2026 in committee",
+        "Bill passed third reading Dec 7 (72-41); Royal Assent ~Dec 10 as Chapter 13, S.O. 2026",
+        "72-month lock-in SURVIVES — the 'no probation for life' threat is dead",
+        "LOE stays 85%; benefits still stop at 65; no new offsets",
+        "Watch: 2027 care-worker coverage promise + possible benefit-change reintroduction"
+      ],
+      "date": "2026-12-16T14:00:00-05:00",
+      "category": "docs",
+      "repo": "website",
+      "archived": false
+    },
     {
       "id": "wn-2026-12-16-events-process-blog",
       "title": "📰 New on the blog — every day we scan for events that matter to you",

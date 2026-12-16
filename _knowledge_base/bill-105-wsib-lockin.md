@@ -2,22 +2,22 @@
 layout: page
 title: "Bill 105 — WSIB Lock-In Removal (Ontario)"
 permalink: /knowledge-base/bill-105-wsib-lockin/
-lastUpdated: 2026-11-03
+lastUpdated: 2026-12-16
 ---
 
 # Bill 105: WSIB "Lock-In" Removal (Ontario), 2026
 
 ## 📋 What This Guide Covers
 
-Bill 105 (Ontario) proposes to remove the **72-month "lock-in" period** under the Workplace Safety and Insurance Act (WSIA). The lock-in currently caps how long WSIB can review and **suspend or reduce benefits** after a claim is approved.
+Bill 105 (Ontario) PROPOSED to remove the **72-month "lock-in" period** under the Workplace Safety and Insurance Act (WSIA) — and that proposal was **withdrawn before the bill became law**. The lock-in still caps how long WSIB can review and **suspend or reduce benefits** after a claim is approved.
 
-**Status (verified 2026-11-03):** 🔴 **NOT law yet.** Ontario Legislative Assembly status: **Ordered for Third Reading** (amended by Standing Committee on Finance and Economic Affairs; report adopted **May 25, 2026**). **Not Royal Assent.** Legislature returned **Oct 27, 2026** — third reading can be called anytime.
+**Status (final — verified 2026-12-16):** 🟢 **Bill 105 was ENACTED — but WITHOUT its WSIB schedule.** Schedule 9 (all WSIB benefit changes, including the lock-in removal) was **voted down in committee Dec 1-2, 2026**. The bill passed third reading **Dec 7 (72-41)** and received **Royal Assent ~Dec 10** as **Chapter 13, Statutes of Ontario, 2026**. **The 72-month lock-in SURVIVES.**
 
-**If enacted,** some Schedule 9 pieces may commence on dates written into the bill (commencement language has pointed at **January 1, 2027** for lock-in-related changes) — that is **not** the same as “already in force.” Until Royal Assent + proclamation, treat every change as **proposed only** (`pending_enactment`).
+**Schedule 9 never commenced — it no longer exists in the law.** None of its pieces (lock-in removal, 90% LOE, post-65 path, new offsets, care-worker coverage) became law. The Ministry has said mandatory WSIB coverage for private retirement-home and group-home care workers is "still moving forward in the new year" (2027) — watch for a new vehicle.
 
-**Same bill package (still proposed):** LOE **85%→90%** (cap often cited **$121,700** for 2026 — confirm annually), path for **LOE past age 65**, expanded mandatory coverage (e.g. private residential care / group homes), **new LOE offsets** (regs TBD), and **removal of the 72-month lock-in** (core risk for long-term / permanently injured workers).
+**Same bill package — ALL WITHDRAWN with Schedule 9:** LOE **85%→90%**, path for **LOE past age 65**, expanded mandatory coverage (private residential care / group homes), **new LOE offsets**, and **removal of the 72-month lock-in**. None of these became law. The one worker-adjacent provision that survived Bill 105: **OHSA protective-headwear reimbursement**.
 
-**Do not** change Benefits Planner math to 90% as current law until Royal Assent is re-verified.
+**Benefits Planner math stays at 85% — confirmed correct.** The 90% rate was never enacted; the lock-in remains in force.
 
 **Why it matters for injured workers:**
 - Removes the statutory deadline that protects workers from **decades-later benefit suspension**
@@ -112,7 +112,7 @@ Our analysis of **98,992 WSIAT decisions (2020–2026)** shows the systemic patt
 ### Accuracy note
 This is **legal information, not legal advice.** Gains (90% LOE, post-65 path, coverage expansion) do **not** cancel the lock-in-removal risk. Confirm contested claims with a worker clinic before relying on them.
 
-*Last updated: **2026-11-03** — 3mpwrapp / Athena + Chief of Staff re-verify. OLA: Ordered for Third Reading; not Royal Assent. Sources: OLA, CBC, Goldblatt Partners, WSIB Policy Agenda 2026, IWC, OPSEU/SEFPO, ONIWG, UFCW, TBNewsWatch.*
+*Last updated: **2026-12-16** — final outcome verified against the enacted statute (S.O. 2026, c. 13) + third-read vote record. Sources: OLA, CBC/Toronto Journal, Goldblatt Partners, OEA, WSIB Policy Agenda 2026, IWC, OPSEU/SEFPO, ONIWG, UFCW, TBNewsWatch.*
 
 
 ---
