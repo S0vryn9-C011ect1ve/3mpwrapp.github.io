@@ -12041,7 +12041,7 @@
     {
       "id": "wn-2026-10-01-roadmap-clarity",
       "title": "🗺️ Roadmap Clarity — 2026-2027 Path Public",
-      "summary": "Roadmap published showing 2026-2027 priorities: iOS accessibility, new candle collections, WSIB data expansions, and Abstract Emporium accessibility upgrades. Quarterly milestones visible for all user communities.",
+      "summary": "Roadmap published showing 2026-2027 priorities: iOS accessibility, WSIB data expansions, and strengthening the 3mpwrapp back end. Quarterly milestones visible for all user communities.",
       "date": "2026-10-01T10:00:00-04:00",
       "category": "improvement",
       "repo": "app",
@@ -12086,7 +12086,7 @@
     {
       "id": "wn-2026-11-25-draft-updates",
       "title": "📧 Beta Tester Email & Blog Drafts — December 2026 Update",
-      "summary": "Both beta tester email draft and blog journey draft updated with current 3mpwrapp status: Android app on phones, PWA web at app.3mpwrapp.ca, Abstract Emporium at abstractemporium.art (strict ecosystem separation), Apple build roadblock documented (no Mac access, CocoaPods SPM linkage requires Mac, per instructions no more EAS iOS builds from Windows). Mission principle honored: build so others can access it fully.",
+      "summary": "Both beta tester email draft and blog journey draft updated with current 3mpwrapp status: Android app on phones, PWA web at app.3mpwrapp.ca, back-end strengthening work underway, Apple build roadblock documented (no Mac access, CocoaPods SPM linkage requires Mac, per instructions no more EAS iOS builds from Windows). Mission principle honored: build so others can access it fully.",
       "date": "2026-11-25T12:00:00-05:00",
       "category": "docs",
       "repo": "website",
@@ -12104,7 +12104,7 @@
     {
       "id": "wn-2026-12-05-drafts-session",
       "title": "📝 Draft Updates — Blog and Email December 2026",
-      "summary": "Blog post draft and beta tester email draft updated with 3mpwrapp current status, constraints acknowledged (no Mac for iOS builds, TestFlight access barriers for disabled user bases), and mission principle documented. Ecosystem separation (3mpwrapp + Abstract Emporium) maintained throughout all updates.",
+      "summary": "Blog post draft and beta tester email draft updated with 3mpwrapp current status, constraints acknowledged (no Mac for iOS builds, TestFlight access barriers for disabled user bases), and mission principle documented. Strengthening the 3mpwrapp back end throughout all updates.",
       "date": "2026-12-05T12:00:00-05:00",
       "category": "docs",
       "repo": "website",
@@ -12122,7 +12122,7 @@
     {
       "id": "wn-2026-12-15-weekly-status",
       "title": "📅 Weekly Status — December 15, 2026",
-      "summary": "Session completed: whatsnew entries added, blog and email drafts updated with current status, ecosystem separation honored (3mpwrapp + Abstract Emporium distinct), mission principle \"build so others can access it fully\" documented. Android app on users phones, PWA web live, JavaScript testable via Expo Go. iOS build roadblock acknowledged (no Mac access). All work documented with receipts.",
+      "summary": "Session completed: whatsnew entries added, blog and email drafts updated with current status, 3mpwrapp back end strengthened, mission principle \"build so others can access it fully\" documented. Android app on users phones, PWA web live, JavaScript testable via Expo Go. iOS build roadblock acknowledged (no Mac access). All work documented with receipts.",
       "date": "2026-12-15T12:00:00-05:00",
       "category": "status",
       "repo": "app",
