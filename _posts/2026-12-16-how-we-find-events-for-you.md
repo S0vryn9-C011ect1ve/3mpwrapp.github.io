@@ -74,7 +74,7 @@ Dates and details are on [the events page](/events/) — and in the app calendar
 
 For someone managing limited energy, limited transport, or limited spoons, finding the *right* event — nearby, accessible, actually relevant — can be the difference between isolation and connection.
 
-We think that work shouldn't fall on you alone. So every day, the scan runs, the gates hold, and Lissa Beaulieu personally picks what's worth your time.
+We think that work shouldn't fall on you alone. So every day, the scan runs, the gates hold, and Lissa Beaulieu personally picks what's mission-aligned with 3mpwrapp and all nine user bases — events that could genuinely help.
 
 **Today's real numbers, for the record:** 1 candidate delivered · 67 blocked by the mission gate · 5 published this week after human review · 345 events live · 0 console errors.
 
