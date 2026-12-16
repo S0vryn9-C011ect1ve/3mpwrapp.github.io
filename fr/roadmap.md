@@ -399,7 +399,7 @@ Les 40 États restants seront ajoutés lors de l'expansion de 2026 :
 - Navigation au clavier améliorée
 - Support de contacteur et d'assistance technologique
 
-**Calendrier :** Début du développement T1 2026
+**Calendrier :** Début du développement T1 2027
 
 ---
 
@@ -481,7 +481,7 @@ Vous voulez aider à façonner l'avenir de 3mpwrApp ?
   <a href="/feedback?page=roadmap-fr&helpful=yes" class="feedback-btn feedback-yes">👍 Oui, très utile</a>
   <a href="/feedback?page=roadmap-fr&helpful=no" class="feedback-btn feedback-no">👎 À améliorer</a>
   <a href="/feedback?page=roadmap-fr&type=suggestion" class="feedback-btn feedback-suggest">📝 Suggérer des améliorations</a>
-  <p class="page-meta">Dernière mise à jour : Décembre 2025 | Prochaine révision : Février 2026</p>
+  <p class="page-meta">Dernière mise à jour : 16 décembre 2026 | Prochaine révision : Mars 2027</p>
 </div>
 
 <style>

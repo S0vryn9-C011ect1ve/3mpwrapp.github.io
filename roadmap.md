@@ -4,6 +4,8 @@ title: Roadmap
 description: The 3mpwrApp development roadmap — upcoming features, accessibility improvements, and innovations shaped by beta testers and the disability community. See what's shipped, what's in progress, and what's next for injured-worker advocacy tools.
 permalink: /roadmap/
 lastUpdated: 2026-12-16
+last_updated: December 16, 2026
+next_review: March 2027
 ---
 
 
@@ -265,7 +267,7 @@ Following strong interest from American supporters during our first demo present
 
 - **Immediate need:** US supporters asked to join during our demo
 - **Shared mission:** Disability rights transcend borders
-- **Stepping stone:** Full US launch planned for Q1-Q2 2026
+- **Stepping stone:** Full US launch planned for 2027, following the Phase 3 public launch
 
 ### 🎯 Initial Focus States
 
@@ -281,7 +283,7 @@ We're starting with **10 priority states** for USA Lite development:
 
 *These states were selected based on community interest, workers' compensation complexity, and disability advocacy needs.*
 
-### 🗺️ Full US Expansion (2026)
+### 🗺️ Full US Expansion (2027+)
 
 The remaining 40 states will be added during the 2026 expansion:
 
@@ -294,7 +296,7 @@ The remaining 40 states will be added during the 2026 expansion:
 | **Mountain West** | Arizona, Colorado, Idaho, Montana, Nevada, New Mexico, Utah, Wyoming |
 | **Pacific** | Alaska, Hawaii, Oregon |
 
-### Coming in Full US Launch (2026)
+### Coming in Full US Launch (2027+)
 
 - 50-state workers' compensation compliance
 - SSDI/SSI application workflows
@@ -441,7 +443,7 @@ The remaining 40 states will be added during the 2026 expansion:
 - Data residency controls (keep Canadian Indigenous data in Canada)
 - Seasonal restrictions and traditional protocols
 
-**Timeline:** Elder consultation phase starting Q1 2026, estimated 2-3 months after approval
+**Timeline:** Elder consultation phase starting Q1 2027, estimated 2-3 months after approval
 
 ---
 
@@ -891,9 +893,9 @@ This roadmap is updated regularly based on:
 - Accessibility audits
 - Security requirements
 
-**Last updated:** December 12, 2025  
-**Current Phase:** Phase 1 Closed Internal Testing Starting Soon 🚀  
-**Recent Milestone:** First demo presentation successful! 🎉
+**Last updated:** December 16, 2026  
+**Current Phase:** Phase 1 Closed Beta ACTIVE NOW (Android + PWA web) 🟢  
+**Recent Milestone:** Production hardening complete — 1,368 tests, all 9 communities covered
 
 ---
 
