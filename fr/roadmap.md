@@ -4,16 +4,16 @@ title: Feuille de route
 description: Notre feuille de route de développement pour 3mpwrApp - fonctionnalités à venir, améliorations et innovations. Première démonstration complétée, USA Lite lancé !
 permalink: /fr/roadmap
 lang: fr
-lastUpdated: 2025-12-14
+lastUpdated: 2026-12-16
 ---
 
 {%- include status-banner.html -%}
 
 # 🗺️ Feuille de route de 3mpwrApp
 
-**Statut actuel : Prêt pour la production - 721 tests réussis - Préparation pour la bêta ouverte**
+**Statut actuel : 🟢 Phase 1 — Bêta fermée ACTIVE MAINTENANT (application Android + PWA web) — partout au Canada 🇨🇦**
 
-🎉 **Étape importante du 9 décembre 2025 :** La première présentation de démonstration/introduction avec le Thunder Bay & District Injured Workers Support Group a été un succès ! USA Lite maintenant disponible pour les partisans et alliés américains.
+🎉 **Statut de décembre 2026 :** Consolidation en production terminée — 1 368 tests réussis, les 9 communautés sont couvertes, Case Brain est en ligne, et la bêta fermée roule sur des appareils Android et l'application web PWA à app.3mpwrapp.ca.
 
 Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des besoins de la communauté. Voici ce sur quoi nous travaillons et ce qui arrive ensuite.
 
@@ -30,14 +30,14 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
         <span class="marker-line"></span>
       </div>
       <div class="timeline-content">
-        <div class="timeline-badge current-badge">🚀 Commence bientôt</div>
-        <h3 class="timeline-heading">Phase 1 : Tests internes fermés</h3>
-        <p class="timeline-date">Décembre 2025</p>
+        <div class="timeline-badge current-badge">🟢 ACTIVE MAINTENANT</div>
+        <h3 class="timeline-heading">Phase 1 : Bêta fermée</h3>
+        <p class="timeline-date">Décembre 2026 — En cours</p>
         <div class="timeline-details">
           <div class="progress-bar">
             <div class="progress-fill" style="width: 0%"></div>
           </div>
-          <p class="progress-label">Sur le point de commencer ! Première démonstration complétée 🎉</p>
+          <p class="progress-label">En direct sur les appareils Android et le web PWA — consolidation en production terminée 🎉</p>
           <ul class="timeline-features">
             <li>🚀 Tests des fonctionnalités principales (Casier à preuves, Assistant lettres, Bien-être)</li>
             <li>🚀 Validation de l'accessibilité avec lecteurs d'écran</li>
@@ -76,7 +76,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
       <div class="timeline-content">
         <div class="timeline-badge future-badge">⏳ Prochainement</div>
         <h3 class="timeline-heading">Phase 2 : Bêta ouverte</h3>
-        <p class="timeline-date">T1 2026 (Après Phase 1)</p>
+        <p class="timeline-date">T1 2027 (Après la Phase 1)</p>
         <div class="timeline-details">
           <ul class="timeline-features">
             <li>📋 Élargissement à plus d'utilisateurs canadiens</li>
@@ -114,7 +114,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
       <div class="timeline-content">
         <div class="timeline-badge future-badge">🎯 Prévu</div>
         <h3 class="timeline-heading">Phase 3 : Lancement public</h3>
-        <p class="timeline-date">Février 2026</p>
+        <p class="timeline-date">Mi-2027</p>
         <div class="timeline-details">
           <ul class="timeline-features">
             <li>📋 Disponibilité générale via les magasins d'applications</li>
@@ -149,7 +149,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
       <div class="timeline-content">
         <div class="timeline-badge future-badge">🚀 Futur</div>
         <h3 class="timeline-heading">Phase 4 : Expansion des fonctionnalités</h3>
-        <p class="timeline-date">Mars 2026+</p>
+        <p class="timeline-date">Fin 2027+</p>
         <div class="timeline-details">
           <ul class="timeline-features">
             <li>📋 Nouvelles fonctionnalités basées sur les commentaires de la communauté</li>
@@ -182,7 +182,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
 
 ---
 
-## 🚀 **Phase actuelle : Bêta fermée (Octobre 2025)**
+## 🚀 **Phase actuelle : Bêta fermée (Décembre 2026)**
 
 ### **Ce qui se passe actuellement :**
 
@@ -207,7 +207,7 @@ Nous améliorons constamment 3mpwrApp en fonction de vos commentaires et des bes
 - Cryptage AES-256
 - Authentification biométrique
 - Architecture locale d'abord
-- Synchronisation BYOC (Apportez votre propre cloud)
+- Synchronisation BYOC (Apportez votre propre cloud) — prévue (pas encore dans la version actuelle)
 
 **Domaines de concentration des testeurs bêta :**
 1. Authentification et intégration (acceptation en 9 étapes)
@@ -300,17 +300,24 @@ Les 40 États restants seront ajoutés lors de l'expansion de 2026 :
 
 ## 📅 **Calendrier de lancement**
 
-### **Phase 1 : Tests bêta fermés** (Octobre - Décembre 2025) ✅ *COMPLÉTÉ !*
-- ✅ Testeurs bêta sélectionnés à travers le Canada
-- ✅ Tests et validation des fonctionnalités principales - 721 tests réussis
-- ✅ Corrections de bogues et optimisation de la performance - 0 erreurs
-- ✅ Validation de l'accessibilité avec de vrais utilisateurs - Conforme WCAG AAA
-- ✅ Audits de sécurité - Cryptage AES-256-GCM vérifié
-- ✅ Tests d'application des directives communautaires
-- ✅ **Première présentation de démonstration/introduction - SUCCÈS !** (12 déc. 2025)
-- ✅ **USA Lite lancé** pour les partisans américains
+### **Phase 1 (2025) : Fondations et première démonstration** ✅ *COMPLÉTÉ !*
+- ✅ Première présentation de démonstration avec le Thunder Bay & District Injured Workers Support Group
+- ✅ USA Lite lancé pour les partisans américains
+- ✅ Architecture centrale : Casier à preuves, Assistant lettres, suivi du bien-être
 
-### **Phase 2 : Bêta ouverte** (Décembre 2025 - Janvier 2026) 🔄 *Phase actuelle*
+### **Phase 1 (2026) : Bêta fermée** 🔄 *PHASE ACTUELLE — ACTIVE MAINTENANT*
+- ✅ Consolidation en production : 1 368 tests réussis sur 182 suites, TypeScript strict
+- ✅ Les 9 communautés couvertes — écrans Veterans, Autochtones et Aînés en ligne
+- ✅ Case Brain — reprise des appels sur l'appareil + entrevue des lacunes guidée
+- ✅ Calendrier des événements — plus de 49 événements vérifiés, visibilité de 30 jours
+- ✅ Bascule mode sombre + pages compatibles impression sur le site web
+- ✅ Tutoriels vidéo (5) avec sous-titres et transcriptions
+- ✅ Dette d'accessibilité du site 84 → 0 ; WCAG 2.2 AAA
+- ✅ APK Android installé sur les téléphones des testeurs ; web PWA en ligne à app.3mpwrapp.ca
+- 🔄 Pipeline de compilation iOS réparé (RN 0.86.3 + Xcode 26) — distribution TestFlight en attente de la correction d'installation des pods
+- 🔄 La rétroaction de la bêta fermée oriente la portée de la Phase 2
+
+### **Phase 2 : Bêta ouverte** (T1 2027) ⏳ *PROCHAINE*
 - 🔄 Élargissement à plus d'utilisateurs canadiens
 - 🔄 Inscriptions publiques acceptées
 - ✅ USA Lite disponible pour les partisans américains
@@ -318,7 +325,7 @@ Les 40 États restants seront ajoutés lors de l'expansion de 2026 :
 - 🔄 Raffinement et optimisation continus
 - 🔄 Croissance et engagement de la communauté
 
-### **Phase 3 : Lancement public** (Février 2026)
+### **Phase 3 : Lancement public** (Mi-2027)
 - Disponibilité générale via les magasins d'applications
 - Campagne marketing complète
 - Relations médias
@@ -326,7 +333,7 @@ Les 40 États restants seront ajoutés lors de l'expansion de 2026 :
 - Publication de la version 1.0
 - **Lancement complet aux États-Unis** avec fonctionnalités spécifiques aux États
 
-### **Phase 4 : Expansion des fonctionnalités** (Mars 2026+)
+### **Phase 4 : Expansion des fonctionnalités** (Fin 2027+)
 - Nouvelles fonctionnalités basées sur les commentaires de la communauté
 - Support linguistique supplémentaire
 - Personnalisation ML améliorée
