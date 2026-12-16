@@ -20,7 +20,7 @@ description: The app and website are structurally sound and ready for beta teste
 | Video tutorials | ✅ | 5 videos with captions, transcripts, audio descriptions |
 | E2E tests | ✅ | 11 Maestro flows + 13 Jest integration tests |
 | Deployment | ✅ | Website live on Cloudflare Pages |
-| Cross-ecosystem | ✅ | Strict 3mpwrapp / Abstract Emporium separation |
+| Cross-ecosystem | ✅ | Strengthening 3mpwrapp back end |
 
 ### 📱 What beta testers will be able to do
 

@@ -14,3 +14,9 @@ if git diff --cached --name-only | grep -qE '^(api/events\.json|events/index\.md
   node scripts/validate-events-data.mjs || exit 1
   node scripts/verify-events-render.mjs --source events/index.md --api api/events.json || exit 1
 fi
+
+# WHATSNEW FEED GATE: duplicate ids + ecosystem separation + schema (2026-12-15)
+if git diff --cached --name-only | grep -qE "^assets/data/whatsnew-2026\.json$"; then
+  echo "▶ Whatsnew feed gate..."
+  node scripts/validate-whatsnew.mjs || exit 1
+fi

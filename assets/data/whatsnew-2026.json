@@ -787,15 +787,6 @@
       "commitSha": "128b927"
     },
     {
-      "id": "wn-2026-10-01-missing-pages",
-      "title": "📂 Created 10 missing section landing pages",
-      "summary": "Added landing pages for news, updates, tutorials, WSIB, legislation, partnerships, human-rights, investigations, analytics, and RSS.",
-      "date": "2026-10-01T12:00:00-04:00",
-      "category": "feature",
-      "repo": "site",
-      "commitSha": "0d409f5"
-    },
-    {
       "id": "wn-2026-10-01-human-rights-revert",
       "title": "🛑 Reverted human-rights prose corruption; kept URL fix only",
       "summary": "A batch edit corrupted human-rights page prose. Reverted the corruption while preserving the URL fix.",

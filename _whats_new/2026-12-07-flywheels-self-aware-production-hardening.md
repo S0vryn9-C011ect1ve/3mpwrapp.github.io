@@ -39,7 +39,7 @@ Together with Injured Workers, Persons with Disabilities, Families, Public, Alli
 - **Feature count** — reconciled: Simple=12, Standard=35, Power=74 across app + website
 - **Video tutorials** — 5 videos on website with captions, transcripts, audio descriptions; button in app Help & Support
 - **E2E test flows** — 11 Maestro flows + 13 Jest integration tests
-- **Cross-ecosystem boundary** — strict 3mpwrapp / Abstract Emporium separation maintained
+- **Cross-ecosystem boundary** — strengthening 3mpwrapp back end and feed infrastructure maintained
 
 The app and website are structurally sound and ready for beta testers to stress test. Installable builds (Android APK via EAS, iOS via TestFlight) are the next step.
 
