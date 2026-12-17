@@ -1,8 +1,17 @@
 {
   "year": 2026,
   "version": "1.0",
-  "lastUpdated": "2026-12-16T14:00:00-05:00",
+  "lastUpdated": "2026-12-17T12:00:00-05:00",
   "entries": [
+    {
+      "id": "wn-2026-12-17-deadline-trap-table",
+      "title": "⏱️ Deadline Trap Table + 2026 Verified Landscape",
+      "summary": "New guide: every appeal window across WSIB, HRTO, ODSP, CPP-D, NIHB and VRAB in one table — plus a new verified-numbers page covering the Bill 105 outcome, employer rebates, AODA enforcement and the deeming pipeline.",
+      "date": "2026-12-17T12:00:00-05:00",
+      "category": "docs",
+      "repo": "app+website",
+      "commitSha": "pending"
+    },
     {
       "id": "wn-2026-12-16-bill-105-final",
       "title": "⚖️ Bill 105 final: enacted WITHOUT the WSIB changes — the 72-month lock-in survives",
