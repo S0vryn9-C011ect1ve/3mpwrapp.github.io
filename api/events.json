@@ -6934,5 +6934,58 @@
     "endDate": "2027-01-25",
     "updatedAt": "2026-12-17T20:34:51.271Z",
     "createdAt": "2026-12-17T20:34:51.271Z"
+  },
+  {
+    "id": "evw-20261217-04",
+    "title": "Day of Action: Keep Airports Public",
+    "description": "Ontario Federation of Labour day of action at Toronto Pearson International Airport — protest (Terminal 1 Departures) to keep airports public. Union day of action defending public services and public sector workers. Details and confirmation at the OFL events page.",
+    "date": "2026-12-21",
+    "location": "Toronto Pearson International Airport, Terminal 1 Departures, Mississauga, ON",
+    "category": "rally",
+    "tags": [
+      "injured-workers",
+      "public",
+      "allies",
+      "advocates"
+    ],
+    "userBases": [
+      "injured_workers",
+      "public",
+      "allies",
+      "advocates"
+    ],
+    "url": "https://ofl.ca/events/",
+    "source": "ofl.ca (Labour Movement Watch, 2026-12-17)",
+    "isVirtual": false,
+    "endDate": "2026-12-21",
+    "time": "13:00",
+    "updatedAt": "2026-12-17T20:57:28.705Z",
+    "createdAt": "2026-12-17T20:57:28.705Z"
+  },
+  {
+    "id": "evw-20261217-05",
+    "title": "Fight Ford Protest (London)",
+    "description": "London & District Labour Council protest against Ford government cuts — rally — 'Fight Ford' action at 580 Clarence Street, London, Ontario. Labour council rally defending public services, workers' rights and injured workers. Details and confirmation at the source link.",
+    "date": "2026-12-26",
+    "location": "580 Clarence Street, London, ON",
+    "category": "protest",
+    "tags": [
+      "injured-workers",
+      "public",
+      "allies",
+      "advocates"
+    ],
+    "userBases": [
+      "injured_workers",
+      "public",
+      "allies",
+      "advocates"
+    ],
+    "url": "https://londonlabour.ca/events/fight-ford-protest-2/",
+    "source": "londonlabour.ca (Labour Movement Watch, 2026-12-17)",
+    "isVirtual": false,
+    "endDate": "2026-12-26",
+    "updatedAt": "2026-12-17T20:57:28.705Z",
+    "createdAt": "2026-12-17T20:57:28.705Z"
   }
 ]
