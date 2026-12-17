@@ -6866,5 +6866,47 @@
     "time": "19:00",
     "updatedAt": "2026-12-16T23:21:11.730Z",
     "createdAt": "2026-12-16T23:21:11.730Z"
+  },
+  {
+    "id": "evw-20261217-01",
+    "title": "Know Your Rights: Permanent and Temporary Residents",
+    "description": "Know Your Rights: Permanent and Temporary Residents — via Eventbrite (verify details at source link).",
+    "date": "2026-12-17",
+    "location": "Africa Centre, Edmonton, AB",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/know-your-rights-permanent-and-temporary-residents-tickets-2005806200340",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-17",
+    "updatedAt": "2026-12-17T20:23:24.349Z",
+    "createdAt": "2026-12-17T20:23:24.349Z"
+  },
+  {
+    "id": "evw-20261217-02",
+    "title": "ASIST: Applied Suicide Intervention Skills  2 Day Training -  Spring 2027",
+    "description": "ASIST: Applied Suicide Intervention Skills  2 Day Training -  Spring 2027 — via Eventbrite (verify details at source link).",
+    "date": "2027-01-19",
+    "location": "Canadian Mental Health Association, Thunder Bay, ON",
+    "category": "workshop",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/asist-applied-suicide-intervention-skills-2-day-training-spring-2027-registration-1990328183174",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-19",
+    "updatedAt": "2026-12-17T20:23:24.349Z",
+    "createdAt": "2026-12-17T20:23:24.349Z"
   }
 ]
