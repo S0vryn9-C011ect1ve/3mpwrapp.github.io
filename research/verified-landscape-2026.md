@@ -106,6 +106,25 @@ the rebate account.</div>
   <tr><td>Claims by workers 63+ (age cutoff approaching)</td><td>4,430 (1994) → 16,784 (2024)</td><td>WSIB FOI via "Rights Don't Retire," Nov 2025</td></tr>
 </table>
 
+
+## 6. Every user base, verified numbers (2026)
+
+The story above is Ontario's workers' compensation system — but every community
+3mpwrapp serves has its own verified landscape. All figures primary-verified
+2026-12-17; advocacy-sourced figures are labeled.
+
+<div class="vl-cards">
+  <div class="vl-card"><strong>🏗️ Injured Workers</strong><br>85% net wage replacement (every measured province ≥ ON, NB pays more since 2024) · 63% win rate when WSIAT appeals are heard · $4B rebated to employers in 2025<div class="vl-src">WSIB/WSIAT/AWCBC + our corpus</div></div>
+  <div class="vl-card"><strong>🦽 Persons with Disabilities</strong><br>CDB max $204.20/mo vs PBO-estimated $14,356/yr poverty gap · 284,634 CDB recipients (Mar 2026) · ODSP single $1,436/mo · OW frozen at $733 since 2018<div class="vl-src">canada.ca, ESDC, PBO, ontario.ca</div></div>
+  <div class="vl-card"><strong>🌿 Indigenous Communities</strong><br>NIHB serves 983,461 clients, publishes no denial rate · Jordan's Principle: ~135,000 backlogged requests (Mar 2025); 2025 CHRT 8 reform ruling — Canada "cannot simply wait"<div class="vl-src">ISC, CHRT, Caring Society</div></div>
+  <div class="vl-card"><strong>👨‍👩‍👧 Families (Caregivers)</strong><br>EI caregiver benefits max $729/wk — chronic conditions alone don't qualify, only a new acute event · caregivers' out-of-pocket cost $758/mo avg (advocacy-sourced, OCO)<div class="vl-src">canada.ca, OCO</div></div>
+  <div class="vl-card"><strong>🎖️ Veterans</strong><br>36,491 disability applications pending; 11,116 past the 16-week standard (oldest file: April 2004) · S-255 service dogs bill at second reading<div class="vl-src">VAC, ACVA, LEGISinfo</div></div>
+  <div class="vl-card"><strong>👴 Seniors/Elders</strong><br>OAS + GIS single floor $1,901.40/mo · CPP-D converts at 65 to a lower retirement pension (avg −$378/mo) · Ontario LTC missed the 4-hour care target (3h49m — no penalty)<div class="vl-src">canada.ca, Ministry of LTC</div></div>
+  <div class="vl-card"><strong>🌐 Public</strong><br>77% of WSIAT outcomes cannot be determined from public records · 100% of BC WCAT outcomes unknown · ~1 in 5 Ontario workers have no WSIB coverage at all (advocacy figure)<div class="vl-src">our corpus + CUPE</div></div>
+  <div class="vl-card"><strong>🤝 Allies</strong><br>62% of Ontarians want the rebated denied-claims money spent on injured workers (poll) · the top-5 fix asks below are campaign-ready<div class="vl-src">CUPE/Abacus, Nov 2026</div></div>
+  <div class="vl-card"><strong>📣 Advocates</strong><br>UNCRPD reviewed Canada March 2025 (next window: ~2032 report cycle) · AODA: 43% of obligated organizations cannot even be identified; 0 of 423 complaints ever formally investigated<div class="vl-src">OHCHR, AG 2026</div></div>
+</div>
+
 ## What we are asking for
 
 1. Reinstatement + penalties payable to the worker when employers suppress claims
