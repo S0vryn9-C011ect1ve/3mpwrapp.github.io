@@ -6987,5 +6987,49 @@
     "endDate": "2026-12-26",
     "updatedAt": "2026-12-17T20:57:28.705Z",
     "createdAt": "2026-12-17T20:57:28.705Z"
+  },
+  {
+    "id": "evw-20261217-06",
+    "title": "Breaking the Ice: Explorers' Edge Regional Tourism Winter Summit",
+    "description": "Breaking the Ice: Explorers' Edge Regional Tourism Winter Summit — via Eventbrite (verify details at source link).",
+    "date": "2027-01-15",
+    "location": "1050 Paignton House Rd, Muskoka Lakes, ON",
+    "category": "conference",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/breaking-the-ice-explorers-edge-regional-tourism-winter-summit-tickets-2004962172831",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-15",
+    "updatedAt": "2026-12-17T22:40:11.748Z",
+    "createdAt": "2026-12-17T22:40:11.748Z"
+  },
+  {
+    "id": "evw-20261217-07",
+    "title": "Book Launch: Just Rights by Joel Bakan",
+    "description": "Book Launch: Just Rights by Joel Bakan — via Eventbrite (verify details at source link).",
+    "date": "2027-01-16",
+    "location": "Audreys Books Ltd, Edmonton, AB",
+    "category": "educational",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/book-launch-just-rights-by-joel-bakan-tickets-2007163642486",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-16",
+    "updatedAt": "2026-12-17T22:40:11.748Z",
+    "createdAt": "2026-12-17T22:40:11.748Z"
   }
 ]
