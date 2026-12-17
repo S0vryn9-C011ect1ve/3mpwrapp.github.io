@@ -6,8 +6,8 @@
     <atom:link href="https://3mpwrapp.pages.dev/feeds/curated.xml" rel="self" type="application/rss+xml" />
     <description>Daily curated news on disability rights, accessibility, and benefits across Canada</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:52:33 GMT</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 20:52:33 GMT</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:46:09 GMT</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 17:46:09 GMT</pubDate>
     <generator>3mpwr App Curator v2.0</generator>
     <image>
       <url>https://3mpwrapp.pages.dev/assets/images/logo.png</url>
@@ -23,8 +23,76 @@
       <title>The Disability Bulletin</title>
       <link>https://linktr.ee/thedisabilitybulletin</link>
       <guid isPermaLink="true">https://linktr.ee/thedisabilitybulletin</guid>
-      <description><![CDATA[Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.]]></description>
-      <pubDate>Wed, 16 Dec 2026 20:52:33 GMT</pubDate>
+      <description><![CDATA[The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:46:09 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Alberta is eroding municipal autonomy</title>
+      <link>https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/</link>
+      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/</guid>
+      <description><![CDATA[Alberta Premier Danielle Smith is giving renewed meaning to the cobwebbed constitutional view of municipalities as “creatures of the provinces.” Neither the Constitution Act, 1867, nor the Constitution Act, 1982, grant municipalities status as a separate order of government. The phrase was used in a ruling by the Supreme Court of Canada in a 1993 […]]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:22:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>The politics of potholes</title>
+      <link>https://policyoptions.irpp.org/2026/12/politics-of-potholes/</link>
+      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/12/politics-of-potholes/</guid>
+      <description><![CDATA[Potholes have long been an irritating and costly component of Canada’s urban landscape. They have a direct impact on the everyday lives of a city’s residents and are a compelling example of seemingly mundane issues that deserve much more attention from policy researchers. Potholes occur when water seeps into cracks in the pavement, expands as […]]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:29:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Time to say goodbye: Canada out of NATO</title>
+      <link>https://rabble.ca/politics/canadian-politics/time-to-say-goodbye-canada-out-of-nato/</link>
+      <guid isPermaLink="true">https://rabble.ca/politics/canadian-politics/time-to-say-goodbye-canada-out-of-nato/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:06:20 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Birders Are Flocking to See Victoria’s Big-Billed ‘Climate Refugees’</title>
+      <link>https://thetyee.ca/News/2026/12/17/Victoria-Birders-See-Brown-Pelicans-Seek-Food-Climate-Refugees/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/12/17/Victoria-Birders-See-Brown-Pelicans-Seek-Food-Climate-Refugees/</guid>
+      <description><![CDATA[California brown pelicans, walloped by El Niño, are seeking food in Canada.]]></description>
+      <pubDate>Thu, 17 Dec 2026 21:22:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>BCGEU Puts Back-to-Office Order Cost at $122 Million</title>
+      <link>https://thetyee.ca/News/2026/12/17/BCGEU-Estimates-Office-Return-Costs-Millions-More/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/12/17/BCGEU-Estimates-Office-Return-Costs-Millions-More/</guid>
+      <description><![CDATA[The government says it doesn’t know the cost, but is pressing ahead despite rising deficit.]]></description>
+      <pubDate>Thu, 17 Dec 2026 23:20:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Alberta Has Muzzled Its Universities. That Affects Everyone</title>
+      <link>https://thetyee.ca/Opinion/2026/12/17/Alberta-Government-Muzzling-Universities-Affects-Everyone/</link>
+      <guid isPermaLink="true">https://thetyee.ca/Opinion/2026/12/17/Alberta-Government-Muzzling-Universities-Affects-Everyone/</guid>
+      <description><![CDATA[Bill 38 requires boards to be neutral on ‘political, social or ideological matters,’ leaving academics more vulnerable.]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:10:00 GMT</pubDate>
+      <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Big news: rabble is joining Ricochet!</title>
+      <link>https://rabble.ca/general/big-news-rabble-is-joining-ricochet/</link>
+      <guid isPermaLink="true">https://rabble.ca/general/big-news-rabble-is-joining-ricochet/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:19 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
