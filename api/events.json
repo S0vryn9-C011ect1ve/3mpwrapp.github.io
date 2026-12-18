@@ -7031,5 +7031,35 @@
     "endDate": "2027-01-16",
     "updatedAt": "2026-12-17T22:40:11.748Z",
     "createdAt": "2026-12-17T22:40:11.748Z"
+  },
+  {
+    "id": "evw-20261217-08",
+    "title": "International Migrants Day - Community Action & Vigil, Toronto",
+    "description": "To commemorate International Migrants Day on Friday December 18th, join us at one or both of the following events: (1) Community action at 4:00-4:30pm, 55 University Avenue, Wellington meeting room 1F, Toronto. Follow the signs - we will have a brief get together prior to going to the monument. (2) Vigil from 6:30pm at the Chinese Railroad Workers Monument, 9 Blue Jays Way, Toronto (Ontario M5V3S2). This International Migrants Day commemoration stands with migrant workers and the workers who built the railroad. Organized by Chris Ramsaroop via public Facebook post - contact through the post link if interested in either event.",
+    "date": "2026-12-18",
+    "location": "55 University Ave (4pm action) & Chinese Railroad Workers Monument, 9 Blue Jays Way (6:30pm vigil), Toronto, ON",
+    "category": "vigil",
+    "tags": [
+      "families",
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "advocates",
+      "allies",
+      "public"
+    ],
+    "url": "https://www.facebook.com/share/p/1DeAKVXR5K/",
+    "source": "Facebook - Chris Ramsaroop (Lissa manual intake)",
+    "isVirtual": false,
+    "endDate": "2026-12-18",
+    "time": "16:00",
+    "imageUrl": "https://3mpwrapp.ca/assets/images/events/international-migrants-day-toronto-2026-12-18.jpg",
+    "imageAlt": "Both event posters: International Migrants Day, Friday December 18, 2026, Toronto - community action 4:00-4:30pm at 55 University Avenue, and vigil from 6:30pm at the Chinese Railroad Workers Monument, 9 Blue Jays Way.",
+    "province": "ON",
+    "updatedAt": "2026-12-18T04:17:24.854Z",
+    "createdAt": "2026-12-18T04:17:24.854Z"
   }
 ]
