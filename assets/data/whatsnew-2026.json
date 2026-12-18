@@ -1,8 +1,33 @@
 {
   "year": 2026,
   "version": "1.0",
-  "lastUpdated": "2026-12-17T12:00:00-05:00",
+  "lastUpdated": "2026-12-17T18:00:00-05:00",
   "entries": [
+    {
+      "id": "wn-2026-12-18-events-migrants-day",
+      "date": "2026-12-17T17:00:00-05:00",
+      "title": "International Migrants Day — Community Action & Vigil, Toronto",
+      "summary": "New event on the events calendar: Friday December 18 2026. Community action at 4:00-4:30pm at 55 University Avenue, Wellington room 1F, Toronto. Vigil from 6:30pm at the Chinese Railroad Workers Monument, 9 Blue Jays Way, Toronto M5V3S2. Both events commemorate International Migrants Day and stand with migrant workers. Poster image displayed on the event card.",
+      "category": "events",
+      "tags": [
+        "migrant-workers",
+        "advocacy",
+        " Toronto"
+      ],
+      "url": "https://www.facebook.com/share/p/1DeAKVXR5K/"
+    },
+    {
+      "id": "wn-2026-12-17-events-posters",
+      "date": "2026-12-17T18:00:00-05:00",
+      "title": "Events page now shows event posters",
+      "summary": "Events cards now display organizer poster images. Previously events had no poster images; the publisher upgrade now passes imageUrl and imageAlt through the publish pipeline, starting with the International Migrants Day event. Cards show composite flyers with event dates, times, and locations.",
+      "category": "infrastructure",
+      "tags": [
+        "events",
+        "poster",
+        "image display"
+      ]
+    },
     {
       "id": "wn-2026-12-17-deadline-trap-table",
       "title": "⏱️ Deadline Trap Table + 2026 Verified Landscape",
