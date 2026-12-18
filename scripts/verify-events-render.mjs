@@ -152,12 +152,21 @@ function expectedCounts(apiEvents, now) {
     return true;
   });
   const d = (e) => new Date(nd(e));
-  // 30-day archive grace mirrors events/index.md evtArchiveCutoff (2026-11-20):
-  // an event stays Upcoming until 30 days after its date, then archives.
-  const cutoff = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
+  // Archive rule (updated 2026-12-17 per Lissa): an event moves to the 📚 Event
+  // Archive as soon as its date passes — anything dated BEFORE today is archived.
+  // Events happening TODAY stay in Upcoming until the day is over. (Retires the
+  // 30-day archive grace added 2026-11-20.) Days are compared as YYYY-MM-DD
+  // string keys so UTC-midnight parsing of date-only strings can never shift an
+  // event across a day boundary.
+  function evtDateKey(ev) { return String((ev && (ev.dateISO || ev.date)) || '').slice(0, 10); }
+  function evtTodayKey(now) {
+    const d = new Date(now.getTime());
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  const todayKey = evtTodayKey(now);
   return {
-    upcoming: filtered.filter((e) => d(e) >= cutoff),
-    past: filtered.filter((e) => d(e) < cutoff),
+    upcoming: filtered.filter((e) => evtDateKey(e) >= todayKey),
+    past: filtered.filter((e) => evtDateKey(e) < todayKey),
   };
 }
 
@@ -308,9 +317,21 @@ async function loadEvents() {
     const box = document.getElementById('upcoming-events-list');
     const ev = data.events || [];
     const now = new Date();
-    const cutoff = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
-    const up = ev.filter(e => new Date(e.dateISO || e.date) >= cutoff);
-    const past = ev.filter(e => new Date(e.dateISO || e.date) < cutoff);
+    // Archive rule (updated 2026-12-17 per Lissa): an event moves to the 📚 Event
+    // Archive as soon as its date passes — anything dated BEFORE today is archived.
+    // Events happening TODAY stay in Upcoming until the day is over. (Retires the
+    // 30-day archive grace added 2026-11-20.) Days are compared as YYYY-MM-DD
+    // string keys so UTC-midnight parsing of date-only strings can never shift an
+    // event across a day boundary.
+    const todayKey = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+    const up = ev.filter(e => {
+      const k = String((e.dateISO || e.date) || '').slice(0, 10);
+      return k >= todayKey;
+    });
+    const past = ev.filter(e => {
+      const k = String((e.dateISO || e.date) || '').slice(0, 10);
+      return k < todayKey;
+    });
     document.getElementById('loading-indicator').style.display = 'none';
     document.getElementById('upcoming-count').textContent = up.length;
     box.innerHTML = up.length ? up.map(e => '<article class="event-card"><h3>' + e.title + '</h3></article>').join('') : '<div class="info-box">No Upcoming Events</div>';
