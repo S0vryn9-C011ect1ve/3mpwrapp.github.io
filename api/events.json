@@ -7061,5 +7061,97 @@
     "province": "ON",
     "updatedAt": "2026-12-18T04:17:24.854Z",
     "createdAt": "2026-12-18T04:17:24.854Z"
+  },
+  {
+    "id": "evw-20261218-01",
+    "title": "Burnaby Veteran Job Fair - Burnaby Career Fair",
+    "description": "Burnaby Veteran Job Fair - Burnaby Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-05",
+    "location": "Burnaby, Burnaby, BC",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/burnaby-veteran-job-fair-burnaby-career-fair-registration-2006847793774",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-05",
+    "province": "BC",
+    "updatedAt": "2026-12-18T19:28:44.311Z",
+    "createdAt": "2026-12-18T19:28:44.311Z"
+  },
+  {
+    "id": "evw-20261218-02",
+    "title": "Let's Talk Men's Mental Health – 8-Week Group Program",
+    "description": "Let's Talk Men's Mental Health – 8-Week Group Program — via Eventbrite (verify details at source link).",
+    "date": "2027-01-27",
+    "location": "340 Lemarchant Rd, St. John's, NL",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/lets-talk-mens-mental-health-8-week-group-program-tickets-2006920871351",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-03-17",
+    "province": "NL",
+    "updatedAt": "2026-12-18T19:28:44.311Z",
+    "createdAt": "2026-12-18T19:28:44.311Z"
+  },
+  {
+    "id": "evw-20261218-03",
+    "title": "Children's Autism Services of Edmonton 19th Annual Conference",
+    "description": "Children's Autism Services of Edmonton 19th Annual Conference — via Eventbrite (verify details at source link).",
+    "date": "2027-01-27",
+    "location": "Fantasyland Hotel, Edmonton, AB",
+    "category": "conference",
+    "tags": [
+      "public",
+      "families"
+    ],
+    "userBases": [
+      "public",
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/childrens-autism-services-of-edmonton-19th-annual-conference-tickets-1994606810664",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-29",
+    "province": "AB",
+    "updatedAt": "2026-12-18T19:28:44.311Z",
+    "createdAt": "2026-12-18T19:28:44.311Z"
+  },
+  {
+    "id": "evw-20261218-04",
+    "title": "Empowering Independent Aging & Supporting Caregivers – Free Series",
+    "description": "Empowering Independent Aging & Supporting Caregivers – Free Series — via Eventbrite (verify details at source link).",
+    "date": "2027-01-30",
+    "location": "112 Spring Garden Ave, Toronto, ON",
+    "category": "info-session",
+    "tags": [
+      "seniors",
+      "public",
+      "families"
+    ],
+    "userBases": [
+      "seniors",
+      "public",
+      "families"
+    ],
+    "url": "https://www.eventbrite.ca/e/empowering-independent-aging-supporting-caregivers-free-series-tickets-2006081156742",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-30",
+    "province": "ON",
+    "updatedAt": "2026-12-18T19:28:44.311Z",
+    "createdAt": "2026-12-18T19:28:44.311Z"
   }
 ]
