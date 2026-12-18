@@ -7153,5 +7153,141 @@
     "province": "ON",
     "updatedAt": "2026-12-18T19:28:44.311Z",
     "createdAt": "2026-12-18T19:28:44.311Z"
+  },
+  {
+    "id": "evw-20261218-05",
+    "title": "MESSDOM: An Anti-Perfectionist Art Workshop (All Levels Welcome)",
+    "description": "MESSDOM: An Anti-Perfectionist Art Workshop (All Levels Welcome) — via Eventbrite (verify details at source link).",
+    "date": "2026-12-21",
+    "location": "415 King St W, Toronto, ON",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.com/e/messdom-an-anti-perfectionist-art-workshop-all-levels-welcome-tickets-2007045043754",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-21",
+    "province": "ON",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
+  },
+  {
+    "id": "evw-20261218-06",
+    "title": "ACTION+ Youth Summit – Ottawa 2027",
+    "description": "ACTION+ Youth Summit – Ottawa 2027 — via Eventbrite (verify details at source link).",
+    "date": "2027-01-09",
+    "location": "Service Ottawa Ben Franklin Place Client Service Centre, Ottawa, ON",
+    "category": "conference",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/action-youth-summit-ottawa-2027-tickets-2004967325242",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-09",
+    "province": "ON",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
+  },
+  {
+    "id": "evw-20261218-07",
+    "title": "Conversation Cafe: Advocating for Disability Accessibility - What Works?",
+    "description": "Conversation Cafe: Advocating for Disability Accessibility - What Works? — via Eventbrite (verify details at source link).",
+    "date": "2027-01-20",
+    "location": "187 A King St W, Kingston, ON",
+    "category": "info-session",
+    "tags": [
+      "persons-with-disabilities",
+      "advocates"
+    ],
+    "userBases": [
+      "persons_with_disabilities",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/conversation-cafe-advocating-for-disability-accessibility-what-works-tickets-2007304103609",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-20",
+    "province": "ON",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
+  },
+  {
+    "id": "evw-20261218-08",
+    "title": "Reconciliation Yorkton  - Treaty Learning Journey: Let's Talk Truth",
+    "description": "Reconciliation Yorkton  - Treaty Learning Journey: Let's Talk Truth — via Eventbrite (verify details at source link).",
+    "date": "2027-01-21",
+    "location": "Westview United Church, Yorkton, SK",
+    "category": "educational",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.com/e/reconciliation-yorkton-treaty-learning-journey-lets-talk-truth-registration-2003471231385",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-22",
+    "province": "SK",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
+  },
+  {
+    "id": "evw-20261218-09",
+    "title": "Fearlessness - Jaguar Fire Ceremony",
+    "description": "Fearlessness - Jaguar Fire Ceremony — via Eventbrite (verify details at source link).",
+    "date": "2027-01-21",
+    "location": "Sun Rivers area - shared after ticket purchase, Kamloops, BC",
+    "category": "info-session",
+    "tags": [
+      "indigenous",
+      "advocates"
+    ],
+    "userBases": [
+      "indigenous",
+      "advocates"
+    ],
+    "url": "https://www.eventbrite.ca/e/fearlessness-jaguar-fire-ceremony-tickets-2003975917916",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-21",
+    "province": "BC",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
+  },
+  {
+    "id": "evw-20261218-10",
+    "title": "Men's Health & Spiritual Wellness Day",
+    "description": "Men's Health & Spiritual Wellness Day — via Eventbrite (verify details at source link).",
+    "date": "2027-01-23",
+    "location": "ISKCON Montreal: Centre Hare Krishna, Montréal, QC",
+    "category": "health-awareness",
+    "tags": [
+      "public"
+    ],
+    "userBases": [
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/mens-health-spiritual-wellness-day-tickets-2005651012168",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-23",
+    "province": "QC",
+    "updatedAt": "2026-12-18T22:59:11.554Z",
+    "createdAt": "2026-12-18T22:59:11.554Z"
   }
 ]
