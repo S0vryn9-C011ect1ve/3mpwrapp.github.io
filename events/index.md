@@ -383,16 +383,22 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
     Object.keys(cats).sort((a,b)=>evtfCatLabel(a).localeCompare(evtfCatLabel(b))).forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = evtfCatLabel(c) + ' (' + cats[c] + ')'; catSel.appendChild(o); });
     ['injured-workers','disabled','indigenous','families','veterans','seniors','public','allies','advocates'].filter(b=>bases[b]).forEach(b => { const o = document.createElement('option'); o.value = b; o.textContent = evtfBaseLabel(b) + ' (' + bases[b] + ')'; baseSel.appendChild(o); });
   }
-  // 30-day archive grace (added 2026-11-20): an event stays in "Upcoming" for
-  // 30 days after its date passes before moving to the 📚 Event Archive. Keeps
-  // recent events visible for folks who need extra time to plan, attend, or catch up.
-  const EVT_ARCHIVE_GRACE_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
-  function evtArchiveCutoff(now) { return new Date(now.getTime() - EVT_ARCHIVE_GRACE_MS); }
+  // Archive rule (updated 2026-12-17 per Lissa): an event moves to the 📚 Event
+  // Archive as soon as its date passes — anything dated BEFORE today is archived.
+  // Events happening TODAY stay in Upcoming until the day is over. (Retires the
+  // 30-day archive grace added 2026-11-20.) Days are compared as YYYY-MM-DD
+  // string keys so UTC-midnight parsing of date-only strings can never shift an
+  // event across a day boundary.
+  function evtDateKey(ev) { return String((ev && (ev.dateISO || ev.date)) || '').slice(0, 10); }
+  function evtTodayKey(now) {
+    const d = new Date(now.getTime());
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
   function evtfApply(events, now) {
     const f = evtfReadFilters();
-    const cutoff = evtArchiveCutoff(now);
-    const upcoming = evtfSort(events.filter(e => new Date(e.date) >= cutoff && evtfMatches(e, f)), f.sort);
-    const past = evtfSort(events.filter(e => new Date(e.date) < cutoff && evtfMatches(e, f)), 'date-desc');
+    const todayKey = evtTodayKey(now);
+    const upcoming = evtfSort(events.filter(e => evtDateKey(e) >= todayKey && evtfMatches(e, f)), f.sort);
+    const past = evtfSort(events.filter(e => evtDateKey(e) < todayKey && evtfMatches(e, f)), 'date-desc');
     const upEl = document.getElementById('upcoming-events-list');
     const pastEl = document.getElementById('past-events-list');
     const pastSec = document.getElementById('past-events');
@@ -426,7 +432,7 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
     const eventDate = new Date(dateString);
     const sevenDaysFromNow = new Date(now.getTime() + 7 * 24 * 60 * 60 * 1000);
     const isHappeningSoon = eventDate >= now && eventDate <= sevenDaysFromNow;
-    const isPast = eventDate < now;
+    const isPast = evtDateKey(event) < evtTodayKey(now);
     
     // Pre-calculate formatted date (pass event to check if all-day)
     const formattedDate = formatDate(dateString, event);
@@ -649,10 +655,10 @@ image_alt: "3mpwrApp Events - Accessible community gatherings and workshops"
       // Sort events by date
       communityEvents.sort((a, b) => new Date(a.date) - new Date(b.date));
       
-      // Separate upcoming/current and past events (30-day archive grace — see evtArchiveCutoff)
-      const archiveCutoff = evtArchiveCutoff(now);
-      const upcomingEvents = communityEvents.filter(event => new Date(event.date) >= archiveCutoff);
-      const pastEvents = communityEvents.filter(event => new Date(event.date) < archiveCutoff);
+      // Separate upcoming/current and past events (archive rule: dated before today → 📚 archive)
+      const todayKey = evtTodayKey(now);
+      const upcomingEvents = communityEvents.filter(event => evtDateKey(event) >= todayKey);
+      const pastEvents = communityEvents.filter(event => evtDateKey(event) < todayKey);
       
       console.log(`📅 ${upcomingEvents.length} upcoming/current, ${pastEvents.length} past events (holidays/awareness days filtered out)`);
       
