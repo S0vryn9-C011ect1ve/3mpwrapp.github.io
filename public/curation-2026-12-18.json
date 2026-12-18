@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T17:29:46.323Z",
+  "count": 4,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-18T17:29:46.320Z"
+    },
+    {
+      "title": "Canada’s flu vaccination goal is getting old. So are we.",
+      "link": "https://policyoptions.irpp.org/2026/12/flu-vaccination-older-adults/",
+      "description": "In 2001, Canada set a goal of vaccinating at least 80 per cent (Page 19) of adults 65 and older against influenza each season. Yet, 25 years later, we are falling short of this goal. Only 64 per cent of older adults reported receiving the vaccine during the 2025-26 flu season. Influenza can lead to […]",
+      "score": 14.4,
+      "pubDate": "Fri, 18 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "title": "Europe is a trade partner for Canada, not a trade saviour",
+      "link": "https://policyoptions.irpp.org/2026/12/europe-trade-diversification/",
+      "description": "Prime Minister Mark Carney is betting that the European Union (EU) can be Canada’s trade partner of choice as it diversifies away from the United States. However, today’s Europe is a puzzle, lacking cohesion when it is most needed. With U.S. President Donald Trump imposing unilateral tariffs on multiple countries while abandoning Ukraine, undermining NATO […]",
+      "score": 10.5,
+      "pubDate": "Wed, 09 Dec 2026 11:32:00 +0000"
+    },
+    {
+      "title": "BC Won’t Win with Adversarial Court Arguments",
+      "link": "https://thetyee.ca/Analysis/2026/12/18/BC-Adversarial-Court-Arguments/",
+      "description": "Attorney General Caroline Elliott has repealed guidance on making litigation more respectful of Indigenous human rights.",
+      "score": 8,
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 +0000"
+    }
+  ]
+}
