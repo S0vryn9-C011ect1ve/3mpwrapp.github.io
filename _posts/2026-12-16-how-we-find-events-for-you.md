@@ -38,9 +38,12 @@ Here's the part that makes our calendar different: **most of what the scan finds
 
 Today's scan alone **blocked 67 candidates** — recreational events, generic commercial listings, anything that isn't for the people 3mpwrapp exists for. Across the past week, that's hundreds of events we looked at so you don't have to.
 
-What survives the gate? Things like:
+What survives the gate? Everything on the calendar pertains to **our nine user bases** — injured workers, persons with disabilities, Indigenous communities, families, veterans, seniors, allies, advocates, and the general public. That means social justice actions, workshops, rallies, information sessions, and everything in between. Things like:
 
 - 💼 **Economic access** — veteran and injured-worker job fairs across five cities
+- 📢 **Social justice & rallies** — days of action, protests, and rallies where our communities show up together
+- 🛠️ **Workshops & training** — practical skills, rights education, wellness tools
+- ℹ️ **Information sessions** — benefits, appeals, programs, and services explained in plain language
 - 💜 **Mental health** — cafés, wellness days, peer support groups
 - 🗣️ **French-language community** — Café de l'amitié, because accessibility includes language
 - 🎗️ **Fundraisers for disability services** — like a holiday gala supporting Meta Centre
