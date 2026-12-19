@@ -29,6 +29,8 @@ For Lissa Beaulieu, this isn't just outreach — it's her own story. She came to
 
 > *"Wonderful sessions. I'm very grateful for everyone at TBDIWSG."* — Lissa Beaulieu
 
+*This journey — from injured worker needing WSIB help to board member running Tuesday information sessions — is exactly why this calendar exists: to serve all nine communities we exist for, so no one has to search alone.*
+
 If you're an injured worker in Thunder Bay or Northwestern Ontario, start where this calendar started: [thunderbayinjuredworkers.com](https://thunderbayinjuredworkers.com)
 
 ## 🔍 Step 1: Every day, we scan
