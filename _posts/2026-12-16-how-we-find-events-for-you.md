@@ -85,6 +85,23 @@ These are live on [the calendar](/events/) right now:
 
 Dates and details are on [the events page](/events/) — and in the app calendar.
 
+## 🌱 Where this calendar started: TBDIWSG
+
+Before this calendar had hundreds of events, it had one organization. The first events we ever featured were **Thunder Bay & District Injured Workers Support Group (TBDIWSG)** Tuesday information sessions and public meetings — the gatherings where injured workers learn their rights, hear from experts, and realize they're not alone.
+
+For Lissa Beaulieu, this isn't just outreach — it's her own story. She came to TBDIWSG the way so many do: **as an injured worker, needing help with her workplace injuries and the WSIB process**. The support she found there changed what was possible. Today she serves on the **TBDIWSG board**, and those Tuesday information sessions and public meetings are still the heart of this calendar.
+
+**The Tuesday Information Sessions — open to every injured worker, wherever you are:**
+
+- **Every Tuesday, 10 AM – 12 PM EST, via Zoom** (September to June — paused over the holidays and for the summer)
+- A **special guest speaker every week**, from a wide variety of angles — legal clinics, union leaders, researchers, occupational health experts, peer-support programs — sessions filled with wisdom, lived experience, and practical help
+- **Free to join**: email **tbiwsg@gmail.com** to sign up
+- Full schedule and past speakers: [thunderbayinjuredworkers.com/tuesday-events](https://thunderbayinjuredworkers.com/tuesday-events/)
+
+> *"Wonderful sessions. I'm very grateful for everyone at TBDIWSG."* — Lissa Beaulieu
+
+If you're an injured worker in Thunder Bay or Northwestern Ontario, start where this calendar started: [thunderbayinjuredworkers.com](https://thunderbayinjuredworkers.com)
+
 ## 🧭 Why we do it this way
 
 For someone managing limited energy, limited transport, or limited spoons, finding the *right* event — nearby, accessible, actually relevant — can be the difference between isolation and connection.
