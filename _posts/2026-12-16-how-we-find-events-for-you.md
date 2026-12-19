@@ -14,6 +14,23 @@ If you've visited [3mpwrapp.ca/events](/events/), you've seen it: workshops, job
 
 Today we're opening it up, because transparency isn't just a word in our mission — it's how we build.
 
+## 🌱 Where this calendar started: TBDIWSG
+
+Before this calendar had hundreds of events, it had one organization. The first events we ever featured were **Thunder Bay & District Injured Workers Support Group (TBDIWSG)** Tuesday information sessions and public meetings — the gatherings where injured workers learn their rights, hear from experts, and realize they're not alone.
+
+For Lissa Beaulieu, this isn't just outreach — it's her own story. She came to TBDIWSG the way so many do: **as an injured worker, needing help with her workplace injuries and the WSIB process**. The support she found there changed what was possible. Today she serves on the **TBDIWSG board**, and those Tuesday information sessions and public meetings are still the heart of this calendar.
+
+**The Tuesday Information Sessions — open to every injured worker, wherever you are:**
+
+- **Every Tuesday, 10 AM – 12 PM EST, via Zoom** (September to June — paused over the holidays and for the summer)
+- A **special guest speaker every week**, from a wide variety of angles — legal clinics, union leaders, researchers, occupational health experts, peer-support programs — sessions filled with wisdom, lived experience, and practical help
+- **Free to join**: email **tbiwsg@gmail.com** to sign up
+- Full schedule and past speakers: [thunderbayinjuredworkers.com/tuesday-events](https://thunderbayinjuredworkers.com/tuesday-events/)
+
+> *"Wonderful sessions. I'm very grateful for everyone at TBDIWSG."* — Lissa Beaulieu
+
+If you're an injured worker in Thunder Bay or Northwestern Ontario, start where this calendar started: [thunderbayinjuredworkers.com](https://thunderbayinjuredworkers.com)
+
 ## 🔍 Step 1: Every day, we scan
 
 Every single day, an automated watch scans public event listings across Canada — Eventbrite, community boards, organizer pages. It doesn't sleep, doesn't get tired, and doesn't care if it's a holiday. Its whole job is to find things happening near you that might matter to you.
@@ -84,23 +101,6 @@ These are live on [the calendar](/events/) right now:
 - **Phoenix Rising — A Mental Health Day** — January 20
 
 Dates and details are on [the events page](/events/) — and in the app calendar.
-
-## 🌱 Where this calendar started: TBDIWSG
-
-Before this calendar had hundreds of events, it had one organization. The first events we ever featured were **Thunder Bay & District Injured Workers Support Group (TBDIWSG)** Tuesday information sessions and public meetings — the gatherings where injured workers learn their rights, hear from experts, and realize they're not alone.
-
-For Lissa Beaulieu, this isn't just outreach — it's her own story. She came to TBDIWSG the way so many do: **as an injured worker, needing help with her workplace injuries and the WSIB process**. The support she found there changed what was possible. Today she serves on the **TBDIWSG board**, and those Tuesday information sessions and public meetings are still the heart of this calendar.
-
-**The Tuesday Information Sessions — open to every injured worker, wherever you are:**
-
-- **Every Tuesday, 10 AM – 12 PM EST, via Zoom** (September to June — paused over the holidays and for the summer)
-- A **special guest speaker every week**, from a wide variety of angles — legal clinics, union leaders, researchers, occupational health experts, peer-support programs — sessions filled with wisdom, lived experience, and practical help
-- **Free to join**: email **tbiwsg@gmail.com** to sign up
-- Full schedule and past speakers: [thunderbayinjuredworkers.com/tuesday-events](https://thunderbayinjuredworkers.com/tuesday-events/)
-
-> *"Wonderful sessions. I'm very grateful for everyone at TBDIWSG."* — Lissa Beaulieu
-
-If you're an injured worker in Thunder Bay or Northwestern Ontario, start where this calendar started: [thunderbayinjuredworkers.com](https://thunderbayinjuredworkers.com)
 
 ## 🧭 Why we do it this way
 
