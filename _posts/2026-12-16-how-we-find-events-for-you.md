@@ -18,7 +18,19 @@ Today we're opening it up, because transparency isn't just a word in our mission
 
 Every single day, an automated watch scans public event listings across Canada — Eventbrite, community boards, organizer pages. It doesn't sleep, doesn't get tired, and doesn't care if it's a holiday. Its whole job is to find things happening near you that might matter to you.
 
+**Update (December 18): the labour movement just joined the scan.** See below.
+
 **Today (December 16), it delivered 1 new candidate for review.** Yesterday it was five. Over the past week: rallies, French-language community gatherings, and veteran job fairs from Vancouver to Ottawa.
+
+### 🆕 New this week: the labour movement joined the scan
+
+For injured workers, the fight for safer workplaces usually runs through organized labour — so starting this week, the daily watch also reads the **labour movement itself**. Every morning, the scan now covers:
+
+- The **Canadian Labour Congress** and the **provincial federations of labour** — British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, Québec, New Brunswick, Nova Scotia, PEI, and Newfoundland & Labrador
+- **Local labour councils** — London & District, Durham, Thunder Bay & District
+- Union meetings, rallies, picket lines, contract campaigns, and worker actions in every province
+
+First labour event through the pipeline and live on the calendar right now: the **Fight Ford Protest in London** on December 26. When workers gather, our communities should know about it.
 
 ## 🚪 Step 2: The mission gate
 
@@ -51,7 +63,7 @@ Nothing goes live without **Lissa Beaulieu, 3mpwrapp's founder, reviewing it per
 
 ## 📱 Step 5: Live everywhere, same day
 
-Approved events publish to [3mpwrapp.ca/events](/events/) and flow into the app calendar automatically — **same feed, same day, both surfaces**. Events stay in *Upcoming* for 30 days after they happen before moving to the Archive, so you won't miss one that just passed.
+Approved events publish to [3mpwrapp.ca/events](/events/) and flow into the app calendar automatically — **same feed, same day, both surfaces**. Events stay in *Upcoming* through the day they happen, then move to the Archive automatically — the calendar always shows what's current.
 
 The events page itself is built to the same accessibility bar as everything we make: **WCAG 2.2 AAA**, screen-reader tested, keyboard navigable, high-contrast ready.
 
