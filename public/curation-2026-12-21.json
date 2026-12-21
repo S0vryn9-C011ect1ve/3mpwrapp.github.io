@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T20:54:09.243Z",
+  "count": 4,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-21T20:54:09.240Z"
+    },
+    {
+      "title": "Canada’s deportation machine is looking more and more like ICE",
+      "link": "https://rabble.ca/politics/canadian-politics/canadas-deportation-machine-is-looking-more-and-more-like-ice/",
+      "description": "",
+      "score": 10.5,
+      "pubDate": "Mon, 21 Dec 2026 19:22:56 +0000"
+    },
+    {
+      "title": "Questions Mount about Alberta Government’s Massive Data Breach",
+      "link": "https://thetyee.ca/Opinion/2026/12/21/Alberta-Data-Breach-Questions-Mount/",
+      "description": "Some 350,000 people had their personal information stolen. Danielle Smith is offering limited help.",
+      "score": 9.5,
+      "pubDate": "Mon, 21 Dec 2026 20:25:00 +0000"
+    },
+    {
+      "title": "Alberta government admits 350,000 citizens or more may have had their personal data stolen",
+      "link": "https://rabble.ca/general/alberta-government-admits-350000-citizens-or-more-may-have-had-their-personal-data-stolen/",
+      "description": "",
+      "score": 8.5,
+      "pubDate": "Mon, 21 Dec 2026 20:26:58 +0000"
+    }
+  ]
+}

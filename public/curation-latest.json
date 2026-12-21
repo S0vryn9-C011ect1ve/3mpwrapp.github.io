@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "timestamp": "2026-12-20T16:59:17.408Z",
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T20:54:09.243Z",
   "count": 4,
   "minScore": 3.5,
   "items": [
@@ -9,28 +9,28 @@
       "link": "https://linktr.ee/thedisabilitybulletin",
       "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
       "score": 10,
-      "pubDate": "2026-12-20T16:59:17.404Z"
+      "pubDate": "2026-12-21T20:54:09.240Z"
     },
     {
-      "title": "Canada built the market and Australia signed the deal. The cost of standing still",
-      "link": "https://policyoptions.irpp.org/2026/12/lentil-trade-agreement/",
-      "description": "Canada and India recently agreed to conclude negotiations on a comprehensive economic partnership agreement by the end of 2026. Canada aims to double its two-way trade with India to $70 billion by 2030. Agriculture shows most clearly what is at stake. Canadian farmers sell large volumes to India, but they do so in the face […]",
-      "score": 18.2,
-      "pubDate": "Fri, 04 Dec 2026 11:30:00 +0000"
+      "title": "Canada’s deportation machine is looking more and more like ICE",
+      "link": "https://rabble.ca/politics/canadian-politics/canadas-deportation-machine-is-looking-more-and-more-like-ice/",
+      "description": "",
+      "score": 10.5,
+      "pubDate": "Mon, 21 Dec 2026 19:22:56 +0000"
     },
     {
-      "title": "Canadians’ health data should serve more than a bottom line",
-      "link": "https://policyoptions.irpp.org/2026/12/bill-c-36-health-data-privacy/",
-      "description": "A trip to your doctor can be a profoundly intimate matter. Getting the right care at the right moment often means revealing your life's most private details. What if your medical team was not the only people with access to that information? What if those details were being put to use or even sold without […]",
-      "score": 9.9,
-      "pubDate": "Fri, 11 Dec 2026 11:30:00 +0000"
+      "title": "Questions Mount about Alberta Government’s Massive Data Breach",
+      "link": "https://thetyee.ca/Opinion/2026/12/21/Alberta-Data-Breach-Questions-Mount/",
+      "description": "Some 350,000 people had their personal information stolen. Danielle Smith is offering limited help.",
+      "score": 9.5,
+      "pubDate": "Mon, 21 Dec 2026 20:25:00 +0000"
     },
     {
-      "title": "Why more childcare spaces aren’t solving Quebec’s access problem",
-      "link": "https://policyoptions.irpp.org/2026/12/quebec-childcare-access/",
-      "description": "(Version française disponible ici) Nearly three decades after the introduction of its childcare policy, Quebec faces a puzzling situation: despite an increase in the number of childcare spaces and a decline in the number of young children, a growing proportion of parents report difficulty finding childcare. Could part of the problem lie in a mismatch […]",
-      "score": 8.9,
-      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000"
+      "title": "Alberta government admits 350,000 citizens or more may have had their personal data stolen",
+      "link": "https://rabble.ca/general/alberta-government-admits-350000-citizens-or-more-may-have-had-their-personal-data-stolen/",
+      "description": "",
+      "score": 8.5,
+      "pubDate": "Mon, 21 Dec 2026 20:26:58 +0000"
     }
   ]
 }
