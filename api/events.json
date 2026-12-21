@@ -7450,5 +7450,97 @@
     "province": "ON",
     "updatedAt": "2026-12-21T18:12:18.950Z",
     "createdAt": "2026-12-21T18:12:18.950Z"
+  },
+  {
+    "id": "evw-20261221-03",
+    "title": "Visionaries of Impact: A Year-End Dinner with Human Appeal Canada",
+    "description": "Visionaries of Impact: A Year-End Dinner with Human Appeal Canada — via Eventbrite (verify details at source link).",
+    "date": "2026-12-21",
+    "location": "3545 Odyssey Dr, Mississauga, ON",
+    "category": "info-session",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.ca/e/visionaries-of-impact-a-year-end-dinner-with-human-appeal-canada-tickets-2005517276160",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2026-12-21",
+    "province": "ON",
+    "updatedAt": "2026-12-21T22:32:36.168Z",
+    "createdAt": "2026-12-21T22:32:36.168Z"
+  },
+  {
+    "id": "evw-20261221-04",
+    "title": "Youth Animation Drop-in (ages 13–17)",
+    "description": "Youth Animation Drop-in (ages 13–17) — via Eventbrite (verify details at source link).",
+    "date": "2027-01-04",
+    "location": "Art Flow Gallery & Studio, Ottawa, ON",
+    "category": "support",
+    "tags": [
+      "families",
+      "public"
+    ],
+    "userBases": [
+      "families",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/youth-animation-drop-in-ages-1317-tickets-2005520546943",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-04",
+    "province": "ON",
+    "updatedAt": "2026-12-21T22:32:36.168Z",
+    "createdAt": "2026-12-21T22:32:36.168Z"
+  },
+  {
+    "id": "evw-20261221-05",
+    "title": "Aging Forward: Building Health & Embracing Change",
+    "description": "Aging Forward: Building Health & Embracing Change — via Eventbrite (verify details at source link).",
+    "date": "2027-01-06",
+    "location": "Brain Injury Society Of Toronto (BIST), Toronto, ON",
+    "category": "health-awareness",
+    "tags": [
+      "seniors",
+      "public"
+    ],
+    "userBases": [
+      "seniors",
+      "public"
+    ],
+    "url": "https://www.eventbrite.ca/e/aging-forward-building-health-embracing-change-tickets-2007675610797",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-06",
+    "province": "ON",
+    "updatedAt": "2026-12-21T22:32:36.168Z",
+    "createdAt": "2026-12-21T22:32:36.168Z"
+  },
+  {
+    "id": "evw-20261221-06",
+    "title": "Burlington Veteran Job Fair - Burlington Career Fair",
+    "description": "Burlington Veteran Job Fair - Burlington Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-07",
+    "location": "Burlington, Burlington, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/burlington-veteran-job-fair-burlington-career-fair-registration-2006340984895",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-07",
+    "province": "ON",
+    "updatedAt": "2026-12-21T22:32:36.168Z",
+    "createdAt": "2026-12-21T22:32:36.168Z"
   }
 ]
