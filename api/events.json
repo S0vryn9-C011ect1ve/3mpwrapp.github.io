@@ -7404,5 +7404,51 @@
     "province": "ON",
     "updatedAt": "2026-12-19T21:08:47.414Z",
     "createdAt": "2026-12-19T21:08:47.414Z"
+  },
+  {
+    "id": "evw-20261221-01",
+    "title": "Barrie Veteran Job Fair - Barrie Career Fair",
+    "description": "Barrie Veteran Job Fair - Barrie Career Fair — via Eventbrite (verify details at source link).",
+    "date": "2027-01-05",
+    "location": "Barrie, Barrie, ON",
+    "category": "public-event",
+    "tags": [
+      "veterans",
+      "public"
+    ],
+    "userBases": [
+      "veterans",
+      "public"
+    ],
+    "url": "https://www.eventbrite.com/e/barrie-veteran-job-fair-barrie-career-fair-registration-2006848117743",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-05",
+    "province": "ON",
+    "updatedAt": "2026-12-21T18:12:18.950Z",
+    "createdAt": "2026-12-21T18:12:18.950Z"
+  },
+  {
+    "id": "evw-20261221-02",
+    "title": "Transformative Justice Workshop + Dinner",
+    "description": "Transformative Justice Workshop + Dinner — via Eventbrite (verify details at source link).",
+    "date": "2027-01-20",
+    "location": "Plaza Building Brock University, St. Catharines, ON",
+    "category": "workshop",
+    "tags": [
+      "advocates",
+      "allies"
+    ],
+    "userBases": [
+      "advocates",
+      "allies"
+    ],
+    "url": "https://www.eventbrite.com/e/transformative-justice-workshop-dinner-tickets-2004673614746",
+    "source": "eventbrite.ca",
+    "isVirtual": false,
+    "endDate": "2027-01-20",
+    "province": "ON",
+    "updatedAt": "2026-12-21T18:12:18.950Z",
+    "createdAt": "2026-12-21T18:12:18.950Z"
   }
 ]
