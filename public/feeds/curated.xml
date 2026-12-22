@@ -6,8 +6,8 @@
     <atom:link href="https://3mpwrapp.pages.dev/feeds/curated.xml" rel="self" type="application/rss+xml" />
     <description>Daily curated news on disability rights, accessibility, and benefits across Canada</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:54:09 GMT</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 20:54:09 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:54:29 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 18:54:29 GMT</pubDate>
     <generator>3mpwr App Curator v2.0</generator>
     <image>
       <url>https://3mpwrapp.pages.dev/assets/images/logo.png</url>
@@ -24,36 +24,56 @@
       <link>https://linktr.ee/thedisabilitybulletin</link>
       <guid isPermaLink="true">https://linktr.ee/thedisabilitybulletin</guid>
       <description><![CDATA[Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.]]></description>
-      <pubDate>Mon, 21 Dec 2026 20:54:09 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:54:29 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Canada’s deportation machine is looking more and more like ICE</title>
-      <link>https://rabble.ca/politics/canadian-politics/canadas-deportation-machine-is-looking-more-and-more-like-ice/</link>
-      <guid isPermaLink="true">https://rabble.ca/politics/canadian-politics/canadas-deportation-machine-is-looking-more-and-more-like-ice/</guid>
-      <pubDate>Mon, 21 Dec 2026 19:22:56 GMT</pubDate>
+      <title>Canada can help strengthen democracy in the Western Balkans</title>
+      <link>https://policyoptions.irpp.org/2026/11/western-balkans-democracy/</link>
+      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/11/western-balkans-democracy/</guid>
+      <description><![CDATA[As the federal government increasingly anchors its strategic and geopolitical future to the European Union, its engagement in the Western Balkans should extend beyond regional crisis management to supporting the democratic values and civic engagement that shape its future. For decades, the Western Balkan nations – Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and […]]]></description>
+      <pubDate>Fri, 27 Nov 2026 11:02:00 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Questions Mount about Alberta Government’s Massive Data Breach</title>
-      <link>https://thetyee.ca/Opinion/2026/12/21/Alberta-Data-Breach-Questions-Mount/</link>
-      <guid isPermaLink="true">https://thetyee.ca/Opinion/2026/12/21/Alberta-Data-Breach-Questions-Mount/</guid>
-      <description><![CDATA[Some 350,000 people had their personal information stolen. Danielle Smith is offering limited help.]]></description>
-      <pubDate>Mon, 21 Dec 2026 20:25:00 GMT</pubDate>
+      <title>That time Nate Glubish, now at centre of massive stolen-data debacle, lectured Ottawa about Alberta’s security guidelines</title>
+      <link>https://rabble.ca/general/that-time-nate-glubish-now-at-centre-of-massive-stolen-data-debacle-lectured-ottawa-about-albertas-security-guidelines/</link>
+      <guid isPermaLink="true">https://rabble.ca/general/that-time-nate-glubish-now-at-centre-of-massive-stolen-data-debacle-lectured-ottawa-about-albertas-security-guidelines/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:09:15 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Alberta government admits 350,000 citizens or more may have had their personal data stolen</title>
-      <link>https://rabble.ca/general/alberta-government-admits-350000-citizens-or-more-may-have-had-their-personal-data-stolen/</link>
-      <guid isPermaLink="true">https://rabble.ca/general/alberta-government-admits-350000-citizens-or-more-may-have-had-their-personal-data-stolen/</guid>
-      <pubDate>Mon, 21 Dec 2026 20:26:58 GMT</pubDate>
+      <title>BC’s Mountain Goats Are Disappearing. Here’s What We Can Do</title>
+      <link>https://thetyee.ca/News/2026/12/22/BC-Mountain-Goats-Disappearing/</link>
+      <guid isPermaLink="true">https://thetyee.ca/News/2026/12/22/BC-Mountain-Goats-Disappearing/</guid>
+      <description><![CDATA[Conservationists, hunters and government scientists are worried. But there’s also reason to hope.]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 GMT</pubDate>
       <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Canadian labour groups  declare goods from Israel/Palestine ‘hot cargo.&apos; When do the picket lines go up?</title>
+      <link>https://rabble.ca/columnists/canadian-labour-groups-declare-goods-from-israel-palestine-hot-cargo-when-do-the-picket-lines-go-up/</link>
+      <guid isPermaLink="true">https://rabble.ca/columnists/canadian-labour-groups-declare-goods-from-israel-palestine-hot-cargo-when-do-the-picket-lines-go-up/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:22:11 GMT</pubDate>
+      <category>High Priority</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Grab a Plate! It’s The Tyee’s Winter Kitchen</title>
+      <link>https://thetyee.ca/Culture/2026/12/22/Tyee-Winter-Kitchen/</link>
+      <guid isPermaLink="true">https://thetyee.ca/Culture/2026/12/22/Tyee-Winter-Kitchen/</guid>
+      <description><![CDATA[Here’s a festive collection of recipes and cooking inspiration from our reporters and editors. Share yours in the comments.]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:40:00 GMT</pubDate>
+      <category>High Priority</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
