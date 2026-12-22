@@ -1,13 +1,13 @@
 {
-  "total": 3249,
+  "total": 3269,
   "verified": 29,
   "by_community": {
-    "disability": 1459,
-    "accessibility": 1047,
-    "injured_workers": 810,
-    "welfare_social": 664,
-    "elderly": 178,
-    "veterans": 106,
+    "disability": 1468,
+    "accessibility": 1055,
+    "injured_workers": 815,
+    "welfare_social": 670,
+    "elderly": 179,
+    "veterans": 107,
     "public_allies": 11,
     "indigenous": 8,
     "vulnerable_communities": 6,
@@ -16,13 +16,13 @@
     "advocates": 1
   },
   "by_jurisdiction": {
-    "CA-ON": 1509,
-    "INTL": 947,
-    "CA-FED": 538,
-    "CA-AB": 190,
+    "CA-ON": 1515,
+    "INTL": 953,
+    "CA-FED": 543,
+    "CA-AB": 192,
     "CA-BC": 26,
     "CA-ATL": 10,
-    "CA-MB": 8,
+    "CA-MB": 9,
     "CA-YT": 5,
     "CA-NT": 5,
     "CA-SK": 5,
@@ -31,8 +31,8 @@
     "CA-NL": 1
   },
   "by_source": {
-    "x": 2762,
-    "news": 282,
+    "x": 2781,
+    "news": 283,
     "reddit": 171,
     "manual_curation": 22,
     "wsib-research-dossier": 9,
@@ -40,14 +40,346 @@
   },
   "by_classification": {
     "unclassified": 2505,
-    "community_reported_experience": 692,
-    "unverified_signal": 52
+    "community_reported_experience": 711,
+    "unverified_signal": 53
   },
   "withheld_by_classification": {
     "unclassified": 418,
-    "community_reported_experience": 27
+    "community_reported_experience": 28
   },
   "recent": [
+    {
+      "id": "3cb464019f46",
+      "source": "x",
+      "title": "Here are today's top stories: 🗞️ Manitoba may need to end landfill search early next year, Kinew says 🗞️ WSIB employees allege internal AI tool is generating errors 🗞️ Former top Global Affairs offici",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "CA-MB",
+      "date": "2026-12-21",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/globeandmail/status/2134992244012663260",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "cce617eb03ef",
+      "source": "x",
+      "title": "@mferreriptbokaw Maybe Doug Ford should be getting funding from WSIB that's been banking billions, making deemed to poverty disabled injured workers families. What politicians aren't noticing that cas",
+      "communities": [
+        "disability",
+        "injured_workers",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/injured420/status/2134850077109682293",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "e4d1e2da2ab3",
+      "source": "x",
+      "title": "@PierrePoilievre Employment insurance and WSIB that doesn't pay workers, years long administrative procedures that's if the workers pursue the heavy legal process at this time and they try to lecture ",
+      "communities": [
+        "injured_workers",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/JoeToronto/status/2134726944230896080",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "5370d5b031ac",
+      "source": "x",
+      "title": "📅 In New York, a workers' compensation claim generally must be filed with the Workers' Compensation Board within two years of the injury.  We're here to help.   📞 (914) 385-4100 x 100  🌐 https://t.co/",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "collective_action",
+        "evidence"
+      ],
+      "url": "https://x.com/HWRllp2023/status/2134989770526740716",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "d10bab88584d",
+      "source": "x",
+      "title": "@communoah and now i have accommodations! btw i make too much money through being employed to qualify for odsp anyway so im not on disability benefits",
+      "communities": [
+        "disability",
+        "accessibility",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/ephemerealities/status/2134932398764610001",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "0c86c93cf69f",
+      "source": "x",
+      "title": "@ohplzlol Sadly that's only for Toronto.  In Simcoe there is the 211 office, housing retention, and empower simcoe. I can't get ODSP, OW, Housing Retention, or anything other than CPP once a month, an",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/UltimateThomasS/status/2134911520492454140",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "991541fbc5ec",
+      "source": "x",
+      "title": "@keetmuise I live on ODSP, 40% of poverty level.. And you are asking for a donation?",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/ToddKaighin/status/2134833690957971629",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "6a8e1d444d2d",
+      "source": "x",
+      "title": "Salvation Army is a corrupt organization. Instead of ensuring that Canadians on fixed incomes have a livable amount to afford food &amp; shelter you purposely underfunded the Canada disability benefit",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-21",
+      "flywheels": [
+        "collective_action"
+      ],
+      "url": "https://x.com/MY_KINDA_SEX_ED/status/2134750222962045234",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "eadf5496697f",
+      "source": "x",
+      "title": "@rechievaldez Your party raised the Canada Disability Benefit by $4.20/m last year and by NOTHING this year. It's still locked behind the Disability Tax Credit and you don't automatically enroll those",
+      "communities": [
+        "disability",
+        "welfare_social"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/FBananapants/status/2134723703007285347",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "6db94f767f66",
+      "source": "x",
+      "title": "@JanineRutledge So you like inappropriate books for minors. Alberta pays the highest for AISH recipients. Education is well funded. Every province is having healthcare issues.",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-AB",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/daveylewis1950/status/2134709672007577738",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "07949bab4ceb",
+      "source": "x",
+      "title": "All I want for Christmas is well funded public healthcare, education, no banned books, better care for Aish individuals and my data safe? Sadly the UCP is in charge in Alberta. What’s on your provinci",
+      "communities": [
+        "disability"
+      ],
+      "jurisdiction": "CA-AB",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/JanineRutledge/status/2134691678430834808",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "3751f18d1968",
+      "source": "x",
+      "title": "@BCReality Weird, you must have no clue that it is the responsibility of the FEDERAL government to maintain the accessibility guidelines for the Canada Health Act. https://t.co/vjxsOKV2fK",
+      "communities": [
+        "accessibility"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/Vanessa_Sarges/status/2134748422204977501",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "698bd2dbd00c",
+      "source": "x",
+      "title": "@G0ffThew And yet these same people bring up medical and accessibility issues when they want to defend AI.",
+      "communities": [
+        "accessibility"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-21",
+      "flywheels": [
+        "collective_action"
+      ],
+      "url": "https://x.com/IncArcade/status/2134690763707433267",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "1c35e4081f47",
+      "source": "x",
+      "title": "@UnitedCanucks26 Canada for all Canadians at every level to ha e a comfortable life and have accessibility to health care we pay trillions for and to cancer saving medications and surgeries not die or",
+      "communities": [
+        "accessibility"
+      ],
+      "jurisdiction": "CA-FED",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/paulgriffin1962/status/2134683647458296071",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "aa57f4ab8e86",
+      "source": "x",
+      "title": "@oostzee Go to setting &gt;&gt; accessibility &gt;&gt; scroll all the way down to Per-App settings, add Letterboxd to the customization list, and then turn on Smart Invert!",
+      "communities": [
+        "accessibility"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/evil_housewife/status/2134967946305007695",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "a0967e5af394",
+      "source": "x",
+      "title": "I'm a Spanish Senior iOS Architect based in Prague, building Pomodrama, a native macOS Pomodoro app, in public.  I'll share the SwiftUI, accessibility and architecture decisions behind it, and the mis",
+      "communities": [
+        "elderly",
+        "accessibility"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/Fran_iOS_Expert/status/2134958298478911854",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "7626e9338159",
+      "source": "x",
+      "title": "Our cities are growing taller every year.  But are our fire safety systems keeping up?  High-rise buildings need proper fire detection systems, automatic sprinklers and accessible emergency exits.  Fi",
+      "communities": [
+        "accessibility"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/AkkshyeTulsyan/status/2134995802645008622",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "cd3473425ebf",
+      "source": "x",
+      "title": "@RaymondChoPC  2026 @AODAAlliance Year-End Report! What a Year of Disability #Accessibility Advocacy! https://t.co/Xyw5PlfsJw",
+      "communities": [
+        "disability",
+        "accessibility"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "knowledge"
+      ],
+      "url": "https://x.com/aodaalliance/status/2134782957730873738",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "06ccf5f125cb",
+      "source": "x",
+      "title": "When a cold therapy rental runs through workers' comp, the worst setup is leaving the injured worker to juggle the clinical order, the claim questions and the equipment logistics alone.   Give each pa",
+      "communities": [
+        "injured_workers"
+      ],
+      "jurisdiction": "INTL",
+      "date": "2026-12-21",
+      "flywheels": [
+        "evidence"
+      ],
+      "url": "https://x.com/WRSpecialists/status/2134932132695015676",
+      "classification": "community_reported_experience",
+      "confidence": "low"
+    },
+    {
+      "id": "news-f6a1d5c9ebc8",
+      "source": "news",
+      "title": "2,750 contaminated military sites across Canada — and veterans are left to prove their own illness claims",
+      "communities": [
+        "veterans"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-21",
+      "flywheels": [
+        "evidence",
+        "knowledge"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EN0dSdHRseFctdjB4d0JTay1qUFBOejhoZF9ydHZUd3hDVUFFV2RjTzYtOUtYc3Y5TWFTVGk4aUVHUFl2MmVlbjR6VGNQTGdieE1QZW9DRnNaRWliRUJEX2ZtbnFFd1VHZkd5Yzhza01maWxWRDZKLV8wZEo4UQ?oc=5",
+      "classification": "unverified_signal",
+      "confidence": "low"
+    },
     {
       "id": "1b539804fe0f",
       "source": "x",
@@ -130,334 +462,7 @@
       "url": "https://x.com/marccguillot2/status/2134397062036746489",
       "classification": "community_reported_experience",
       "confidence": "low"
-    },
-    {
-      "id": "9a77b489343e",
-      "source": "x",
-      "title": "@stcrawford2 But fuck cancer patients right?  Bleed the taxpayer for your own vanity…. Students and Teachers are shit out of luck…. Nurses?  Who needs them? WSIB?  Seniors screw both of them…. How abo",
-      "communities": [
-        "injured_workers",
-        "elderly"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/Boomer1943/status/2134376828349698098",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "a486f9a4a490",
-      "source": "x",
-      "title": "Wonderful to wake up to @ontariotech_u spread in the Globe &amp; Mail this morning. Thank you WSIB for joining the amazing trajectory of this incredible university! #techwithaconscience https://t.co/n",
-      "communities": [
-        "injured_workers"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/DrStevenMurphy/status/2134317532287005034",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "456fd5f5bf8d",
-      "source": "x",
-      "title": "@Martyupnorth They need to use the WCB model...Not able to work, short on cash? ..we have a fake customer service job you could do....Get to work..no more hand outs losers..Alberta KNOWS how RICH we w",
-      "communities": [
-        "injured_workers"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/G32744720/status/2134313413367280065",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "dff148d77ae9",
-      "source": "x",
-      "title": "@SweetNSalty77 @fordnation @MarkJCarney Why was she denied her shelter benefit?  Odsp policy absolutely allows odsp recipients to use their shelter benefit to rent a motel room, usually charged weekly",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/Belkinson3/status/2134548213772456056",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "361c3a91cc36",
-      "source": "x",
-      "title": "@DaveOakes2022 @jfrcaron I'm on odsp and don't have that option, so I wish you luck out there.",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/GrendelMain/status/2134504556243362251",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "b7ed04526c7c",
-      "source": "x",
-      "title": "@S95407Scot @SweetNSalty77 @fordnation @MarkJCarney Stfu lots ODSP work for one, we pay taxes too.  They should give her the shelter allowance like living in room you're an idiot",
-      "communities": [
-        "disability",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/jendhana/status/2134484222232461770",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "bdb0353a66f6",
-      "source": "x",
-      "title": "🍁 The Canada Revenue Agency is scheduled to issue the Newfoundland and Labrador disability benefit on December 24, 2026, to eligible recipients.  🍁 Get full details here 👇 https://t.co/oZRCJb3vvc",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-ATL",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/ctcnewsca/status/2134516207776665985",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "138bd544b218",
-      "source": "x",
-      "title": "that the payment continues \"until age 65, at which point the PRDB payment stops and you will continue to receive the retirement pension.\"    Canada Disability Benefit (CDB):   The Canada Disability Be",
-      "communities": [
-        "disability",
-        "elderly"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/canada_disabled/status/2134414847546724419",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "ae10752d113c",
-      "source": "x",
-      "title": "CPP disability benefits does not reduce the amount of your CPP retirement pension at age 65.   ​CPP Post-Retirement Disability Benefit (PRDB): If you started your retirement pension early and receive ",
-      "communities": [
-        "disability",
-        "elderly"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/canada_disabled/status/2134414845881602453",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "8f7a79e6dc0f",
-      "source": "x",
-      "title": "pages:  ​Canada Pension Plan (CPP) disability benefit:  The Canada Pension Plan disability benefit toolkit states that \"When you turn 65, your CPP disability benefit is automatically changed to a CPP ",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/canada_disabled/status/2134414844258304317",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "3781bfb65afe",
-      "source": "x",
-      "title": "Some of the missing spending will be from the Canada Disability Benefit. The Liberals made it so difficult to access that it's only going to about half of the number of people they expected, which was",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/TylerStack/status/2134365734536937921",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "273297f8442b",
-      "source": "x",
-      "title": "🇨🇦 December 2026 payment dates: Trillium Dec. 10, CCB Dec. 11, Disability Dec. 17, CPP+OAS+GIS Tue Dec. 22, GST/Groceries Jan. 5. 289-856-8405 • https://t.co/NUP2XCrpc5 #CPP #OAS #CCB #CanadianBenefit",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Tyzas101/status/2134587929443844355",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "8ba6e4d3749e",
-      "source": "x",
-      "title": "@BSwirlsi There were approximately  177,000 AISH recipients in Alberta. @Alberta_UCP is stealing over 40 million + a year off of the disabled and ultimately the taxpayers.",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Papaschase2/status/2134607757965979857",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "5313a31b5f1e",
-      "source": "x",
-      "title": "@MichaelSolberg Are you joking. You are cheering on the most incompetent and harmful government Alberta has ever seen. Healthcare, education, Charter violations, renewables bans, book bans, AISH, ADAP",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/jennAA2014/status/2134416360348553251",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "6e8eaa3ac2ab",
-      "source": "x",
-      "title": "Mi autocorruptor me corrige cada que mando un escrito . No es Alberta es alberga... Aish!!!",
-      "communities": [
-        "disability"
-      ],
-      "jurisdiction": "CA-AB",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Astraxolotlgirl/status/2134335305264038142",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "d423a78a2f5e",
-      "source": "x",
-      "title": "@codyC11277730 Most populated places in Canada are where they are because of climate and economic convenience (which is mostly thanks to trade accessibility). Most people are not going to want to live",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/Granite_Wall/status/2134545472106701250",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "ed7a9efb3b9c",
-      "source": "x",
-      "title": "Day 1 running down 215 federal departments and agencies in alphabetical order:  Accessibility Standards Canada.  Abolish it!",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/KMLOnt/status/2134374442113609963",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "11caed5b8eb5",
-      "source": "x",
-      "title": "BUILD A MORE ACCESSIBLE WORKPLACE WITH UP TO $50,000 IN NEW INCENTIVES  Looking to remove accessibility barriers and create a more inclusive workplace for people with disabilities? The Government of C",
-      "communities": [
-        "disability",
-        "accessibility"
-      ],
-      "jurisdiction": "CA-FED",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/truckingHR/status/2134302745611894917",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "de6a44b441e8",
-      "source": "x",
-      "title": "Action Blocks for Android: Custom One-Tap Assistant Buttons  Android accessibility dashboards display Google Action Blocks one-tap Assistant   Read more: https://t.co/Guh9aTUKlN",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/apprentice007/status/2134621482604998882",
-      "classification": "community_reported_experience",
-      "confidence": "low"
-    },
-    {
-      "id": "c56f768a69d6",
-      "source": "x",
-      "title": "@Engineering I'm a Voiceover user on iOS, and I've noticed the last few app updates  have broken some accessibility. 1. The Back gesture no longer works. I have to find the back button manually and ac",
-      "communities": [
-        "accessibility"
-      ],
-      "jurisdiction": "INTL",
-      "date": "2026-12-20",
-      "flywheels": [
-        "knowledge"
-      ],
-      "url": "https://x.com/tonytypesalot/status/2134613094395428995",
-      "classification": "community_reported_experience",
-      "confidence": "low"
     }
   ],
-  "generated": "2026-12-20"
+  "generated": "2026-12-21"
 }
