@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T18:26:31.287Z",
+  "count": 3,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.",
+      "score": 10,
+      "pubDate": "2026-12-24T18:26:31.285Z"
+    },
+    {
+      "title": "Postmedia Gives Danielle Smith a Distracting Bullhorn",
+      "link": "https://thetyee.ca/Opinion/2026/12/23/Postmedia-Gives-Danielle-Smith-Distracting-Equalization-Bullhorn/",
+      "description": "Canada-wide, the chain tops its front pages with the Alberta premier’s stale whining about equalization. Why?",
+      "score": 15,
+      "pubDate": "Wed, 23 Dec 2026 19:14:00 +0000"
+    },
+    {
+      "title": "10 BC Communities Want a Bigger Slice of Mining Revenues",
+      "link": "https://thetyee.ca/News/2026/12/24/BC-Communities-Mining-Revenues/",
+      "description": "Resource projects can increase costs for nearby towns. Those communities say they need to see more benefits.",
+      "score": 5,
+      "pubDate": "Thu, 24 Dec 2026 08:10:00 +0000"
+    }
+  ]
+}

@@ -1,36 +1,29 @@
 {
-  "date": "2026-12-23",
-  "timestamp": "2026-12-23T18:47:27.100Z",
-  "count": 4,
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T18:26:31.287Z",
+  "count": 3,
   "minScore": 3.5,
   "items": [
     {
       "title": "The Disability Bulletin",
       "link": "https://linktr.ee/thedisabilitybulletin",
-      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "description": "The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.",
       "score": 10,
-      "pubDate": "2026-12-23T18:47:27.097Z"
+      "pubDate": "2026-12-24T18:26:31.285Z"
     },
     {
-      "title": "For Allan Blakeney, the notwithstanding clause came with a democratic duty",
-      "link": "https://policyoptions.irpp.org/2026/12/blakeney-notwithstanding-clause-democracy/",
-      "description": "The Supreme Court of Canada ruling on Quebec’s Bill 21, which bans some public-sector workers from wearing religious symbols at work, has reignited debate over the notwithstanding clause. Former Saskatchewan premier Allan Blakeney, who helped secure its place in the Canadian Charter of Rights and Freedoms and defended it on social democratic grounds, believed that […]",
-      "score": 25.4,
-      "pubDate": "Mon, 14 Dec 2026 11:30:00 +0000"
+      "title": "Postmedia Gives Danielle Smith a Distracting Bullhorn",
+      "link": "https://thetyee.ca/Opinion/2026/12/23/Postmedia-Gives-Danielle-Smith-Distracting-Equalization-Bullhorn/",
+      "description": "Canada-wide, the chain tops its front pages with the Alberta premier’s stale whining about equalization. Why?",
+      "score": 15,
+      "pubDate": "Wed, 23 Dec 2026 19:14:00 +0000"
     },
     {
-      "title": "Six ways Canada could tax the ultra-wealthy more fairly",
-      "link": "https://policyoptions.irpp.org/2026/11/taxing-ultra-wealthy/",
-      "description": "(French version available here.) The debate over taxing the ultra-wealthy is often framed as a binary choice: introduce a new wealth tax or maintain the status quo. There is a third option: re-examining the tax preferences, exemptions and deferral mechanisms already embedded in the tax system. Before introducing new taxes, it is worth asking whether […]",
-      "score": 10.5,
-      "pubDate": "Mon, 14 Dec 2026 21:59:49 +0000"
-    },
-    {
-      "title": "Carl Ogawa, the Underdog Rowing King",
-      "link": "https://thetyee.ca/Culture/2026/12/23/Carl-Ogawa-Underdog-Rowing-King/",
-      "description": "The first Japanese Canadian to win an Olympic medal is an unsung hero. Twenty years after his death, his story resonates.",
-      "score": 3.9000000000000004,
-      "pubDate": "Wed, 23 Dec 2026 08:40:00 +0000"
+      "title": "10 BC Communities Want a Bigger Slice of Mining Revenues",
+      "link": "https://thetyee.ca/News/2026/12/24/BC-Communities-Mining-Revenues/",
+      "description": "Resource projects can increase costs for nearby towns. Those communities say they need to see more benefits.",
+      "score": 5,
+      "pubDate": "Thu, 24 Dec 2026 08:10:00 +0000"
     }
   ]
 }
