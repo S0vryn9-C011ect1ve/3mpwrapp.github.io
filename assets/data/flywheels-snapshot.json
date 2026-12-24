@@ -1,5 +1,5 @@
 {
-  "total": 3269,
+  "total": 3270,
   "verified": 29,
   "by_community": {
     "disability": 1468,
@@ -7,7 +7,7 @@
     "injured_workers": 815,
     "welfare_social": 670,
     "elderly": 179,
-    "veterans": 107,
+    "veterans": 108,
     "public_allies": 11,
     "indigenous": 8,
     "vulnerable_communities": 6,
@@ -16,7 +16,7 @@
     "advocates": 1
   },
   "by_jurisdiction": {
-    "CA-ON": 1515,
+    "CA-ON": 1516,
     "INTL": 953,
     "CA-FED": 543,
     "CA-AB": 192,
@@ -32,7 +32,7 @@
   },
   "by_source": {
     "x": 2781,
-    "news": 283,
+    "news": 284,
     "reddit": 171,
     "manual_curation": 22,
     "wsib-research-dossier": 9,
@@ -41,13 +41,30 @@
   "by_classification": {
     "unclassified": 2505,
     "community_reported_experience": 711,
-    "unverified_signal": 53
+    "unverified_signal": 54
   },
   "withheld_by_classification": {
     "unclassified": 418,
     "community_reported_experience": 28
   },
   "recent": [
+    {
+      "id": "news-3c7d03cc4f8e",
+      "source": "news",
+      "title": "Veterans take aim at long delays, frequent denials for lump sum injury benefit",
+      "communities": [
+        "veterans"
+      ],
+      "jurisdiction": "CA-ON",
+      "date": "2026-12-23",
+      "flywheels": [
+        "evidence",
+        "knowledge"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51RGgzSDdKOFEtekFZU0IyTVVQZmhMSTZNR3JUZ0J4MnVkT1dzVjBVamYwOVNFLXoyWHo5cTFBVjd1c1dpcFh6emJXU1dBaWM5bjBWSlBRN2hxSmQ5NnVhczVnZFNFeXByM1ZSS01UcU10dlBQUzliSw?oc=5",
+      "classification": "unverified_signal",
+      "confidence": "low"
+    },
     {
       "id": "3cb464019f46",
       "source": "x",
@@ -444,25 +461,7 @@
       "url": "https://x.com/smiley37555/status/2134404918031044911",
       "classification": "community_reported_experience",
       "confidence": "low"
-    },
-    {
-      "id": "2b2edfcd1961",
-      "source": "x",
-      "title": "@Martyupnorth WSIB and ODSP nonsense. I get about $1,300.00 a month. What do immigrants get?",
-      "communities": [
-        "disability",
-        "injured_workers",
-        "welfare_social"
-      ],
-      "jurisdiction": "CA-ON",
-      "date": "2026-12-20",
-      "flywheels": [
-        "evidence"
-      ],
-      "url": "https://x.com/marccguillot2/status/2134397062036746489",
-      "classification": "community_reported_experience",
-      "confidence": "low"
     }
   ],
-  "generated": "2026-12-21"
+  "generated": "2026-12-23"
 }
