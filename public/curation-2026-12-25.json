@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "timestamp": "2026-12-25T18:28:04.296Z",
+  "count": 4,
+  "minScore": 3.5,
+  "items": [
+    {
+      "title": "The Disability Bulletin",
+      "link": "https://linktr.ee/thedisabilitybulletin",
+      "description": "Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.",
+      "score": 10,
+      "pubDate": "2026-12-25T18:28:04.293Z"
+    },
+    {
+      "title": "Alberta is eroding municipal autonomy",
+      "link": "https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/",
+      "description": "Alberta Premier Danielle Smith is giving renewed meaning to the cobwebbed constitutional view of municipalities as “creatures of the provinces.” Neither the Constitution Act, 1867, nor the Constitution Act, 1982, grant municipalities status as a separate order of government. The phrase was used in a ruling by the Supreme Court of Canada in a 1993 […]",
+      "score": 23,
+      "pubDate": "Tue, 08 Dec 2026 11:22:00 +0000"
+    },
+    {
+      "title": "The politics of potholes",
+      "link": "https://policyoptions.irpp.org/2026/12/politics-of-potholes/",
+      "description": "Potholes have long been an irritating and costly component of Canada’s urban landscape. They have a direct impact on the everyday lives of a city’s residents and are a compelling example of seemingly mundane issues that deserve much more attention from policy researchers. Potholes occur when water seeps into cracks in the pavement, expands as […]",
+      "score": 16.6,
+      "pubDate": "Thu, 17 Dec 2026 11:29:00 +0000"
+    },
+    {
+      "title": "Carney ignoring public safety issues",
+      "link": "https://rabble.ca/politics/canadian-politics/carney-ignoring-public-safety-issues/",
+      "description": "",
+      "score": 3.5999999999999996,
+      "pubDate": "Thu, 24 Dec 2026 18:39:17 +0000"
+    }
+  ]
+}

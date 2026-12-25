@@ -6,8 +6,8 @@
     <atom:link href="https://3mpwrapp.pages.dev/feeds/curated.xml" rel="self" type="application/rss+xml" />
     <description>Daily curated news on disability rights, accessibility, and benefits across Canada</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:26:31 GMT</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 18:26:31 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:28:04 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 18:28:04 GMT</pubDate>
     <generator>3mpwr App Curator v2.0</generator>
     <image>
       <url>https://3mpwrapp.pages.dev/assets/images/logo.png</url>
@@ -23,29 +23,38 @@
       <title>The Disability Bulletin</title>
       <link>https://linktr.ee/thedisabilitybulletin</link>
       <guid isPermaLink="true">https://linktr.ee/thedisabilitybulletin</guid>
-      <description><![CDATA[The Disability Bulletin covers disability rights news, advocacy updates, and community stories from across Canada. Visit for the latest issue.]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:26:31 GMT</pubDate>
+      <description><![CDATA[Visit for the latest disability rights news, advocacy updates, and community stories from across Canada.]]></description>
+      <pubDate>Fri, 25 Dec 2026 18:28:04 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>Postmedia Gives Danielle Smith a Distracting Bullhorn</title>
-      <link>https://thetyee.ca/Opinion/2026/12/23/Postmedia-Gives-Danielle-Smith-Distracting-Equalization-Bullhorn/</link>
-      <guid isPermaLink="true">https://thetyee.ca/Opinion/2026/12/23/Postmedia-Gives-Danielle-Smith-Distracting-Equalization-Bullhorn/</guid>
-      <description><![CDATA[Canada-wide, the chain tops its front pages with the Alberta premier’s stale whining about equalization. Why?]]></description>
-      <pubDate>Wed, 23 Dec 2026 19:14:00 GMT</pubDate>
+      <title>Alberta is eroding municipal autonomy</title>
+      <link>https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/</link>
+      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/12/alberta-municipal-autonomy/</guid>
+      <description><![CDATA[Alberta Premier Danielle Smith is giving renewed meaning to the cobwebbed constitutional view of municipalities as “creatures of the provinces.” Neither the Constitution Act, 1867, nor the Constitution Act, 1982, grant municipalities status as a separate order of government. The phrase was used in a ruling by the Supreme Court of Canada in a 1993 […]]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:22:00 GMT</pubDate>
       <category>Critical</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
     <item>
-      <title>10 BC Communities Want a Bigger Slice of Mining Revenues</title>
-      <link>https://thetyee.ca/News/2026/12/24/BC-Communities-Mining-Revenues/</link>
-      <guid isPermaLink="true">https://thetyee.ca/News/2026/12/24/BC-Communities-Mining-Revenues/</guid>
-      <description><![CDATA[Resource projects can increase costs for nearby towns. Those communities say they need to see more benefits.]]></description>
-      <pubDate>Thu, 24 Dec 2026 08:10:00 GMT</pubDate>
+      <title>The politics of potholes</title>
+      <link>https://policyoptions.irpp.org/2026/12/politics-of-potholes/</link>
+      <guid isPermaLink="true">https://policyoptions.irpp.org/2026/12/politics-of-potholes/</guid>
+      <description><![CDATA[Potholes have long been an irritating and costly component of Canada’s urban landscape. They have a direct impact on the everyday lives of a city’s residents and are a compelling example of seemingly mundane issues that deserve much more attention from policy researchers. Potholes occur when water seeps into cracks in the pavement, expands as […]]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:29:00 GMT</pubDate>
       <category>Critical</category>
+      <dc:creator>3mpwr App Curator</dc:creator>
+    </item>
+
+    <item>
+      <title>Carney ignoring public safety issues</title>
+      <link>https://rabble.ca/politics/canadian-politics/carney-ignoring-public-safety-issues/</link>
+      <guid isPermaLink="true">https://rabble.ca/politics/canadian-politics/carney-ignoring-public-safety-issues/</guid>
+      <pubDate>Thu, 24 Dec 2026 18:39:17 GMT</pubDate>
+      <category>High Priority</category>
       <dc:creator>3mpwr App Curator</dc:creator>
     </item>
 
